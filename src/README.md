@@ -1,6 +1,6 @@
 # Sources du site de Scoroo
 
-Le site (https://scoroo-app.github.io) est servi par GitHub Pages depuis la racine de ce dépôt. Les
+Le site (https://scoroo.app) est servi par GitHub Pages depuis la racine de ce dépôt. Les
 pages d'accueil et les pages des jeux y sont **générées** : ne pas les modifier à la main.
 
 - `index.template.html` : modèle de la page d'accueil (styles, textes des cinq langues dans `I18N`,

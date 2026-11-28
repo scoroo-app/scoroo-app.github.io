@@ -17,7 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const SITE_URL = 'https://scoroo-app.github.io';
+const SITE_URL = 'https://scoroo.app';
 const SRC = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.resolve(SRC, '..');
 const TEMPLATE = fs.readFileSync(path.join(SRC, 'index.template.html'), 'utf8');
