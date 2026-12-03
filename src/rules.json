@@ -90,7 +90,7 @@
       {
        "title": "Attaquer",
        "body": "Killer, chaque touche sur le numéro d'un adversaire lui retire une vie, et toucher le vôtre vous en redonne une (sans dépasser votre nombre de départ). Le dernier en vie gagne.",
-       "figure": "img/rules/71a395f7256.webp"
+       "figure": "img/rules/3fef91c7e65.webp"
       }
      ]
     },
@@ -145,12 +145,12 @@
       {
        "title": "Votre territoire",
        "body": "Chacun part d’un numéro avec 3 vies, à sa couleur sur la cible. S’il tombe, vous êtes éliminé.",
-       "figure": "img/rules/311973931b4.webp"
+       "figure": "img/rules/c994ab4891b.webp"
       },
       {
        "title": "S’agrandir",
-       "body": "Visez un numéro voisin de vos territoires : il devient à vous avec 1 vie au simple, 2 au double, 3 au triple. Toucher un de vos territoires lui redonne des vies (3 au plus).",
-       "figure": "img/rules/acc2f34d7ab.webp"
+       "body": "Visez un numéro voisin de vos territoires, ici le 9 ou le 5 à côté du 12 : il devient à vous avec 1 vie au simple, 2 au double, 3 au triple. Toucher un de vos territoires lui redonne autant de vies (3 au plus).",
+       "figure": "img/rules/061d040ba3f.webp"
       },
       {
        "title": "Attaquer",
@@ -160,12 +160,12 @@
       {
        "title": "Le bull",
        "body": "Le bull n’a qu’une vie : celui qui le touche le prend, et peut alors viser n’importe quel numéro.",
-       "figure": "img/rules/a2eac19cf75.webp"
+       "figure": "img/rules/23970cbf200.webp"
       },
       {
        "title": "La victoire",
        "body": "Le dernier joueur en jeu gagne. Avec une durée limitée, le plus de territoires l’emporte, puis le plus de vies.",
-       "figure": "img/rules/571e7189e2b.webp"
+       "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
     }
@@ -181,8 +181,8 @@
       {
        "title": "L’essentiel",
        "body": "Deux équipes de deux s’affrontent en plusieurs manches. La première équipe à 1000 points gagne.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "Les partenaires sont face à face. On distribue et on joue vers la droite."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "Les partenaires sont face à face. Le donneur (D) commence par le joueur à sa droite, puis on tourne dans le sens inverse des aiguilles d’une montre."
       },
       {
        "title": "La distribution",
@@ -229,8 +229,8 @@
       {
        "title": "L’essentiel",
        "body": "Deux équipes de deux. Avant chaque manche, les équipes annoncent un contrat : le nombre de points qu’elles s’engagent à faire. La première équipe à 1000 points gagne.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "Les partenaires sont face à face. On distribue et on joue vers la droite."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "Les partenaires sont face à face. Le donneur (D) commence par le joueur à sa droite, puis on tourne dans le sens inverse des aiguilles d’une montre."
       },
       {
        "title": "La distribution",
@@ -299,7 +299,7 @@
      "sections": [
       {
        "title": "L’essentiel",
-       "body": "De 3 à 5 joueurs. À chaque donne, un joueur prend : il joue seul contre tous les autres. Pour réussir, il doit ramasser assez de points, et ce seuil dépend du nombre de bouts dans ses plis."
+       "body": "De 3 à 5 joueurs. À chaque donne, un joueur prend et joue contre les autres : seul à 3 ou 4 joueurs, avec un partenaire secret à 5. Pour réussir, il doit ramasser assez de points, et ce seuil dépend du nombre de bouts dans ses plis."
       },
       {
        "title": "Les cartes",
@@ -862,7 +862,7 @@
       {
        "title": "Attacking",
        "body": "As a killer, each hit on an opponent's number takes a life from them, and hitting your own gives you one back (up to your starting lives). The last one standing wins.",
-       "figure": "img/rules/71a395f7256.webp"
+       "figure": "img/rules/3fef91c7e65.webp"
       }
      ]
     },
@@ -917,12 +917,12 @@
       {
        "title": "Your territory",
        "body": "Everyone starts with one number and 3 lives, in their colour on the board. If it falls, you are out.",
-       "figure": "img/rules/311973931b4.webp"
+       "figure": "img/rules/c994ab4891b.webp"
       },
       {
        "title": "Expand",
-       "body": "Aim at a number next to your territories: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it lives back (3 at most).",
-       "figure": "img/rules/acc2f34d7ab.webp"
+       "body": "Aim at a number next to your territories, here the 9 or the 5 beside the 12: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it as many lives back (3 at most).",
+       "figure": "img/rules/061d040ba3f.webp"
       },
       {
        "title": "Attacking",
@@ -932,12 +932,12 @@
       {
        "title": "The bull",
        "body": "The bull has a single life: whoever hits it takes it, and can then aim at any number.",
-       "figure": "img/rules/a2eac19cf75.webp"
+       "figure": "img/rules/23970cbf200.webp"
       },
       {
        "title": "Winning",
        "body": "The last player standing wins. With a time limit, the most territories wins, then the most lives.",
-       "figure": "img/rules/571e7189e2b.webp"
+       "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
     }
@@ -953,8 +953,8 @@
       {
        "title": "The basics",
        "body": "Two teams of two play several rounds. The first team to 1000 points wins.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "Partners sit opposite each other. Dealing and play go to the right."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "Partners sit opposite each other. The dealer (D) starts with the player on their right, then it goes round anticlockwise."
       },
       {
        "title": "The deal",
@@ -1001,8 +1001,8 @@
       {
        "title": "The basics",
        "body": "Two teams of two. Before each round, the teams bid a contract: the number of points they promise to make. The first team to 1000 points wins.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "Partners sit opposite each other. Dealing and play go to the right."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "Partners sit opposite each other. The dealer (D) starts with the player on their right, then it goes round anticlockwise."
       },
       {
        "title": "The deal",
@@ -1071,7 +1071,7 @@
      "sections": [
       {
        "title": "The basics",
-       "body": "3 to 5 players. Each deal, one player takes: they play alone against everyone else. To win, they need enough points, and how many depends on the number of oudlers in their tricks."
+       "body": "3 to 5 players. Each deal, one player takes and plays against the others: alone with 3 or 4 players, with a secret partner with 5. To win, they need enough points, and how many depends on the number of oudlers in their tricks."
       },
       {
        "title": "The cards",
@@ -1634,7 +1634,7 @@
       {
        "title": "Atacar",
        "body": "Como killer, cada impacto en el número de un rival le quita una vida, y acertar en el tuyo te devuelve una (sin pasar de tus vidas iniciales). Gana el último que quede vivo.",
-       "figure": "img/rules/71a395f7256.webp"
+       "figure": "img/rules/3fef91c7e65.webp"
       }
      ]
     },
@@ -1689,12 +1689,12 @@
       {
        "title": "Tu territorio",
        "body": "Cada uno empieza con un número y 3 vidas, de su color en la diana. Si cae, quedas eliminado.",
-       "figure": "img/rules/311973931b4.webp"
+       "figure": "img/rules/c994ab4891b.webp"
       },
       {
        "title": "Ampliarse",
-       "body": "Apunta a un número vecino de tus territorios: pasa a ser tuyo con 1 vida en simple, 2 en doble y 3 en triple. Acertar uno de tus territorios le devuelve vidas (3 como máximo).",
-       "figure": "img/rules/acc2f34d7ab.webp"
+       "body": "Apunta a un número vecino de tus territorios, aquí el 9 o el 5 junto al 12: pasa a ser tuyo con 1 vida en simple, 2 en doble y 3 en triple. Acertar uno de tus territorios le devuelve otras tantas vidas (3 como máximo).",
+       "figure": "img/rules/061d040ba3f.webp"
       },
       {
        "title": "Atacar",
@@ -1704,12 +1704,12 @@
       {
        "title": "El bull",
        "body": "El bull tiene una sola vida: quien lo acierta se lo queda y puede apuntar a cualquier número.",
-       "figure": "img/rules/a2eac19cf75.webp"
+       "figure": "img/rules/23970cbf200.webp"
       },
       {
        "title": "La victoria",
        "body": "Gana el último jugador en pie. Con tiempo limitado, gana quien tenga más territorios y luego más vidas.",
-       "figure": "img/rules/571e7189e2b.webp"
+       "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
     }
@@ -1725,8 +1725,8 @@
       {
        "title": "Lo esencial",
        "body": "Dos equipos de dos se enfrentan en varias rondas. Gana el primer equipo que llegue a 1000 puntos.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "Los compañeros se sientan uno frente al otro. Se reparte y se juega hacia la derecha."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "Los compañeros se sientan uno frente al otro. El que reparte (D) empieza por el jugador de su derecha y luego se sigue en sentido contrario a las agujas del reloj."
       },
       {
        "title": "El reparto",
@@ -1773,8 +1773,8 @@
       {
        "title": "Lo esencial",
        "body": "Dos equipos de dos. Antes de cada ronda, los equipos anuncian un contrato: los puntos que se comprometen a hacer. Gana el primer equipo que llegue a 1000 puntos.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "Los compañeros se sientan uno frente al otro. Se reparte y se juega hacia la derecha."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "Los compañeros se sientan uno frente al otro. El que reparte (D) empieza por el jugador de su derecha y luego se sigue en sentido contrario a las agujas del reloj."
       },
       {
        "title": "El reparto",
@@ -1843,7 +1843,7 @@
      "sections": [
       {
        "title": "Lo esencial",
-       "body": "De 3 a 5 jugadores. En cada mano, un jugador toma: juega solo contra todos los demás. Para ganar, tiene que reunir suficientes puntos, y ese mínimo depende de cuántos bouts tenga en sus bazas."
+       "body": "De 3 a 5 jugadores. En cada mano, un jugador toma y juega contra los demás: solo con 3 o 4 jugadores, con un compañero secreto con 5. Para ganar, tiene que reunir suficientes puntos, y ese mínimo depende de cuántos bouts tenga en sus bazas."
       },
       {
        "title": "Las cartas",
@@ -2406,7 +2406,7 @@
       {
        "title": "Angreifen",
        "body": "Als Killer kostet jeder Treffer auf die Zahl eines Gegners ihn ein Leben, ein Treffer auf deine eigene gibt dir eins zurück (bis zu deinen Startleben). Wer zuletzt übrig ist, gewinnt.",
-       "figure": "img/rules/71a395f7256.webp"
+       "figure": "img/rules/3fef91c7e65.webp"
       }
      ]
     },
@@ -2461,12 +2461,12 @@
       {
        "title": "Dein Gebiet",
        "body": "Jeder startet mit einer Zahl und 3 Leben, in seiner Farbe auf der Scheibe. Fällt sie, bist du raus.",
-       "figure": "img/rules/311973931b4.webp"
+       "figure": "img/rules/c994ab4891b.webp"
       },
       {
        "title": "Erweitern",
-       "body": "Ziel auf eine Zahl neben deinen Gebieten: Sie gehört dir mit 1 Leben beim Single, 2 beim Double, 3 beim Triple. Ein Treffer auf eigenes Gebiet gibt Leben zurück (höchstens 3).",
-       "figure": "img/rules/acc2f34d7ab.webp"
+       "body": "Ziel auf eine Zahl neben deinen Gebieten, hier die 9 oder die 5 neben der 12: Sie gehört dir mit 1 Leben beim Single, 2 beim Double, 3 beim Triple. Ein Treffer auf eigenes Gebiet gibt ebenso viele Leben zurück (höchstens 3).",
+       "figure": "img/rules/061d040ba3f.webp"
       },
       {
        "title": "Angreifen",
@@ -2476,12 +2476,12 @@
       {
        "title": "Das Bull",
        "body": "Das Bull hat nur ein Leben: Wer es trifft, nimmt es und darf dann jede Zahl anvisieren.",
-       "figure": "img/rules/a2eac19cf75.webp"
+       "figure": "img/rules/23970cbf200.webp"
       },
       {
        "title": "Der Sieg",
        "body": "Der letzte Spieler im Spiel gewinnt. Mit Zeitlimit gewinnt, wer die meisten Gebiete hat, dann die meisten Leben.",
-       "figure": "img/rules/571e7189e2b.webp"
+       "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
     }
@@ -2497,8 +2497,8 @@
       {
        "title": "Das Wichtigste",
        "body": "Zwei Teams zu zweit spielen mehrere Runden gegeneinander. Das erste Team mit 1000 Punkten gewinnt.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "Die Partner sitzen sich gegenüber. Gegeben und gespielt wird nach rechts."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Rechten, danach geht es gegen den Uhrzeigersinn weiter."
       },
       {
        "title": "Das Austeilen",
@@ -2545,8 +2545,8 @@
       {
        "title": "Das Wichtigste",
        "body": "Zwei Teams zu zweit. Vor jeder Runde sagen die Teams einen Kontrakt an: wie viele Punkte sie mindestens machen wollen. Das erste Team mit 1000 Punkten gewinnt.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "Die Partner sitzen sich gegenüber. Gegeben und gespielt wird nach rechts."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Rechten, danach geht es gegen den Uhrzeigersinn weiter."
       },
       {
        "title": "Das Austeilen",
@@ -2615,7 +2615,7 @@
      "sections": [
       {
        "title": "Das Wichtigste",
-       "body": "3 bis 5 Spieler. In jeder Runde nimmt ein Spieler: Er spielt allein gegen alle anderen. Um zu gewinnen, muss er genug Punkte sammeln, und wie viele, hängt von der Zahl der Oudler in seinen Stichen ab."
+       "body": "3 bis 5 Spieler. In jeder Runde nimmt ein Spieler und spielt gegen die anderen: allein zu dritt oder zu viert, zu fünft mit einem geheimen Partner. Um zu gewinnen, muss er genug Punkte sammeln, und wie viele, hängt von der Zahl der Oudler in seinen Stichen ab."
       },
       {
        "title": "Die Karten",
@@ -3178,7 +3178,7 @@
       {
        "title": "Attaccare",
        "body": "Da killer, ogni colpo sul numero di un avversario gli toglie una vita, e colpire il tuo te ne ridà una (senza superare le vite iniziali). L'ultimo in vita vince.",
-       "figure": "img/rules/71a395f7256.webp"
+       "figure": "img/rules/3fef91c7e65.webp"
       }
      ]
     },
@@ -3233,12 +3233,12 @@
       {
        "title": "Il tuo territorio",
        "body": "Ognuno parte da un numero con 3 vite, del suo colore sul bersaglio. Se cade, sei eliminato.",
-       "figure": "img/rules/311973931b4.webp"
+       "figure": "img/rules/c994ab4891b.webp"
       },
       {
        "title": "Allargarsi",
-       "body": "Mira a un numero vicino ai tuoi territori: diventa tuo con 1 vita col singolo, 2 col doppio, 3 col triplo. Colpire un tuo territorio gli ridà vite (3 al massimo).",
-       "figure": "img/rules/acc2f34d7ab.webp"
+       "body": "Mira a un numero vicino ai tuoi territori, qui il 9 o il 5 accanto al 12: diventa tuo con 1 vita col singolo, 2 col doppio, 3 col triplo. Colpire un tuo territorio gli ridà altrettante vite (3 al massimo).",
+       "figure": "img/rules/061d040ba3f.webp"
       },
       {
        "title": "Attaccare",
@@ -3248,12 +3248,12 @@
       {
        "title": "Il bull",
        "body": "Il bull ha una sola vita: chi lo colpisce lo prende e può mirare a qualsiasi numero.",
-       "figure": "img/rules/a2eac19cf75.webp"
+       "figure": "img/rules/23970cbf200.webp"
       },
       {
        "title": "La vittoria",
        "body": "Vince l'ultimo giocatore in gioco. Con un tempo limite vince chi ha più territori, poi più vite.",
-       "figure": "img/rules/571e7189e2b.webp"
+       "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
     }
@@ -3269,8 +3269,8 @@
       {
        "title": "L’essenziale",
        "body": "Due squadre da due si sfidano in più mani. Vince la prima squadra che arriva a 1000 punti.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "I compagni stanno uno di fronte all’altro. Si distribuisce e si gioca verso destra."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua destra, poi si gira in senso antiorario."
       },
       {
        "title": "La distribuzione",
@@ -3317,8 +3317,8 @@
       {
        "title": "L’essenziale",
        "body": "Due squadre da due. Prima di ogni mano, le squadre dichiarano un contratto: i punti che si impegnano a fare. Vince la prima squadra che arriva a 1000 punti.",
-       "figure": "img/rules/4072575430b.webp",
-       "caption": "I compagni stanno uno di fronte all’altro. Si distribuisce e si gioca verso destra."
+       "figure": "img/rules/49fed2befd1.webp",
+       "caption": "I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua destra, poi si gira in senso antiorario."
       },
       {
        "title": "La distribuzione",
@@ -3387,7 +3387,7 @@
      "sections": [
       {
        "title": "L’essenziale",
-       "body": "Da 3 a 5 giocatori. A ogni mano, un giocatore prende: gioca da solo contro tutti gli altri. Per riuscire deve raccogliere abbastanza punti, e la soglia dipende da quanti onori ha nelle sue prese."
+       "body": "Da 3 a 5 giocatori. A ogni mano, un giocatore prende e gioca contro gli altri: da solo in 3 o 4, con un compagno segreto in 5. Per riuscire deve raccogliere abbastanza punti, e la soglia dipende da quanti onori ha nelle sue prese."
       },
       {
        "title": "Le carte",

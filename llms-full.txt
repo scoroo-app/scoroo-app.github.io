@@ -102,7 +102,7 @@ Classic or coinche, in teams
 
 3 to 5 players, official rules
 
-- **The basics**: 3 to 5 players. Each deal, one player takes: they play alone against everyone else. To win, they need enough points, and how many depends on the number of oudlers in their tricks.
+- **The basics**: 3 to 5 players. Each deal, one player takes and plays against the others: alone with 3 or 4 players, with a secret partner with 5. To win, they need enough points, and how many depends on the number of oudlers in their tricks.
 - **The cards**: 78 cards: four suits of 14 cards (king, queen, knight, jack, then 10 down to 1), 21 trumps and the Excuse. The three oudlers are the Petit (1 of trumps), the 21 and the Excuse.
 - **The deal**: The dealer deals the cards 3 at a time and sets a few aside along the way: that’s the dog. 6 cards with 3 or 4 players, 3 cards with 5.
 - **The bidding**: In turn, each player passes or bids a contract higher than the last one: Small and Guard: the taker adds the dog to their hand, then discards the same number of cards. Guard without: the dog stays hidden, but its points go to the taker. Guard against: the dog stays hidden and its points go to the defence.
@@ -271,7 +271,7 @@ Exactly 50, throw by throw
 #### Conquest
 
 - **Your territory**: Everyone starts with one number and 3 lives, in their colour on the board. If it falls, you are out.
-- **Expand**: Aim at a number next to your territories: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it lives back (3 at most).
+- **Expand**: Aim at a number next to your territories, here the 9 or the 5 beside the 12: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it as many lives back (3 at most).
 - **Attacking**: An opponent's territory next to yours loses 1 life per hit, 2 for a double, 3 for a treble. At 0 it is yours; if it was their starting number, that opponent is out.
 - **The bull**: The bull has a single life: whoever hits it takes it, and can then aim at any number.
 - **Winning**: The last player standing wins. With a time limit, the most territories wins, then the most lives.
