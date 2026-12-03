@@ -181,8 +181,8 @@
       {
        "title": "L’essentiel",
        "body": "Deux équipes de deux s’affrontent en plusieurs manches. La première équipe à 1000 points gagne.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "Les partenaires sont face à face. Le donneur (D) commence par le joueur à sa droite, puis on tourne dans le sens inverse des aiguilles d’une montre."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "Les partenaires sont face à face. Le donneur (D) commence par le joueur à sa gauche, puis on tourne dans le sens des aiguilles d’une montre."
       },
       {
        "title": "La distribution",
@@ -192,7 +192,7 @@
       },
       {
        "title": "Qui prend ?",
-       "body": "En commençant à droite du donneur, chacun peut « prendre » la carte retournée : sa couleur devient l’atout. Si personne n’en veut, on refait un tour, et cette fois on peut choisir une autre couleur. Toujours personne ? On redistribue."
+       "body": "En commençant à gauche du donneur, chacun peut « prendre » la carte retournée : sa couleur devient l’atout. Si personne n’en veut, on refait un tour, et cette fois on peut choisir une autre couleur. Toujours personne ? On redistribue."
       },
       {
        "title": "Fin de la distribution",
@@ -200,7 +200,7 @@
       },
       {
        "title": "Jouer les plis",
-       "body": "Le joueur à droite du donneur entame. Ensuite :",
+       "body": "Le joueur à gauche du donneur entame. Ensuite :",
        "points": [
         "Fournissez la couleur demandée.",
         "Vous ne l’avez pas ? Coupez avec un atout, sauf si votre partenaire est déjà maître du pli.",
@@ -229,8 +229,8 @@
       {
        "title": "L’essentiel",
        "body": "Deux équipes de deux. Avant chaque manche, les équipes annoncent un contrat : le nombre de points qu’elles s’engagent à faire. La première équipe à 1000 points gagne.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "Les partenaires sont face à face. Le donneur (D) commence par le joueur à sa droite, puis on tourne dans le sens inverse des aiguilles d’une montre."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "Les partenaires sont face à face. Le donneur (D) commence par le joueur à sa gauche, puis on tourne dans le sens des aiguilles d’une montre."
       },
       {
        "title": "La distribution",
@@ -240,7 +240,7 @@
       },
       {
        "title": "Les enchères",
-       "body": "En commençant à droite du donneur, chacun annonce un contrat ou passe. Un contrat, c’est un nombre de points (80, 90… jusqu’à 160, ou capot) avec un atout : une couleur, sans atout ou tout atout. Chaque annonce doit dépasser la précédente, et les enchères s’arrêtent après trois « passe ».",
+       "body": "En commençant à gauche du donneur, chacun annonce un contrat ou passe. Un contrat, c’est un nombre de points (80, 90… jusqu’à 160, ou capot) avec un atout : une couleur, sans atout ou tout atout. Chaque annonce doit dépasser la précédente, et les enchères s’arrêtent après trois « passe ».",
        "figure": "img/rules/6920787a797.webp",
        "caption": "L’équipe qui a dit 110 à cœur doit faire au moins 110 points."
       },
@@ -250,7 +250,7 @@
       },
       {
        "title": "Jouer les plis",
-       "body": "Le joueur à droite du donneur entame. Ensuite :",
+       "body": "Le joueur à gauche du donneur entame. Ensuite :",
        "points": [
         "Fournissez la couleur demandée.",
         "Vous ne l’avez pas ? Coupez avec un atout, sauf si votre partenaire est déjà maître du pli.",
@@ -953,8 +953,8 @@
       {
        "title": "The basics",
        "body": "Two teams of two play several rounds. The first team to 1000 points wins.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "Partners sit opposite each other. The dealer (D) starts with the player on their right, then it goes round anticlockwise."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "Partners sit opposite each other. The dealer (D) starts with the player on their left, then it goes round clockwise."
       },
       {
        "title": "The deal",
@@ -964,7 +964,7 @@
       },
       {
        "title": "Who takes?",
-       "body": "Starting to the dealer’s right, each player can “take” the turned-up card: its suit becomes trumps. If nobody wants it, you go round again, and this time you can pick another suit. Still nobody? Deal again."
+       "body": "Starting to the dealer’s left, each player can “take” the turned-up card: its suit becomes trumps. If nobody wants it, you go round again, and this time you can pick another suit. Still nobody? Deal again."
       },
       {
        "title": "Finishing the deal",
@@ -972,7 +972,7 @@
       },
       {
        "title": "Playing the tricks",
-       "body": "The player to the dealer’s right leads. Then:",
+       "body": "The player to the dealer’s left leads. Then:",
        "points": [
         "Follow the suit that was led.",
         "Can’t? Trump it, unless your partner is already winning the trick.",
@@ -1001,8 +1001,8 @@
       {
        "title": "The basics",
        "body": "Two teams of two. Before each round, the teams bid a contract: the number of points they promise to make. The first team to 1000 points wins.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "Partners sit opposite each other. The dealer (D) starts with the player on their right, then it goes round anticlockwise."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "Partners sit opposite each other. The dealer (D) starts with the player on their left, then it goes round clockwise."
       },
       {
        "title": "The deal",
@@ -1012,7 +1012,7 @@
       },
       {
        "title": "The bidding",
-       "body": "Starting to the dealer’s right, each player bids a contract or passes. A contract is a number of points (80, 90… up to 160, or capot) plus a trump: a suit, no trump or all trump. Each bid must beat the last one, and the bidding ends after three passes.",
+       "body": "Starting to the dealer’s left, each player bids a contract or passes. A contract is a number of points (80, 90… up to 160, or capot) plus a trump: a suit, no trump or all trump. Each bid must beat the last one, and the bidding ends after three passes.",
        "figure": "img/rules/181e657f479.webp",
        "caption": "The team that bid 110 in hearts must make at least 110 points."
       },
@@ -1022,7 +1022,7 @@
       },
       {
        "title": "Playing the tricks",
-       "body": "The player to the dealer’s right leads. Then:",
+       "body": "The player to the dealer’s left leads. Then:",
        "points": [
         "Follow the suit that was led.",
         "Can’t? Trump it, unless your partner is already winning the trick.",
@@ -1725,8 +1725,8 @@
       {
        "title": "Lo esencial",
        "body": "Dos equipos de dos se enfrentan en varias rondas. Gana el primer equipo que llegue a 1000 puntos.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "Los compañeros se sientan uno frente al otro. El que reparte (D) empieza por el jugador de su derecha y luego se sigue en sentido contrario a las agujas del reloj."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "Los compañeros se sientan uno frente al otro. El que reparte (D) empieza por el jugador de su izquierda y luego se sigue en el sentido de las agujas del reloj."
       },
       {
        "title": "El reparto",
@@ -1736,7 +1736,7 @@
       },
       {
        "title": "¿Quién toma?",
-       "body": "Empezando por la derecha del que reparte, cada uno puede «tomar» la carta volteada: su palo pasa a ser el triunfo. Si nadie la quiere, se da otra vuelta, y esta vez se puede elegir otro palo. ¿Sigue sin quererla nadie? Se vuelve a repartir."
+       "body": "Empezando por la izquierda del que reparte, cada uno puede «tomar» la carta volteada: su palo pasa a ser el triunfo. Si nadie la quiere, se da otra vuelta, y esta vez se puede elegir otro palo. ¿Sigue sin quererla nadie? Se vuelve a repartir."
       },
       {
        "title": "Fin del reparto",
@@ -1744,7 +1744,7 @@
       },
       {
        "title": "Jugar las bazas",
-       "body": "Sale el jugador a la derecha del que reparte. Después:",
+       "body": "Sale el jugador a la izquierda del que reparte. Después:",
        "points": [
         "Sigue el palo pedido.",
         "¿No lo tienes? Falla con un triunfo, salvo si tu compañero ya va ganando la baza.",
@@ -1773,8 +1773,8 @@
       {
        "title": "Lo esencial",
        "body": "Dos equipos de dos. Antes de cada ronda, los equipos anuncian un contrato: los puntos que se comprometen a hacer. Gana el primer equipo que llegue a 1000 puntos.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "Los compañeros se sientan uno frente al otro. El que reparte (D) empieza por el jugador de su derecha y luego se sigue en sentido contrario a las agujas del reloj."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "Los compañeros se sientan uno frente al otro. El que reparte (D) empieza por el jugador de su izquierda y luego se sigue en el sentido de las agujas del reloj."
       },
       {
        "title": "El reparto",
@@ -1784,7 +1784,7 @@
       },
       {
        "title": "La subasta",
-       "body": "Empezando por la derecha del que reparte, cada uno anuncia un contrato o pasa. Un contrato es un número de puntos (80, 90… hasta 160, o capot) con un triunfo: un palo, sin triunfo o todo triunfo. Cada anuncio tiene que superar al anterior, y la subasta termina tras tres «paso».",
+       "body": "Empezando por la izquierda del que reparte, cada uno anuncia un contrato o pasa. Un contrato es un número de puntos (80, 90… hasta 160, o capot) con un triunfo: un palo, sin triunfo o todo triunfo. Cada anuncio tiene que superar al anterior, y la subasta termina tras tres «paso».",
        "figure": "img/rules/6e95adad366.webp",
        "caption": "El equipo que ha dicho 110 a corazones tiene que hacer al menos 110 puntos."
       },
@@ -1794,7 +1794,7 @@
       },
       {
        "title": "Jugar las bazas",
-       "body": "Sale el jugador a la derecha del que reparte. Después:",
+       "body": "Sale el jugador a la izquierda del que reparte. Después:",
        "points": [
         "Sigue el palo pedido.",
         "¿No lo tienes? Falla con un triunfo, salvo si tu compañero ya va ganando la baza.",
@@ -2497,8 +2497,8 @@
       {
        "title": "Das Wichtigste",
        "body": "Zwei Teams zu zweit spielen mehrere Runden gegeneinander. Das erste Team mit 1000 Punkten gewinnt.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Rechten, danach geht es gegen den Uhrzeigersinn weiter."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Linken, danach geht es im Uhrzeigersinn weiter."
       },
       {
        "title": "Das Austeilen",
@@ -2508,7 +2508,7 @@
       },
       {
        "title": "Wer nimmt?",
-       "body": "Rechts vom Geber beginnend kann jeder die aufgedeckte Karte „nehmen“: Ihre Farbe wird Trumpf. Will sie keiner, gibt es eine zweite Runde, und diesmal darf man eine andere Farbe wählen. Immer noch keiner? Dann wird neu gegeben."
+       "body": "Links vom Geber beginnend kann jeder die aufgedeckte Karte „nehmen“: Ihre Farbe wird Trumpf. Will sie keiner, gibt es eine zweite Runde, und diesmal darf man eine andere Farbe wählen. Immer noch keiner? Dann wird neu gegeben."
       },
       {
        "title": "Fertig austeilen",
@@ -2516,7 +2516,7 @@
       },
       {
        "title": "Stiche spielen",
-       "body": "Der Spieler rechts vom Geber spielt aus. Danach gilt:",
+       "body": "Der Spieler links vom Geber spielt aus. Danach gilt:",
        "points": [
         "Bediene die ausgespielte Farbe.",
         "Du hast sie nicht? Dann trumpfe, außer dein Partner hat den Stich schon sicher.",
@@ -2545,8 +2545,8 @@
       {
        "title": "Das Wichtigste",
        "body": "Zwei Teams zu zweit. Vor jeder Runde sagen die Teams einen Kontrakt an: wie viele Punkte sie mindestens machen wollen. Das erste Team mit 1000 Punkten gewinnt.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Rechten, danach geht es gegen den Uhrzeigersinn weiter."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Linken, danach geht es im Uhrzeigersinn weiter."
       },
       {
        "title": "Das Austeilen",
@@ -2556,7 +2556,7 @@
       },
       {
        "title": "Das Reizen",
-       "body": "Rechts vom Geber beginnend sagt jeder einen Kontrakt an oder passt. Ein Kontrakt ist eine Punktzahl (80, 90… bis 160 oder Capot) mit einem Trumpf: einer Farbe, Ohne Trumpf oder Alles Trumpf. Jede Ansage muss die vorige überbieten, und nach dreimal „Passe“ ist das Reizen vorbei.",
+       "body": "Links vom Geber beginnend sagt jeder einen Kontrakt an oder passt. Ein Kontrakt ist eine Punktzahl (80, 90… bis 160 oder Capot) mit einem Trumpf: einer Farbe, Ohne Trumpf oder Alles Trumpf. Jede Ansage muss die vorige überbieten, und nach dreimal „Passe“ ist das Reizen vorbei.",
        "figure": "img/rules/6920787a797.webp",
        "caption": "Das Team, das 110 in Herz angesagt hat, muss mindestens 110 Punkte machen."
       },
@@ -2566,7 +2566,7 @@
       },
       {
        "title": "Stiche spielen",
-       "body": "Der Spieler rechts vom Geber spielt aus. Danach gilt:",
+       "body": "Der Spieler links vom Geber spielt aus. Danach gilt:",
        "points": [
         "Bediene die ausgespielte Farbe.",
         "Du hast sie nicht? Dann trumpfe, außer dein Partner hat den Stich schon sicher.",
@@ -3269,8 +3269,8 @@
       {
        "title": "L’essenziale",
        "body": "Due squadre da due si sfidano in più mani. Vince la prima squadra che arriva a 1000 punti.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua destra, poi si gira in senso antiorario."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua sinistra, poi si gira in senso orario."
       },
       {
        "title": "La distribuzione",
@@ -3280,7 +3280,7 @@
       },
       {
        "title": "Chi prende?",
-       "body": "Partendo da destra del mazziere, ognuno può «prendere» la carta scoperta: il suo seme diventa l’atout. Se nessuno la vuole, si fa un altro giro, e stavolta si può scegliere un altro seme. Ancora nessuno? Si ridistribuisce."
+       "body": "Partendo da sinistra del mazziere, ognuno può «prendere» la carta scoperta: il suo seme diventa l’atout. Se nessuno la vuole, si fa un altro giro, e stavolta si può scegliere un altro seme. Ancora nessuno? Si ridistribuisce."
       },
       {
        "title": "Fine della distribuzione",
@@ -3288,7 +3288,7 @@
       },
       {
        "title": "Giocare le prese",
-       "body": "Apre il giocatore a destra del mazziere. Poi:",
+       "body": "Apre il giocatore a sinistra del mazziere. Poi:",
        "points": [
         "Rispondi al seme richiesto.",
         "Non ce l’hai? Taglia con un atout, a meno che il tuo compagno non stia già vincendo la presa.",
@@ -3317,8 +3317,8 @@
       {
        "title": "L’essenziale",
        "body": "Due squadre da due. Prima di ogni mano, le squadre dichiarano un contratto: i punti che si impegnano a fare. Vince la prima squadra che arriva a 1000 punti.",
-       "figure": "img/rules/49fed2befd1.webp",
-       "caption": "I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua destra, poi si gira in senso antiorario."
+       "figure": "img/rules/6e8c71e51a.webp",
+       "caption": "I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua sinistra, poi si gira in senso orario."
       },
       {
        "title": "La distribuzione",
@@ -3328,7 +3328,7 @@
       },
       {
        "title": "L’asta",
-       "body": "Partendo da destra del mazziere, ognuno dichiara un contratto o passa. Un contratto è un numero di punti (80, 90… fino a 160, o capot) con un atout: un seme, senza atout o tutto atout. Ogni dichiarazione deve superare la precedente, e l’asta finisce dopo tre «passo».",
+       "body": "Partendo da sinistra del mazziere, ognuno dichiara un contratto o passa. Un contratto è un numero di punti (80, 90… fino a 160, o capot) con un atout: un seme, senza atout o tutto atout. Ogni dichiarazione deve superare la precedente, e l’asta finisce dopo tre «passo».",
        "figure": "img/rules/26dc067368d.webp",
        "caption": "La squadra che ha detto 110 a cuori deve fare almeno 110 punti."
       },
@@ -3338,7 +3338,7 @@
       },
       {
        "title": "Giocare le prese",
-       "body": "Apre il giocatore a destra del mazziere. Poi:",
+       "body": "Apre il giocatore a sinistra del mazziere. Poi:",
        "points": [
         "Rispondi al seme richiesto.",
         "Non ce l’hai? Taglia con un atout, a meno che il tuo compagno non stia già vincendo la presa.",

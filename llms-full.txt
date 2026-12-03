@@ -80,9 +80,9 @@ Classic or coinche, in teams
 
 - **The basics**: Two teams of two play several rounds. The first team to 1000 points wins.
 - **The deal**: You play with 32 cards, from 7 to ace. The dealer gives everyone 3 cards, then 2: each player has 5 cards. Then the top card of the deck is turned up in the middle of the table.
-- **Who takes?**: Starting to the dealer’s right, each player can “take” the turned-up card: its suit becomes trumps. If nobody wants it, you go round again, and this time you can pick another suit. Still nobody? Deal again.
+- **Who takes?**: Starting to the dealer’s left, each player can “take” the turned-up card: its suit becomes trumps. If nobody wants it, you go round again, and this time you can pick another suit. Still nobody? Deal again.
 - **Finishing the deal**: The taker picks up the turned-up card and gets 2 more cards; the others get 3. Everyone now has 8 cards.
-- **Playing the tricks**: The player to the dealer’s right leads. Then: Follow the suit that was led. Can’t? Trump it, unless your partner is already winning the trick. In trumps, play higher than the best trump on the table if you can. The highest card takes the trick, and its player leads the next one. The value of each card is in the game menu, under “Card values”.
+- **Playing the tricks**: The player to the dealer’s left leads. Then: Follow the suit that was led. Can’t? Trump it, unless your partner is already winning the trick. In trumps, play higher than the best trump on the table if you can. The highest card takes the trick, and its player leads the next one. The value of each card is in the game menu, under “Card values”.
 - **Scoring the round**: A round is worth 162 points, last trick included (the last trick earns 10). The taking team must score more than the other team, so at least 82 points. Made: each team scores its points. Failed: the takers go set and the defence scores all 162.
 - **Belote, rebelote and capot**: Got the king and queen of trumps? Say “belote” as you play the first one and “rebelote” with the second: your team gets 20 points. A team that takes every trick makes capot and scores 250 points instead of 162.
 
@@ -90,9 +90,9 @@ Classic or coinche, in teams
 
 - **The basics**: Two teams of two. Before each round, the teams bid a contract: the number of points they promise to make. The first team to 1000 points wins.
 - **The deal**: You play with 32 cards, from 7 to ace. The dealer deals the whole deck: 3 cards, then 2, then 3. Everyone has 8 cards, and no card is turned up.
-- **The bidding**: Starting to the dealer’s right, each player bids a contract or passes. A contract is a number of points (80, 90… up to 160, or capot) plus a trump: a suit, no trump or all trump. Each bid must beat the last one, and the bidding ends after three passes.
+- **The bidding**: Starting to the dealer’s left, each player bids a contract or passes. A contract is a number of points (80, 90… up to 160, or capot) plus a trump: a suit, no trump or all trump. Each bid must beat the last one, and the bidding ends after three passes.
 - **Coinche and surcoinche**: An opponent thinks the contract will fail? They call “coinche”: the round’s points are doubled and the bidding stops. The bidding team can answer with a “surcoinche”: everything is multiplied by 4.
-- **Playing the tricks**: The player to the dealer’s right leads. Then: Follow the suit that was led. Can’t? Trump it, unless your partner is already winning the trick. In trumps, play higher than the best trump on the table if you can. The highest card takes the trick, and its player leads the next one. The value of each card is in the game menu, under “Card values”.
+- **Playing the tricks**: The player to the dealer’s left leads. Then: Follow the suit that was led. Can’t? Trump it, unless your partner is already winning the trick. In trumps, play higher than the best trump on the table if you can. The highest card takes the trick, and its player leads the next one. The value of each card is in the game menu, under “Card values”.
 - **Scoring the round**: A round is worth 162 points, last trick included (the last trick earns 10). Contract made: the bidding team scores its contract plus its points, and the defence scores its own. Contract failed: the defence scores 160 plus the contract. Don’t forget the coinche (×2) and the surcoinche (×4).
 - **Declarations**: On the first trick, declare the combinations in your hand: Tierce (three cards in a row): 20 Fifty (four in a row): 50 Hundred (five in a row): 100 Four of a kind: 100, 150 for nines, 200 for jacks The bidding team’s declarations count towards its contract.
 - **The générale**: A 500-point contract: a single player of the team must take every trick.
