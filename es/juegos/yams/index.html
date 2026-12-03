@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       <div class="phone"><img src="../../../img/es_5_yams.webp" alt="Captura de pantalla de Scoroo : Yams" loading="lazy"></div>
     </div>
     <h2>Las reglas</h2>
-    <div class="rule"><h3>Objetivo</h3><p>Rellenar toda la hoja; gana el total más alto.</p></div><div class="rule"><h3>Un turno</h3><p>Lanza los 5 dados hasta tres veces, guardando los que quieras entre lanzamientos. Después hay que anotar el resultado en una casilla libre, o tachar una (0 puntos) si nada encaja.</p></div><div class="rule"><h3>Sección superior</h3><p>Del As al Seis: suma de los dados de ese valor. Bonus si la sección superior llega al umbral (35 puntos desde 63).</p></div><div class="rule"><h3>Sección inferior</h3><p>Trío, póker y chance: suma de los dados. Full, escalera menor, escalera mayor y Yams: valor fijo. Se puede tachar una casilla (0 puntos).</p></div>
+    <div class="rule"><h3>Lo esencial</h3><figure><img src="../../../img/rules/b5192099d65.webp" alt="Un full: tres 6 y dos 2" loading="lazy"><figcaption>Un full: tres 6 y dos 2</figcaption></figure><p>Con 5 dados, rellena las 13 casillas de tu hoja. Cuando todos han terminado, gana el total más alto.</p></div><div class="rule"><h3>En tu turno</h3><p>Tira los 5 dados. Puedes volver a tirar los que quieras, dos veces como mucho. Después anota el resultado en una casilla libre. ¿Nada encaja? Tacha una casilla: valdrá 0.</p></div><div class="rule"><h3>La sección superior</h3><p>De los Ases a los Seises, cuenta solo los dados de esa casilla: tres 5 en la casilla de los 5 son 15. Si la sección superior llega a 63 puntos, ganas 35 puntos de bonus.</p></div><div class="rule"><h3>La sección inferior</h3><figure><img src="../../../img/rules/0e5e38b2e04.webp" alt="Una escalera mayor" loading="lazy"><figcaption>Una escalera mayor</figcaption></figure><ul><li>Trío y póker: la suma de los 5 dados</li><li>Full (un trío y una pareja): 25</li><li>Escalera menor (4 dados seguidos): 30</li><li>Escalera mayor (5 dados seguidos): 40</li><li>Yams (5 dados iguales): 50</li><li>Chance: la suma de los 5 dados</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

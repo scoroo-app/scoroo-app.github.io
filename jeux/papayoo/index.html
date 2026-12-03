@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>But du jeu</h3><p>Avoir le moins de points après 4 manches.</p></div><div class="rule"><h3>Une manche</h3><p>On joue des plis en suivant la couleur demandée ; le plus fort de cette couleur ramasse le pli. Le dé désigne la couleur du Papayoo : son 7.</p></div><div class="rule"><h3>Points</h3><p>Seules comptent les Payoo (de 1 à 20, leur numéro) et le Papayoo (40 points). 250 points par manche.</p></div>
+    <div class="rule"><h3>L’essentiel</h3><p>De 3 à 8 joueurs. Un jeu de plis où il vaut mieux ne rien ramasser : les Payoo et le Papayoo coûtent des points. Après 4 manches, le plus petit total gagne.</p></div><div class="rule"><h3>Les cartes</h3><figure><img src="../../img/rules/b5203a56e8d.webp" alt="Une Payoo vaut son numéro" loading="lazy"><figcaption>Une Payoo vaut son numéro</figcaption></figure><p>60 cartes : quatre couleurs de 1 à 10 (pique, cœur, carreau, trèfle) et les Payoo, une cinquième couleur numérotée de 1 à 20. Toutes les cartes sont distribuées.</p></div><div class="rule"><h3>Avant de jouer</h3><figure><img src="../../img/rules/603a82e1c29.webp" alt="Le dé choisit lequel de ces 7 devient le Papayoo" loading="lazy"><figcaption>Le dé choisit lequel de ces 7 devient le Papayoo</figcaption></figure><p>Chacun choisit des cartes à passer à son voisin : 5 à 3 ou 4 joueurs, 4 à 5 joueurs, 3 de 6 à 8 joueurs. Puis on lance le dé : il désigne le Papayoo, le 7 de sa couleur, qui vaut 40 points.</p></div><div class="rule"><h3>Les plis</h3><p>Celui qui entame choisit une couleur, et les autres doivent la suivre s’ils le peuvent. Sinon, c’est le moment de se débarrasser d’une Payoo ! La plus forte carte de la couleur demandée remporte le pli.</p></div><div class="rule"><h3>Compter les points</h3><p>Chacun compte les Payoo de ses plis (leur numéro), plus 40 s’il a ramassé le Papayoo. Une manche distribue toujours 250 points en tout.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

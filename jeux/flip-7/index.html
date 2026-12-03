@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>But du jeu</h3><p>Être le premier à 200 points. À la fin de la manche où quelqu'un les atteint, le plus haut total gagne.</p></div><div class="rule"><h3>Un tour</h3><p>Chacun à son tour prend une carte ou s'arrête. Celui qui reçoit un numéro qu'il a déjà « saute » : il ne marque rien à cette manche.</p></div><div class="rule"><h3>Points de la manche</h3><p>On additionne ses numéros, puis les cartes bonus (+2 à +10, ×2). Sept numéros différents : Flip 7, la manche s'arrête aussitôt et le joueur gagne 15 points de plus.</p></div>
+    <div class="rule"><h3>L’essentiel</h3><p>Un jeu de stop ou encore : prenez des cartes pour marquer gros, mais jamais deux fois le même numéro. Dès qu’un joueur atteint 200 points, on finit la manche et le plus gros total gagne.</p></div><div class="rule"><h3>Stop ou encore ?</h3><figure><img src="../../img/rules/bc948951823.webp" alt="Un deuxième 7 : la manche est perdue" loading="lazy"><figcaption>Un deuxième 7 : la manche est perdue</figcaption></figure><p>Le donneur donne une carte face visible à chacun. Puis, à votre tour, vous en prenez une autre ou vous vous arrêtez pour garder vos points. Un numéro que vous avez déjà ? Vous sautez : 0 point pour cette manche.</p></div><div class="rule"><h3>Les cartes action</h3><ul><li>Freeze : le joueur visé s’arrête tout de suite et garde ses points.</li><li>Flip Three : il doit prendre trois cartes d’affilée.</li><li>Second Chance : elle annule un doublon, une seule fois.</li></ul></div><div class="rule"><h3>Compter la manche</h3><figure><img src="../../img/rules/3a2c1c94e3d.webp" alt="(4 + 9) × 2 + 6 = 32 points" loading="lazy"><figcaption>(4 + 9) × 2 + 6 = 32 points</figcaption></figure><p>Additionnez vos numéros, doublez le total avec le ×2, puis ajoutez les bonus. Sept numéros différents, c’est un Flip 7 : la manche s’arrête net et vous gagnez 15 points de plus.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

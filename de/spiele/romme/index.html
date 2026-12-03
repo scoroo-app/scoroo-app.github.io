@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Die Regeln</h2>
-    <div class="rule"><h3>Ziel</h3><p>Werde deine Karten los. Es zählen Strafpunkte: Die niedrigste Summe gewinnt.</p></div><div class="rule"><h3>Material</h3><p>Zwei Spiele mit 52 Karten plus Joker. Jeder bekommt 13 Karten; der Rest bildet den Nachziehstapel, und eine Karte wird aufgedeckt, um den Ablagestapel zu beginnen.</p></div><div class="rule"><h3>Ein Zug</h3><p>Eine Karte ziehen (vom Nachzieh- oder Ablagestapel), eventuell Kombinationen auslegen oder ausgelegte ergänzen, dann eine Karte abwerfen. Kombinationen: Folgen aus mindestens drei Karten derselben Farbe oder Drillinge und Vierlinge gleichen Werts. Der Joker ersetzt jede Karte.</p></div><div class="rule"><h3>Erstes Auslegen</h3><p>Zum ersten Auslegen braucht man oft mindestens 51 Punkte (Bilder 10, Asse 11) mit mindestens einer Folge ohne Joker. Jede Runde hat ihre Gewohnheiten: Richte dich nach deiner.</p></div><div class="rule"><h3>Eine Runde</h3><p>Wer zuerst alles ablegt, bekommt -50 Punkte. Die anderen zählen ihre Handkarten; wer nichts abgelegt hat, bekommt eine feste Strafe.</p></div><div class="rule"><h3>Hand-Rommé</h3><p>Alles auf einmal ablegen bringt einen Bonus oder verdoppelt die Strafpunkte der anderen, je nach Option.</p></div><div class="rule"><h3>Spielende</h3><p>Wer 0 Punkte erreicht, scheidet aus; wer zuletzt übrig ist, gewinnt.</p></div>
+    <div class="rule"><h3>Das Wichtigste</h3><p>Das Ziel: alle Karten in Kombinationen auslegen. Am Ende jeder Runde zählen die Karten auf der Hand als Strafpunkte. Die niedrigste Summe gewinnt.</p></div><div class="rule"><h3>Aufbau</h3><p>Zwei Spiele mit 52 Karten, plus Joker. Jeder bekommt 13 Karten. Der Rest bildet den Nachziehstapel, und eine Karte wird daneben aufgedeckt, um den Ablagestapel zu beginnen.</p></div><div class="rule"><h3>Die Kombinationen</h3><figure><img src="../../../img/rules/ee2a778f98f.webp" alt="Eine Herz-Folge und drei Könige" loading="lazy"><figcaption>Eine Herz-Folge und drei Könige</figcaption></figure><ul><li>Eine Folge: mindestens drei Karten in Folge, in derselben Farbe.</li><li>Ein Satz: drei oder vier Karten mit gleichem Wert, in verschiedenen Farben.</li><li>Der Joker ersetzt jede beliebige Karte.</li></ul></div><div class="rule"><h3>Du bist dran</h3><p>Zieh eine Karte, vom Nachziehstapel oder vom Ablagestapel. Lege Kombinationen aus, wenn du kannst, oder lege an die schon ausliegenden an, deine wie die der anderen. Zum Schluss wirfst du eine Karte ab.</p></div><div class="rule"><h3>Das erste Auslegen</h3><p>Zum ersten Auslegen brauchst du mindestens 51 Punkte (Bilder 10, Asse 11), mit einer Folge ohne Joker.</p></div><div class="rule"><h3>Rundenende</h3><p>Die Runde endet, sobald ein Spieler keine Karten mehr hat: Er bekommt -50 Punkte. Die anderen zählen die Karten, die sie noch auf der Hand haben.</p><p class="tip">💡 Wer nichts ausgelegt hat, bekommt 100 Strafpunkte.</p></div><div class="rule"><h3>Hand-Rommé</h3><p>Alle Karten auf einmal auslegen bringt -100 Punkte.</p></div><div class="rule"><h3>Spielende</h3><p>Hört auf, wann ihr wollt: Die niedrigste Summe gewinnt.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

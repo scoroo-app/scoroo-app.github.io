@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>But du jeu</h3><p>Avoir le plus de points après 10 manches. À la manche n, chacun reçoit n cartes.</p></div><div class="rule"><h3>Le pari</h3><p>Avant de jouer, chacun annonce en même temps le nombre de plis qu'il pense remporter (zéro compris).</p></div><div class="rule"><h3>Les cartes</h3><p>Il faut fournir la couleur demandée si possible. Le noir est l'atout. Les pirates battent les couleurs, le Skull King bat les pirates, les sirènes battent le Skull King. La fuite ne gagne jamais.</p></div><div class="rule"><h3>Points</h3><p>Pari réussi : 20 points par pli parié, plus les bonus. Pari manqué : −10 par pli d'écart. Pari de zéro : 10 points par carte s'il est réussi, −10 par carte sinon.</p></div><div class="rule"><h3>Bonus (pari réussi seulement)</h3><p>14 de couleur : +10<br>14 noir : +20<br>Sirène prise par un pirate : +20<br>Pirate pris par le Skull King : +30<br>Skull King pris par une sirène : +40<br>Butin : +20 pour chacun des deux joueurs liés<br>Kraken : le pli est détruit, personne ne le compte</p></div>
+    <div class="rule"><h3>L’essentiel</h3><p>Une partie se joue en 10 manches. À la manche 1, chacun reçoit 1 carte ; à la manche 2, 2 cartes, et ainsi de suite. Avant chaque manche, vous pariez sur le nombre de plis que vous allez remporter. Visez juste !</p></div><div class="rule"><h3>Le pari</h3><p>Regardez vos cartes, puis tout le monde tape trois fois du poing sur la table en criant « Yo-ho-ho ! » et montre son pari avec les doigts. Le poing fermé, c’est zéro.</p></div><div class="rule"><h3>Qui remporte le pli ?</h3><p>Suivez la couleur demandée si vous pouvez. Le noir est l’atout : il bat les trois autres couleurs. Les cartes spéciales passent par-dessus tout :</p><ul><li>La fuite ne gagne jamais.</li><li>Les pirates battent toutes les cartes de couleur.</li><li>Le Skull King bat les pirates.</li><li>Les sirènes battent le Skull King, mais perdent contre les pirates.</li></ul></div><div class="rule"><h3>Les points</h3><p>Pari réussi : 20 points par pli parié, plus les bonus. Pari raté : −10 par pli d’écart. Un pari de zéro rapporte 10 points par carte de la manche s’il est réussi, et en coûte autant sinon.</p><p class="tip">💡 Exemple : vous pariez 2 et faites 2 plis, +40. Vous en faites 3, −10.</p></div><div class="rule"><h3>Les bonus (pari réussi seulement)</h3><ul><li>14 de couleur : +10</li><li>14 noir : +20</li><li>Sirène prise par un pirate : +20</li><li>Pirate pris par le Skull King : +30</li><li>Skull King pris par une sirène : +40</li><li>Butin : +20 pour chacun des deux joueurs liés</li><li>Kraken : le pli est détruit, personne ne le compte</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

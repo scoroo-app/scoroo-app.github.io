@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Die Regeln</h2>
-    <div class="rule"><h3>Ziel</h3><p>Nach 10 Runden die meisten Punkte haben. In Runde n erhält jeder n Karten.</p></div><div class="rule"><h3>Die Ansage</h3><p>Vor dem Spiel sagen alle gleichzeitig an, wie viele Stiche sie machen werden (null eingeschlossen).</p></div><div class="rule"><h3>Die Karten</h3><p>Farbe bedienen, wenn möglich. Schwarz ist Trumpf. Piraten schlagen Farben, der Skull King schlägt Piraten, Meerjungfrauen schlagen den Skull King. Die Flucht gewinnt nie.</p></div><div class="rule"><h3>Punkte</h3><p>Ansage erfüllt: 20 Punkte pro angesagtem Stich plus Boni. Verfehlt: −10 pro Stich Abweichung. Null-Ansage: 10 pro Karte bei Erfolg, sonst −10 pro Karte.</p></div><div class="rule"><h3>Boni (nur bei erfüllter Ansage)</h3><p>Farb-14 : +10<br>Schwarze 14 : +20<br>Meerjungfrau von Pirat gefangen : +20<br>Pirat vom Skull King gefangen : +30<br>Skull King von Meerjungfrau gefangen : +40<br>Beute: +20 für beide verbundenen Spieler<br>Kraken: Der Stich wird zerstört, niemand zählt ihn</p></div>
+    <div class="rule"><h3>Das Wichtigste</h3><p>Eine Partie geht über 10 Runden. In Runde 1 bekommt jeder 1 Karte, in Runde 2 zwei Karten und so weiter. Vor jeder Runde sagst du an, wie viele Stiche du machen wirst. Ziel genau!</p></div><div class="rule"><h3>Die Ansage</h3><p>Schau dir deine Karten an, dann klopfen alle dreimal mit der Faust auf den Tisch, rufen „Yo-ho-ho!“ und zeigen ihre Ansage mit den Fingern. Die geschlossene Faust heißt null.</p></div><div class="rule"><h3>Wer gewinnt den Stich?</h3><p>Bediene die ausgespielte Farbe, wenn du kannst. Schwarz ist Trumpf: Es schlägt die drei anderen Farben. Die Sonderkarten stechen alles:</p><ul><li>Die Flucht gewinnt nie.</li><li>Piraten schlagen alle Farbkarten.</li><li>Der Skull King schlägt die Piraten.</li><li>Meerjungfrauen schlagen den Skull King, verlieren aber gegen Piraten.</li></ul></div><div class="rule"><h3>Die Punkte</h3><p>Ansage erfüllt: 20 Punkte pro angesagtem Stich, plus Boni. Ansage verfehlt: −10 pro Stich Abweichung. Eine Nullansage bringt 10 Punkte pro Karte der Runde, wenn sie klappt, und kostet genauso viel, wenn nicht.</p><p class="tip">💡 Beispiel: Du sagst 2 an und machst 2 Stiche, +40. Machst du 3, −10.</p></div><div class="rule"><h3>Die Boni (nur bei erfüllter Ansage)</h3><ul><li>Farb-14 : +10</li><li>Schwarze 14 : +20</li><li>Meerjungfrau von Pirat gefangen : +20</li><li>Pirat vom Skull King gefangen : +30</li><li>Skull King von Meerjungfrau gefangen : +40</li><li>Beute: +20 für beide verbundenen Spieler</li><li>Kraken: Der Stich wird zerstört, niemand zählt ihn</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

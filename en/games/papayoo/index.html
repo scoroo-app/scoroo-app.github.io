@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>The rules</h2>
-    <div class="rule"><h3>Goal</h3><p>Have the fewest points after 4 rounds.</p></div><div class="rule"><h3>A round</h3><p>Play tricks following the suit led; the highest card of that suit takes the trick. The die picks the Papayoo suit: its 7.</p></div><div class="rule"><h3>Points</h3><p>Only the Payoo cards (1 to 20, worth their number) and the Papayoo (40 points) count. 250 points per round.</p></div>
+    <div class="rule"><h3>The basics</h3><p>3 to 8 players. A trick-taking game where you’d rather take nothing: the Payoo and the Papayoo cost you points. After 4 rounds, the lowest total wins.</p></div><div class="rule"><h3>The cards</h3><figure><img src="../../../img/rules/b5203a56e8d.webp" alt="A Payoo is worth its number" loading="lazy"><figcaption>A Payoo is worth its number</figcaption></figure><p>60 cards: four suits from 1 to 10 (spades, hearts, diamonds, clubs) and the Payoo, a fifth suit numbered 1 to 20. All the cards are dealt.</p></div><div class="rule"><h3>Before playing</h3><figure><img src="../../../img/rules/603a82e1c29.webp" alt="The die picks which of these 7s becomes the Papayoo" loading="lazy"><figcaption>The die picks which of these 7s becomes the Papayoo</figcaption></figure><p>Everyone picks cards to pass to their neighbour: 5 with 3 or 4 players, 4 with 5 players, 3 with 6 to 8 players. Then roll the die: it picks the Papayoo, the 7 of that suit, worth 40 points.</p></div><div class="rule"><h3>The tricks</h3><p>The leader picks a suit, and the others must follow it if they can. If not, it’s time to get rid of a Payoo! The highest card of the suit led takes the trick.</p></div><div class="rule"><h3>Scoring</h3><p>Everyone counts the Payoo in their tricks (their numbers), plus 40 if they took the Papayoo. A round always hands out 250 points in all.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

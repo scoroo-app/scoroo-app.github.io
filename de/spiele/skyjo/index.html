@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Die Regeln</h2>
-    <div class="rule"><h3>Ziel</h3><p>Möglichst wenige Punkte. Das Spiel endet, wenn jemand 100 Punkte erreicht.</p></div><div class="rule"><h3>Aufbau</h3><p>Karten von -2 bis 12. Jeder legt 12 Karten verdeckt in 3 Reihen zu 4 aus und deckt zwei davon auf. Wer die höchste Summe hat, beginnt.</p></div><div class="rule"><h3>Ein Zug</h3><p>Nimm die Karte vom Ablagestapel oder vom Nachziehstapel und tausche sie gegen eine deiner Karten (die ersetzte Karte kommt auf den Ablagestapel). Du kannst die gezogene Karte auch abwerfen und eine deiner verdeckten Karten aufdecken. Drei gleiche Karten in einer Spalte werden abgeworfen.</p></div><div class="rule"><h3>Rundenende</h3><p>Sobald jemand alle Karten aufgedeckt hat, spielen alle anderen noch eine letzte Runde, dann werden alle Karten aufgedeckt.</p></div><div class="rule"><h3>Eine Runde</h3><p>Jeder zählt seine Karten zusammen. Wer die Runde beendet hat, bekommt doppelte Punkte, wenn er nicht der Niedrigste ist.</p></div>
+    <div class="rule"><h3>Das Wichtigste</h3><p>Das Ziel: so wenige Punkte wie möglich. Das Spiel endet, sobald ein Spieler 100 Punkte erreicht, und die niedrigste Summe gewinnt.</p></div><div class="rule"><h3>Aufbau</h3><figure><img src="../../../img/rules/f7477bd9f78.webp" alt="12 Karten, 2 davon aufgedeckt" loading="lazy"><figcaption>12 Karten, 2 davon aufgedeckt</figcaption></figure><p>Jeder legt 12 Karten verdeckt vor sich aus, in 3 Reihen zu 4, und deckt 2 davon auf. Wer mit seinen zwei Karten die höchste Summe hat, beginnt.</p></div><div class="rule"><h3>Du bist dran</h3><figure><img src="../../../img/rules/b152fcf456e.webp" alt="Drei gleiche Karten in einer Spalte: Sie verschwinden" loading="lazy"><figcaption>Drei gleiche Karten in einer Spalte: Sie verschwinden</figcaption></figure><p>Nimm die Karte vom Ablagestapel oder vom Nachziehstapel. Tausche sie gegen eine deiner Karten, verdeckt oder offen, die auf den Ablagestapel kommt. Kommt sie vom Nachziehstapel, darfst du sie auch abwerfen und eine deiner verdeckten Karten aufdecken.</p></div><div class="rule"><h3>Rundenende</h3><p>Sobald ein Spieler alle Karten aufgedeckt hat, sind die anderen noch einmal dran. Dann wird alles aufgedeckt, und jeder zählt seine Summe.</p><p class="tip">💡 Achtung: Wer zuerst fertig war, bekommt seine Punkte verdoppelt, wenn er nicht die niedrigste Summe hat (und sie positiv ist).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

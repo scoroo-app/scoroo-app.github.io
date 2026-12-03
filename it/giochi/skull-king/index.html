@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>Obiettivo</h3><p>Avere più punti dopo 10 mani. Alla mano n, ognuno riceve n carte.</p></div><div class="rule"><h3>La scommessa</h3><p>Prima di giocare, tutti annunciano insieme quante prese pensano di fare (zero compreso).</p></div><div class="rule"><h3>Le carte</h3><p>Si risponde al seme se possibile. Il nero è briscola. I pirati battono i semi, lo Skull King batte i pirati, le sirene battono lo Skull King. La fuga non vince mai.</p></div><div class="rule"><h3>Punti</h3><p>Scommessa riuscita: 20 punti per presa scommessa, più i bonus. Mancata: −10 per presa di scarto. Scommessa zero: 10 per carta se riuscita, −10 per carta altrimenti.</p></div><div class="rule"><h3>Bonus (solo con scommessa riuscita)</h3><p>14 di colore : +10<br>14 nero : +20<br>Sirena presa da un pirata : +20<br>Pirata preso dallo Skull King : +30<br>Skull King preso da una sirena : +40<br>Bottino: +20 per ciascuno dei due giocatori legati<br>Kraken: la presa è distrutta, nessuno la conta</p></div>
+    <div class="rule"><h3>L’essenziale</h3><p>Una partita si gioca in 10 mani. Alla mano 1 ognuno riceve 1 carta; alla mano 2, 2 carte, e così via. Prima di ogni mano scommetti su quante prese farai. Mira giusto!</p></div><div class="rule"><h3>La scommessa</h3><p>Guarda le tue carte, poi tutti battono tre volte il pugno sul tavolo gridando «Yo-ho-ho!» e mostrano la scommessa con le dita. Il pugno chiuso vale zero.</p></div><div class="rule"><h3>Chi vince la presa?</h3><p>Rispondi al seme richiesto se puoi. Il nero è briscola: batte gli altri tre semi. Le carte speciali stanno sopra a tutto:</p><ul><li>La fuga non vince mai.</li><li>I pirati battono tutte le carte dei semi.</li><li>Lo Skull King batte i pirati.</li><li>Le sirene battono lo Skull King, ma perdono contro i pirati.</li></ul></div><div class="rule"><h3>I punti</h3><p>Scommessa riuscita: 20 punti per presa scommessa, più i bonus. Scommessa mancata: −10 per presa di scarto. Una scommessa zero vale 10 punti per carta della mano se riesce, e ne costa altrettanti se no.</p><p class="tip">💡 Esempio: scommetti 2 e fai 2 prese, +40. Ne fai 3, −10.</p></div><div class="rule"><h3>I bonus (solo con scommessa riuscita)</h3><ul><li>14 di colore : +10</li><li>14 nero : +20</li><li>Sirena presa da un pirata : +20</li><li>Pirata preso dallo Skull King : +30</li><li>Skull King preso da una sirena : +40</li><li>Bottino: +20 per ciascuno dei due giocatori legati</li><li>Kraken: la presa è distrutta, nessuno la conta</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

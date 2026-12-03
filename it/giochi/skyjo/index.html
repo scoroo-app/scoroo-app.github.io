@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>Obiettivo</h3><p>Avere meno punti. La partita finisce quando un giocatore arriva a 100 punti.</p></div><div class="rule"><h3>Preparazione</h3><p>Carte da -2 a 12. Ogni giocatore dispone 12 carte coperte in 3 file da 4, poi ne scopre due. Inizia chi ha il totale più alto.</p></div><div class="rule"><h3>Un turno</h3><p>Prendere la carta dagli scarti o dal mazzo e scambiarla con una delle proprie carte (la carta sostituita va negli scarti). Si può anche scartare la carta pescata e scoprire una delle proprie carte coperte. Tre carte uguali nella stessa colonna vengono scartate.</p></div><div class="rule"><h3>Fine della mano</h3><p>Appena un giocatore ha scoperto tutte le sue carte, ciascuno degli altri gioca un ultimo turno, poi tutte le carte vengono scoperte.</p></div><div class="rule"><h3>Una mano</h3><p>Ognuno somma le sue carte. Chi ha chiuso la mano vede il suo punteggio raddoppiato se non è il più basso.</p></div>
+    <div class="rule"><h3>L’essenziale</h3><p>L’obiettivo: avere meno punti possibile. La partita finisce appena qualcuno arriva a 100 punti, e vince il totale più basso.</p></div><div class="rule"><h3>Preparazione</h3><figure><img src="../../../img/rules/f7477bd9f78.webp" alt="12 carte, di cui 2 scoperte" loading="lazy"><figcaption>12 carte, di cui 2 scoperte</figcaption></figure><p>Ognuno dispone davanti a sé 12 carte coperte, in 3 file da 4, e ne scopre 2. Inizia chi ha il totale più alto con le sue due carte.</p></div><div class="rule"><h3>Al tuo turno</h3><figure><img src="../../../img/rules/b152fcf456e.webp" alt="Tre carte uguali in una colonna: spariscono" loading="lazy"><figcaption>Tre carte uguali in una colonna: spariscono</figcaption></figure><p>Prendi la carta degli scarti o quella del mazzo. Scambiala con una delle tue carte, coperta o no, che va negli scarti. Se viene dal mazzo, puoi anche scartarla e scoprire una delle tue carte coperte.</p></div><div class="rule"><h3>Fine della mano</h3><p>Appena qualcuno ha scoperto tutte le sue carte, gli altri giocano ancora un turno. Poi si scopre tutto e ognuno conta il suo totale.</p><p class="tip">💡 Attenzione: chi ha finito per primo raddoppia il punteggio se non ha il totale più basso (ed è positivo).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

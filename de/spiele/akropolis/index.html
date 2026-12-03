@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Die Regeln</h2>
-    <div class="rule"><h3>Ziel</h3><p>Die meisten Punkte am Spielende.</p></div><div class="rule"><h3>Ein Zug</h3><p>Nimm ein Plättchen aus drei Sechsecken vom Bauplatz: Das erste ist gratis, jedes weitere kostet einen Stein pro übersprungenem Plättchen. Lege es in deine Stadt, neben andere oder darauf, wobei es auf mindestens zwei verschiedenen Plättchen aufliegen muss. Einen Steinbruch abzudecken bringt einen Stein.</p></div><div class="rule"><h3>Höhe</h3><p>Ein Viertel im ersten Stock zählt 2, im zweiten 3 und so weiter: In die Höhe bauen lohnt sich.</p></div><div class="rule"><h3>Wertung</h3><p>Für jede Farbe: Sterne der Plätze × Wert der zählenden Viertel (jedes Viertel zählt seine Höhe). Plus 1 Punkt pro Stein.</p></div><div class="rule"><h3>Zählende Viertel</h3><p>Häuser: größte Gruppe. Märkte: kein Nachbarmarkt. Kasernen: am Rand. Tempel: ganz umbaut. Gärten: immer.</p></div><div class="rule"><h3>Gleichstand</h3><p>Wer die meisten Steine hat, gewinnt.</p></div>
+    <div class="rule"><h3>Das Wichtigste</h3><p>Jeder baut seine Stadt Plättchen für Plättchen. Wer am Ende der Partie die meisten Punkte hat, gewinnt.</p></div><div class="rule"><h3>Aufbau</h3><p>Jeder bekommt ein Startplättchen und Steine: 1 für den ersten Spieler, 2 für den zweiten und so weiter. Einige Plättchen werden aufgedeckt und bilden den Bauplatz.</p></div><div class="rule"><h3>Du bist dran</h3><p>Nimm ein Plättchen aus drei Sechsecken vom Bauplatz. Das erste ist gratis; jedes weiter hinten kostet einen Stein pro übersprungenem Plättchen. Leg es in deine Stadt, neben die anderen oder darauf, wobei es auf mindestens zwei Plättchen aufliegen muss. Einen Steinbruch abzudecken bringt einen Stein.</p></div><div class="rule"><h3>In die Höhe bauen</h3><p>Ein Viertel im ersten Stock zählt 2, im zweiten 3 und so weiter: Je höher, desto mehr bringt es.</p></div><div class="rule"><h3>Punkte zählen</h3><p>Multipliziere für jede Farbe die Sterne deiner Plätze mit dem Wert der zählenden Viertel. Dazu 1 Punkt pro Stein.</p><ul><li>Häuser: nur deine größte Gruppe.</li><li>Märkte: ohne anderen Markt daneben.</li><li>Kasernen: am Stadtrand.</li><li>Tempel: ganz umschlossen.</li><li>Gärten: immer.</li></ul><p class="tip">💡 Bei Gleichstand gewinnt, wer die meisten Steine hat.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

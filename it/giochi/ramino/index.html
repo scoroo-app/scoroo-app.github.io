@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>Obiettivo</h3><p>Liberarsi delle proprie carte. Si contano le penalità: vince il totale più basso.</p></div><div class="rule"><h3>Materiale</h3><p>Due mazzi da 52 carte e i jolly. Ogni giocatore riceve 13 carte; il resto forma il tallone e una carta viene scoperta per iniziare la pila degli scarti.</p></div><div class="rule"><h3>Un turno</h3><p>Pescare una carta (dal tallone o dagli scarti), eventualmente calare combinazioni o completare quelle già calate, poi scartare una carta. Combinazioni: scale di almeno tre carte dello stesso seme, oppure tris e poker dello stesso valore. Il jolly sostituisce qualsiasi carta.</p></div><div class="rule"><h3>Prima calata</h3><p>Per calare la prima volta servono spesso almeno 51 punti (figure 10, assi 11) con almeno una scala senza jolly. Ogni tavolo ha le sue abitudini: regolati sul tuo.</p></div><div class="rule"><h3>Una mano</h3><p>Il primo a calare tutto segna -50 punti. Gli altri contano le carte rimaste in mano; chi non ha calato niente prende una penalità fissa.</p></div><div class="rule"><h3>Ramino secco</h3><p>Calare tutto in una volta dà un bonus o raddoppia le penalità degli altri, secondo l'opzione scelta.</p></div><div class="rule"><h3>Fine partita</h3><p>Un giocatore che arriva a 0 punti è eliminato; vince l'ultimo rimasto in gara.</p></div>
+    <div class="rule"><h3>L’essenziale</h3><p>L’obiettivo: calare tutte le carte in combinazioni. A fine mano, le carte che ti restano in mano contano come penalità. Vince il totale più basso.</p></div><div class="rule"><h3>Preparazione</h3><p>Due mazzi da 52 carte, con i jolly. Ognuno riceve 13 carte. Il resto forma il tallone, e si scopre una carta accanto per iniziare gli scarti.</p></div><div class="rule"><h3>Le combinazioni</h3><figure><img src="../../../img/rules/fc9471d699e.webp" alt="Una scala a cuori e un tris di re" loading="lazy"><figcaption>Una scala a cuori e un tris di re</figcaption></figure><ul><li>Una scala: almeno tre carte in fila, dello stesso seme.</li><li>Un tris o un poker: tre o quattro carte dello stesso valore, di semi diversi.</li><li>Il jolly sostituisce qualsiasi carta.</li></ul></div><div class="rule"><h3>Al tuo turno</h3><p>Pesca una carta, dal tallone o dagli scarti. Cala combinazioni se puoi, o completa quelle già in tavola, tue o degli altri. Finisci scartando una carta.</p></div><div class="rule"><h3>La prima calata</h3><p>Per calare la prima volta servono almeno 51 punti (figure 10, assi 11), con una scala senza jolly.</p></div><div class="rule"><h3>Fine della mano</h3><p>La mano finisce appena un giocatore resta senza carte: segna -50 punti. Gli altri contano le carte che hanno ancora in mano.</p><p class="tip">💡 Chi non ha calato niente prende 100 punti di penalità.</p></div><div class="rule"><h3>Il ramino secco</h3><p>Calare tutte le carte in un colpo solo vale -100 punti.</p></div><div class="rule"><h3>Fine della partita</h3><p>Fermati quando vuoi: vince il totale più basso.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

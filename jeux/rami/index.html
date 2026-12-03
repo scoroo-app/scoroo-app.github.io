@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>But du jeu</h3><p>Se débarrasser de ses cartes. On compte des pénalités : le plus petit total gagne.</p></div><div class="rule"><h3>Matériel</h3><p>Deux jeux de 52 cartes et les jokers. Chaque joueur reçoit 13 cartes ; le reste forme la pioche, et une carte est retournée pour commencer la défausse.</p></div><div class="rule"><h3>Un tour</h3><p>Piocher une carte (pioche ou défausse), poser éventuellement des combinaisons ou compléter celles déjà posées, puis défausser une carte. Combinaisons : suites d'au moins trois cartes de la même couleur, ou brelans et carrés de même valeur. Le joker remplace n'importe quelle carte.</p></div><div class="rule"><h3>Première pose</h3><p>Pour poser la première fois, il faut souvent un total d'au moins 51 points (figures 10, as 11) avec au moins une suite sans joker. Les tables ont leurs habitudes : réglez-vous sur la vôtre.</p></div><div class="rule"><h3>Une manche</h3><p>Le premier à tout poser marque -50 points. Les autres comptent les cartes qu'il leur reste en main ; celui qui n'a rien posé prend une pénalité fixe.</p></div><div class="rule"><h3>Rami sec</h3><p>Tout poser d'un coup rapporte un bonus ou double les pénalités des autres, selon l'option choisie.</p></div><div class="rule"><h3>Fin de partie</h3><p>Un joueur qui atteint 0 points est éliminé ; le dernier en lice gagne.</p></div>
+    <div class="rule"><h3>L’essentiel</h3><p>Le but : poser toutes ses cartes en combinaisons. À la fin de chaque manche, les cartes qui restent en main comptent comme pénalités. Le plus petit total gagne.</p></div><div class="rule"><h3>Mise en place</h3><p>Deux jeux de 52 cartes, avec les jokers. Chacun reçoit 13 cartes. Le reste forme la pioche, et on retourne une carte à côté pour commencer la défausse.</p></div><div class="rule"><h3>Les combinaisons</h3><figure><img src="../../img/rules/fc9471d699e.webp" alt="Une suite à cœur et un brelan de rois" loading="lazy"><figcaption>Une suite à cœur et un brelan de rois</figcaption></figure><ul><li>Une suite : au moins trois cartes qui se suivent, de la même couleur.</li><li>Un brelan ou un carré : trois ou quatre cartes de même valeur, de couleurs différentes.</li><li>Le joker remplace n’importe quelle carte.</li></ul></div><div class="rule"><h3>À votre tour</h3><p>Piochez une carte, dans la pioche ou sur la défausse. Posez des combinaisons si vous le pouvez, ou complétez celles qui sont déjà sur la table, les vôtres comme celles des autres. Terminez en défaussant une carte.</p></div><div class="rule"><h3>La première pose</h3><p>Pour poser la première fois, il faut réunir au moins 51 points (figures 10, as 11), avec une suite sans joker.</p></div><div class="rule"><h3>Fin de la manche</h3><p>La manche s’arrête dès qu’un joueur n’a plus de cartes : il marque -50 points. Les autres comptent les cartes qui leur restent en main.</p><p class="tip">💡 Celui qui n’a rien posé prend 100 points de pénalité.</p></div><div class="rule"><h3>Le rami sec</h3><p>Poser toutes ses cartes d’un seul coup rapporte -100 points.</p></div><div class="rule"><h3>Fin de la partie</h3><p>Arrêtez quand vous voulez : le plus petit total gagne.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

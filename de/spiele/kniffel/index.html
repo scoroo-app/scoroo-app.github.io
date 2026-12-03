@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       <div class="phone"><img src="../../../img/de_5_yams.webp" alt="Screenshot von Scoroo : Kniffel" loading="lazy"></div>
     </div>
     <h2>Die Regeln</h2>
-    <div class="rule"><h3>Ziel</h3><p>Fülle den ganzen Block; die höchste Summe gewinnt.</p></div><div class="rule"><h3>Ein Zug</h3><p>Wirf die 5 Würfel bis zu dreimal und behalte zwischen den Würfen, welche du willst. Danach trägst du das Ergebnis in ein freies Feld ein oder streichst eines (0 Punkte), wenn nichts passt.</p></div><div class="rule"><h3>Oberer Teil</h3><p>Einser bis Sechser: Summe der Würfel dieser Zahl. Bonus, wenn der obere Teil die Schwelle erreicht (35 Punkte ab 63).</p></div><div class="rule"><h3>Unterer Teil</h3><p>Dreier-, Viererpasch und Chance: Summe der Würfel. Full House, kleine und große Straße, Kniffel: fester Wert. Ein Feld kann gestrichen werden (0 Punkte).</p></div>
+    <div class="rule"><h3>Das Wichtigste</h3><figure><img src="../../../img/rules/b5192099d65.webp" alt="Ein Full House: drei 6en und zwei 2en" loading="lazy"><figcaption>Ein Full House: drei 6en und zwei 2en</figcaption></figure><p>Mit 5 Würfeln füllst du die 13 Felder deines Blocks. Wenn alle fertig sind, gewinnt die höchste Summe.</p></div><div class="rule"><h3>Du bist dran</h3><p>Wirf die 5 Würfel. Du darfst beliebige davon nochmal werfen, höchstens zweimal. Dann trägst du das Ergebnis in ein freies Feld ein. Nichts passt? Streich ein Feld: Es zählt 0.</p></div><div class="rule"><h3>Der obere Teil</h3><p>Von Einsern bis Sechsern zählen nur die Würfel des Felds: drei 5en bei den Fünfern sind 15. Erreicht der obere Teil 63 Punkte, bekommst du 35 Bonuspunkte.</p></div><div class="rule"><h3>Der untere Teil</h3><figure><img src="../../../img/rules/0e5e38b2e04.webp" alt="Eine große Straße" loading="lazy"><figcaption>Eine große Straße</figcaption></figure><ul><li>Dreier- und Viererpasch: die Summe der 5 Würfel</li><li>Full House (ein Dreierpasch und ein Paar): 25</li><li>Kleine Straße (4 Würfel in Folge): 30</li><li>Große Straße (5 Würfel in Folge): 40</li><li>Kniffel (5 gleiche Würfel): 50</li><li>Chance: die Summe der 5 Würfel</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

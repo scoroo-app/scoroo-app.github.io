@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>The rules</h2>
-    <div class="rule"><h3>Goal</h3><p>Have the most points after 10 rounds. In round n, everyone gets n cards.</p></div><div class="rule"><h3>The bid</h3><p>Before playing, everyone announces at the same time how many tricks they expect to win (zero included).</p></div><div class="rule"><h3>The cards</h3><p>Follow the led suit if you can. Black is trump. Pirates beat suits, the Skull King beats pirates, mermaids beat the Skull King. Escape never wins.</p></div><div class="rule"><h3>Points</h3><p>Bid made: 20 points per bid trick, plus bonuses. Bid missed: −10 per trick off. Zero bid: 10 points per card if made, −10 per card otherwise.</p></div><div class="rule"><h3>Bonuses (successful bid only)</h3><p>Suit 14 : +10<br>Black 14 : +20<br>Mermaid taken by a pirate : +20<br>Pirate taken by the Skull King : +30<br>Skull King taken by a mermaid : +40<br>Loot: +20 for each of the two linked players<br>Kraken: the trick is destroyed, nobody counts it</p></div>
+    <div class="rule"><h3>The basics</h3><p>A game lasts 10 rounds. In round 1, everyone gets 1 card; in round 2, 2 cards, and so on. Before each round, you bid how many tricks you’ll win. Aim true!</p></div><div class="rule"><h3>The bid</h3><p>Look at your cards, then everyone bangs their fist on the table three times shouting “Yo-ho-ho!” and shows their bid with their fingers. A closed fist means zero.</p></div><div class="rule"><h3>Who wins the trick?</h3><p>Follow the suit led if you can. Black is trumps: it beats the other three suits. The special cards beat everything:</p><ul><li>Escape never wins.</li><li>Pirates beat every suit card.</li><li>The Skull King beats the pirates.</li><li>Mermaids beat the Skull King, but lose to the pirates.</li></ul></div><div class="rule"><h3>Points</h3><p>Bid made: 20 points per trick bid, plus bonuses. Bid missed: −10 per trick off. A zero bid earns 10 points per card in the round if you make it, and costs the same if you don’t.</p><p class="tip">💡 Example: you bid 2 and take 2 tricks, +40. You take 3, −10.</p></div><div class="rule"><h3>Bonuses (successful bid only)</h3><ul><li>Suit 14 : +10</li><li>Black 14 : +20</li><li>Mermaid taken by a pirate : +20</li><li>Pirate taken by the Skull King : +30</li><li>Skull King taken by a mermaid : +40</li><li>Loot: +20 for each of the two linked players</li><li>Kraken: the trick is destroyed, nobody counts it</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

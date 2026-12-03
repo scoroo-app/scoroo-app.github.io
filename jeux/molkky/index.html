@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>But du jeu</h3><p>Atteindre exactement 50 points.</p></div><div class="rule"><h3>Mise en place</h3><p>12 quilles numérotées sont serrées en triangle, à 3 ou 4 mètres de la ligne de lancer. Le mölkky se lance par en dessous. Après chaque lancer, les quilles tombées sont relevées là où elles sont tombées : le jeu s'éparpille peu à peu.</p></div><div class="rule"><h3>Un lancer</h3><p>Une quille seule : sa valeur. Plusieurs quilles : leur nombre.</p></div><div class="rule"><h3>Dépassement et ratés</h3><p>Au-delà du score à atteindre, on retombe à 25. Après 3 lancers ratés d'affilée, on est éliminé ou on repart à 0, selon l'option.</p></div>
+    <div class="rule"><h3>L’essentiel</h3><p>À tour de rôle, renversez des quilles avec le mölkky. Le premier à atteindre exactement 50 points gagne.</p></div><div class="rule"><h3>Mise en place</h3><figure><img src="../../img/rules/97242f55db8.webp" alt="Le 1 et le 2 devant, le 12 au cœur du triangle" loading="lazy"><figcaption>Le 1 et le 2 devant, le 12 au cœur du triangle</figcaption></figure><p>Serrez les 12 quilles en triangle, à 3 ou 4 mètres de la ligne de lancer. Le mölkky se lance par en dessous. Après chaque lancer, on relève les quilles là où elles sont tombées : le jeu s’éparpille peu à peu.</p></div><div class="rule"><h3>Compter un lancer</h3><p>Une seule quille tombée : elle vaut son numéro. Plusieurs : leur nombre. Faire tomber le 12 seul rapporte 12, mais le 12 et le 3 ensemble, seulement 2.</p></div><div class="rule"><h3>Trop de points, ou rien du tout</h3><p>Au-delà de 50, vous retombez à 25. Trois lancers ratés d’affilée, et vous êtes éliminé (ou vous repartez à 0, selon l’option).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

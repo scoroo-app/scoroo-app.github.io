@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Las reglas</h2>
-    <div class="rule"><h3>Objetivo</h3><p>Deshazte de tus cartas. Se cuentan penalizaciones: gana el total más bajo.</p></div><div class="rule"><h3>Material</h3><p>Dos barajas de 52 cartas y los comodines. Cada jugador recibe 13 cartas; el resto forma el mazo y se da la vuelta a una carta para empezar el descarte.</p></div><div class="rule"><h3>Un turno</h3><p>Roba una carta (del mazo o del descarte), baja combinaciones si quieres o completa las que ya están en la mesa, y luego descarta una carta. Combinaciones: escaleras de al menos tres cartas del mismo palo, o tríos y pókers del mismo valor. El comodín sustituye a cualquier carta.</p></div><div class="rule"><h3>Primera bajada</h3><p>Para bajar por primera vez, a menudo hacen falta al menos 51 puntos (figuras 10, ases 11) con al menos una escalera sin comodín. Cada mesa tiene sus costumbres: adáptate a la tuya.</p></div><div class="rule"><h3>Una ronda</h3><p>El primero en bajarlo todo se anota -50 puntos. Los demás cuentan las cartas que les quedan en la mano; quien no ha bajado nada recibe una penalización fija.</p></div><div class="rule"><h3>Cierre de mano</h3><p>Bajarlo todo de golpe da un bonus o dobla las penalizaciones de los demás, según la opción elegida.</p></div><div class="rule"><h3>Fin de la partida</h3><p>Quien llega a 0 puntos queda eliminado; gana el último que quede en juego.</p></div>
+    <div class="rule"><h3>Lo esencial</h3><p>El objetivo: bajar todas tus cartas en combinaciones. Al final de cada ronda, las cartas que te quedan en la mano cuentan como penalización. Gana el total más bajo.</p></div><div class="rule"><h3>Preparación</h3><p>Dos barajas de 52 cartas, con los comodines. Cada uno recibe 13 cartas. El resto forma el mazo, y se da la vuelta a una carta al lado para empezar el descarte.</p></div><div class="rule"><h3>Las combinaciones</h3><figure><img src="../../../img/rules/fc9471d699e.webp" alt="Una escalera de corazones y un trío de reyes" loading="lazy"><figcaption>Una escalera de corazones y un trío de reyes</figcaption></figure><ul><li>Una escalera: al menos tres cartas seguidas del mismo palo.</li><li>Un trío o un póker: tres o cuatro cartas del mismo valor, de palos distintos.</li><li>El comodín sustituye a cualquier carta.</li></ul></div><div class="rule"><h3>En tu turno</h3><p>Roba una carta, del mazo o del descarte. Baja combinaciones si puedes, o completa las que ya están en la mesa, tuyas o de los demás. Termina descartando una carta.</p></div><div class="rule"><h3>La primera bajada</h3><p>Para bajar por primera vez, necesitas al menos 51 puntos (figuras 10, ases 11), con una escalera sin comodín.</p></div><div class="rule"><h3>Fin de la ronda</h3><p>La ronda termina en cuanto un jugador se queda sin cartas: se anota -50 puntos. Los demás cuentan las cartas que les quedan en la mano.</p><p class="tip">💡 Quien no ha bajado nada recibe 100 puntos de penalización.</p></div><div class="rule"><h3>Cierre de mano</h3><p>Bajar todas tus cartas de golpe da -100 puntos.</p></div><div class="rule"><h3>Fin de la partida</h3><p>Para cuando quieras: gana el total más bajo.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

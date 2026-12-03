@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>The rules</h2>
-    <div class="rule"><h3>Goal</h3><p>Be the first to 200 points. At the end of the round in which someone reaches them, the highest total wins.</p></div><div class="rule"><h3>A turn</h3><p>In turn, each player takes a card or stops. Whoever gets a number they already have busts: they score nothing this round.</p></div><div class="rule"><h3>Round points</h3><p>Add up your numbers, then the bonus cards (+2 to +10, ×2). Seven different numbers: Flip 7, the round ends at once and the player scores 15 extra points.</p></div>
+    <div class="rule"><h3>The basics</h3><p>A push-your-luck game: take cards to score big, but never the same number twice. As soon as a player reaches 200 points, you finish the round and the highest total wins.</p></div><div class="rule"><h3>Stop or keep going?</h3><figure><img src="../../../img/rules/bc948951823.webp" alt="A second 7: the round is lost" loading="lazy"><figcaption>A second 7: the round is lost</figcaption></figure><p>The dealer gives everyone one card face up. Then, on your turn, you take another card or stop to bank your points. A number you already have? You bust: 0 points this round.</p></div><div class="rule"><h3>Action cards</h3><ul><li>Freeze: the targeted player stops right away and keeps their points.</li><li>Flip Three: they must take three cards in a row.</li><li>Second Chance: it cancels one duplicate, once.</li></ul></div><div class="rule"><h3>Scoring the round</h3><figure><img src="../../../img/rules/3a2c1c94e3d.webp" alt="(4 + 9) × 2 + 6 = 32 points" loading="lazy"><figcaption>(4 + 9) × 2 + 6 = 32 points</figcaption></figure><p>Add up your numbers, double the total with the ×2, then add the bonuses. Seven different numbers is a Flip 7: the round stops dead and you score 15 extra points.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

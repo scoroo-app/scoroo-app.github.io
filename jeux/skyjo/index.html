@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>But du jeu</h3><p>Avoir le moins de points. La partie s'arrête quand un joueur atteint 100 points.</p></div><div class="rule"><h3>Mise en place</h3><p>Cartes de -2 à 12. Chaque joueur pose 12 cartes face cachée en 3 rangées de 4, puis en retourne deux. Celui qui a le plus haut total commence.</p></div><div class="rule"><h3>Un tour</h3><p>Prendre la carte de la défausse ou de la pioche et l'échanger avec une de ses cartes (la carte remplacée va sur la défausse). On peut aussi défausser la carte piochée et retourner une de ses cartes cachées. Trois cartes identiques dans une même colonne sont défaussées.</p></div><div class="rule"><h3>Fin de manche</h3><p>Dès qu'un joueur a retourné toutes ses cartes, chacun des autres joue un dernier tour, puis toutes les cartes sont retournées.</p></div><div class="rule"><h3>Une manche</h3><p>Chacun compte la somme de ses cartes. Celui qui a terminé la manche voit son score doublé s'il n'est pas le plus bas.</p></div>
+    <div class="rule"><h3>L’essentiel</h3><p>Le but : avoir le moins de points possible. La partie s’arrête dès qu’un joueur atteint 100 points, et le plus petit total gagne.</p></div><div class="rule"><h3>Mise en place</h3><figure><img src="../../img/rules/f7477bd9f78.webp" alt="12 cartes, dont 2 retournées" loading="lazy"><figcaption>12 cartes, dont 2 retournées</figcaption></figure><p>Chacun pose devant lui 12 cartes face cachée, en 3 rangées de 4, et en retourne 2. Celui dont les deux cartes font le plus gros total commence.</p></div><div class="rule"><h3>À votre tour</h3><figure><img src="../../img/rules/b152fcf456e.webp" alt="Trois cartes identiques dans une colonne : elles disparaissent" loading="lazy"><figcaption>Trois cartes identiques dans une colonne : elles disparaissent</figcaption></figure><p>Prenez la carte de la défausse ou celle de la pioche. Échangez-la contre une de vos cartes, cachée ou non, qui part sur la défausse. Si elle vient de la pioche, vous pouvez aussi la jeter et retourner une de vos cartes cachées.</p></div><div class="rule"><h3>Fin de la manche</h3><p>Dès qu’un joueur a retourné toutes ses cartes, les autres jouent encore un tour. On retourne alors tout et chacun compte son total.</p><p class="tip">💡 Attention : celui qui a fini en premier voit son score doublé s’il n’a pas le plus petit total (et qu’il est positif).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

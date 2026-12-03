@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>Obiettivo</h3><p>Avere più punti a fine partita.</p></div><div class="rule"><h3>Un turno</h3><p>Prendere una tessera di tre esagoni dal cantiere: la prima è gratuita, ogni tessera più lontana costa una pietra per ogni tessera saltata. La si posa nella propria città, accanto alle altre o sopra, appoggiandola su almeno due tessere diverse. Coprire una cava fa guadagnare una pietra.</p></div><div class="rule"><h3>Altezza</h3><p>Un quartiere posato al primo piano vale 2, al secondo 3 e così via: costruire in altezza rende molto.</p></div><div class="rule"><h3>Calcolo</h3><p>Per ogni colore: stelle delle piazze × valore dei quartieri che contano (ogni quartiere vale la sua altezza). Più 1 punto per pietra.</p></div><div class="rule"><h3>Quartieri che contano</h3><p>Abitazioni: il gruppo più grande. Mercati: senza mercati vicini. Caserme: sul bordo. Templi: completamente circondati. Giardini: sempre.</p></div><div class="rule"><h3>Pareggio</h3><p>Vince il giocatore con più pietre.</p></div>
+    <div class="rule"><h3>L’essenziale</h3><p>Ognuno costruisce la sua città tessera dopo tessera. Alla fine della partita vince chi ha più punti.</p></div><div class="rule"><h3>Preparazione</h3><p>Ognuno riceve una tessera di partenza e delle pietre: 1 per il primo giocatore, 2 per il secondo, e così via. Si scoprono alcune tessere per formare il cantiere.</p></div><div class="rule"><h3>Al tuo turno</h3><p>Prendi una tessera di tre esagoni dal cantiere. La prima è gratis; ogni tessera più lontana costa una pietra per ogni tessera saltata. Posala nella tua città, accanto alle altre o sopra, appoggiandola su almeno due tessere. Coprire una cava ti fa guadagnare una pietra.</p></div><div class="rule"><h3>Costruire in altezza</h3><p>Un quartiere al primo piano vale 2, al secondo 3, e così via: più è alto, più rende.</p></div><div class="rule"><h3>Contare i punti</h3><p>Per ogni colore, moltiplica le stelle delle tue piazze per il valore dei quartieri che contano. Aggiungi 1 punto per pietra.</p><ul><li>Abitazioni: solo il tuo gruppo più grande.</li><li>Mercati: senza altri mercati accanto.</li><li>Caserme: sul bordo della città.</li><li>Templi: completamente circondati.</li><li>Giardini: sempre.</li></ul><p class="tip">💡 In caso di parità, vince chi ha più pietre.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

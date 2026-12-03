@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Las reglas</h2>
-    <div class="rule"><h3>Objetivo</h3><p>Ser el primero en llegar a 200 puntos. Al final de la ronda en que alguien los alcanza, gana el total más alto.</p></div><div class="rule"><h3>Un turno</h3><p>Por turnos, cada uno toma una carta o se planta. Quien recibe un número que ya tiene se pasa: no puntúa en esta ronda.</p></div><div class="rule"><h3>Puntos de la ronda</h3><p>Se suman los números y luego las cartas bonus (+2 a +10, ×2). Siete números distintos: Flip 7, la ronda acaba al instante y el jugador gana 15 puntos más.</p></div>
+    <div class="rule"><h3>Lo esencial</h3><p>Un juego de arriesgar o plantarse: coge cartas para sumar mucho, pero nunca dos veces el mismo número. En cuanto alguien llega a 200 puntos, se acaba la ronda y gana el total más alto.</p></div><div class="rule"><h3>¿Te plantas o sigues?</h3><figure><img src="../../../img/rules/bc948951823.webp" alt="Un segundo 7: ronda perdida" loading="lazy"><figcaption>Un segundo 7: ronda perdida</figcaption></figure><p>El que reparte da una carta boca arriba a cada uno. Luego, en tu turno, coges otra o te plantas para guardar tus puntos. ¿Un número que ya tienes? Te pasas: 0 puntos en esta ronda.</p></div><div class="rule"><h3>Las cartas de acción</h3><ul><li>Freeze: el jugador elegido se planta en el acto y guarda sus puntos.</li><li>Flip Three: tiene que coger tres cartas seguidas.</li><li>Second Chance: anula un número repetido, una sola vez.</li></ul></div><div class="rule"><h3>Contar la ronda</h3><figure><img src="../../../img/rules/3a2c1c94e3d.webp" alt="(4 + 9) × 2 + 6 = 32 puntos" loading="lazy"><figcaption>(4 + 9) × 2 + 6 = 32 puntos</figcaption></figure><p>Suma tus números, dobla el total con el ×2 y luego añade los bonus. Siete números distintos es un Flip 7: la ronda acaba en el acto y ganas 15 puntos más.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

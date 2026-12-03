@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>The rules</h2>
-    <div class="rule"><h3>Goal</h3><p>Get rid of your cards. Penalties are counted: the lowest total wins.</p></div><div class="rule"><h3>Components</h3><p>Two 52-card decks plus the jokers. Each player is dealt 13 cards; the rest forms the draw pile, and one card is turned up to start the discard pile.</p></div><div class="rule"><h3>A turn</h3><p>Draw a card (from the draw or discard pile), optionally lay down melds or add to those already on the table, then discard a card. Melds: runs of at least three cards of the same suit, or sets of three or four of the same rank. The joker replaces any card.</p></div><div class="rule"><h3>First meld</h3><p>To lay down for the first time, you often need a total of at least 51 points (face cards 10, aces 11) with at least one run without a joker. Every table has its own house rules: follow yours.</p></div><div class="rule"><h3>A round</h3><p>The first to lay everything down scores -50 points. The others count the cards left in hand; a player who laid nothing takes a fixed penalty.</p></div><div class="rule"><h3>Rummy in one go</h3><p>Laying everything down in one go earns a bonus or doubles the others' penalties, depending on the option.</p></div><div class="rule"><h3>Game over</h3><p>A player reaching 0 points is out; the last one standing wins.</p></div>
+    <div class="rule"><h3>The basics</h3><p>The goal: lay down all your cards in combinations. At the end of each round, the cards left in your hand count as penalties. Lowest total wins.</p></div><div class="rule"><h3>Setup</h3><p>Two 52-card decks, with the jokers. Everyone gets 13 cards. The rest makes the draw pile, and one card is turned up next to it to start the discard pile.</p></div><div class="rule"><h3>Combinations</h3><figure><img src="../../../img/rules/ee2a778f98f.webp" alt="A run in hearts and three kings" loading="lazy"><figcaption>A run in hearts and three kings</figcaption></figure><ul><li>A run: at least three cards in a row, of the same suit.</li><li>A set: three or four cards of the same value, in different suits.</li><li>A joker stands in for any card.</li></ul></div><div class="rule"><h3>On your turn</h3><p>Draw a card, from the draw pile or the discard pile. Lay down combinations if you can, or add to the ones already on the table, yours or anyone else’s. Finish by discarding a card.</p></div><div class="rule"><h3>Your first meld</h3><p>To lay down for the first time, you need at least 51 points (face cards 10, aces 11), including a run with no joker.</p></div><div class="rule"><h3>End of round</h3><p>The round ends as soon as a player has no cards left: they score -50 points. The others count the cards still in their hand.</p><p class="tip">💡 A player who hasn’t laid anything down takes a 100-point penalty.</p></div><div class="rule"><h3>Rummy in one go</h3><p>Laying down all your cards in one go earns -100 points.</p></div><div class="rule"><h3>End of the game</h3><p>Stop whenever you like: the lowest total wins.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

@@ -302,6 +302,13 @@ const GAME_STYLE = `
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -327,7 +334,14 @@ function buildGame(lang, g) {
     (several ? `<h3 class="variant">${esc(v.title)}</h3>` : '') +
     v.sections.map((x) => {
       const h = several ? 'h4' : 'h3';
-      return `<div class="rule"><${h}>${esc(x.title)}</${h}><p>${body(x.body)}</p></div>`;
+      // Dessin de l'appli (cartes, table, dés, cible…), légende en texte.
+      const figure = x.figure
+        ? `<figure><img src="${base}${x.figure}" alt="${esc(x.caption || x.title)}" loading="lazy">${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure>`
+        : '';
+      const text = x.body ? `<p>${body(x.body)}</p>` : '';
+      const list = x.points?.length ? `<ul>${x.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
+      const tip = x.tip ? `<p class="tip">💡 ${esc(x.tip)}</p>` : '';
+      return `<div class="rule"><${h}>${esc(x.title)}</${h}>${figure}${text}${list}${tip}</div>`;
     }).join('')).join('');
   const others = gamePages.filter((o) => o.page !== g.page).map((o) =>
     `<a href="${rel(current, gamePath(lang, o.page))}" style="--c:${o.c}"><span class="ms">${o.icon}</span>${esc(RULES[lang][o.page].label)}</a>`).join('');
@@ -559,7 +573,7 @@ ${pagesMd}`;
 fs.writeFileSync(path.join(OUT, 'llms.txt'), llms);
 
 const rulesMd = enGames.map(({ rules }) => `### ${rules.label}\n\n${rules.tagline}\n\n` + rules.variants.map((v) =>
-  (rules.variants.length > 1 ? `#### ${v.title}\n\n` : '') + v.sections.map((s) => `- **${s.title}**: ${s.body.replace(/\n+/g, ' ')}`).join('\n')).join('\n\n')).join('\n\n');
+  (rules.variants.length > 1 ? `#### ${v.title}\n\n` : '') + v.sections.map((s) => `- **${s.title}**: ${[s.body, ...(s.points || []), s.tip || ''].filter(Boolean).join(' ').replace(/\n+/g, ' ')}`).join('\n')).join('\n\n')).join('\n\n');
 const faqMd = en.faq.map(([q, a]) => `### ${q}\n\n${a}`).join('\n\n');
 const fr = I18N.fr;
 fs.writeFileSync(path.join(OUT, 'llms-full.txt'), `${llms}

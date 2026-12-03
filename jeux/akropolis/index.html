@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>But du jeu</h3><p>Avoir le plus de points en fin de partie.</p></div><div class="rule"><h3>Un tour</h3><p>Prendre une tuile de trois hexagones dans le chantier : la première est gratuite, chaque tuile plus loin coûte une pierre par tuile sautée. On la pose dans sa cité, à côté des autres ou par-dessus, en s'appuyant sur au moins deux tuiles différentes. Recouvrir une carrière rapporte une pierre.</p></div><div class="rule"><h3>Hauteur</h3><p>Un quartier posé au premier étage vaut 2, au deuxième 3, et ainsi de suite : construire en hauteur rapporte gros.</p></div><div class="rule"><h3>Calcul</h3><p>Pour chaque couleur : étoiles des places × valeur des quartiers qui comptent (chaque quartier vaut sa hauteur). Plus 1 point par pierre.</p></div><div class="rule"><h3>Quartiers qui comptent</h3><p>Habitations : le plus grand groupe. Marchés : sans marché voisin. Casernes : en bordure. Temples : entièrement entourés. Jardins : toujours.</p></div><div class="rule"><h3>Égalité</h3><p>Le joueur avec le plus de pierres l'emporte.</p></div>
+    <div class="rule"><h3>L’essentiel</h3><p>Chacun bâtit sa cité tuile après tuile. Le plus de points à la fin de la partie gagne.</p></div><div class="rule"><h3>Mise en place</h3><p>Chacun reçoit une tuile de départ et des pierres : 1 pour le premier joueur, 2 pour le deuxième, et ainsi de suite. On révèle quelques tuiles pour former le chantier.</p></div><div class="rule"><h3>À votre tour</h3><p>Prenez une tuile de trois hexagones dans le chantier. La première est gratuite ; chaque tuile plus loin coûte une pierre par tuile sautée. Posez-la dans votre cité, à côté des autres ou par-dessus, en vous appuyant sur au moins deux tuiles. Recouvrir une carrière rapporte une pierre.</p></div><div class="rule"><h3>Construire en hauteur</h3><p>Un quartier au premier étage vaut 2, au deuxième 3, et ainsi de suite : plus c’est haut, plus ça rapporte.</p></div><div class="rule"><h3>Compter les points</h3><p>Pour chaque couleur, multipliez les étoiles de vos places par la valeur des quartiers qui comptent. Ajoutez 1 point par pierre.</p><ul><li>Habitations : seulement votre plus grand groupe.</li><li>Marchés : sans autre marché à côté.</li><li>Casernes : au bord de la cité.</li><li>Temples : entièrement entourés.</li><li>Jardins : toujours.</li></ul><p class="tip">💡 En cas d’égalité, le plus de pierres l’emporte.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

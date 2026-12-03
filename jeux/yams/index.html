@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       <div class="phone"><img src="../../img/fr_5_yams.webp" alt="Capture d’écran de Scoroo : Yams" loading="lazy"></div>
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>But du jeu</h3><p>Remplir toute la feuille ; le plus haut total gagne.</p></div><div class="rule"><h3>Un tour</h3><p>Lancer les 5 dés jusqu'à trois fois, en gardant ceux qu'on veut entre deux lancers. Il faut ensuite inscrire le résultat dans une case libre, ou en barrer une (0 point) si rien ne convient.</p></div><div class="rule"><h3>Partie haute</h3><p>As à Six : somme des dés de la valeur. Bonus si la partie haute atteint le seuil (35 points dès 63).</p></div><div class="rule"><h3>Partie basse</h3><p>Brelan, carré et chance : somme des dés. Full, petite suite, grande suite et Yams : valeur fixe. Une case peut être barrée (0 point).</p></div>
+    <div class="rule"><h3>L’essentiel</h3><figure><img src="../../img/rules/b5192099d65.webp" alt="Un full : trois 6 et deux 2" loading="lazy"><figcaption>Un full : trois 6 et deux 2</figcaption></figure><p>Avec 5 dés, remplissez les 13 cases de votre feuille. Quand tout le monde a fini, le plus gros total gagne.</p></div><div class="rule"><h3>À votre tour</h3><p>Lancez les 5 dés. Vous pouvez relancer ceux que vous voulez, deux fois au plus. Inscrivez ensuite le résultat dans une case libre. Rien ne va ? Barrez une case : elle vaudra 0.</p></div><div class="rule"><h3>Le haut de la feuille</h3><p>Des As aux Six, ne comptez que les dés de la case : trois 5 dans la case des 5, c’est 15. Si le haut atteint 63 points, vous gagnez 35 points de bonus.</p></div><div class="rule"><h3>Le bas de la feuille</h3><figure><img src="../../img/rules/0e5e38b2e04.webp" alt="Une grande suite" loading="lazy"><figcaption>Une grande suite</figcaption></figure><ul><li>Brelan et carré : la somme des 5 dés</li><li>Full (un brelan et une paire) : 25</li><li>Petite suite (4 dés qui se suivent) : 30</li><li>Grande suite (5 dés qui se suivent) : 40</li><li>Yams (5 dés identiques) : 50</li><li>Chance : la somme des 5 dés</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

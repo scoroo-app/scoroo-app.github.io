@@ -305,6 +305,13 @@
   .rule { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 16px; padding: 16px 20px; margin-top: 12px; }
   .rule h3, .rule h4 { font-family: var(--display); letter-spacing: -0.02em; line-height: 1.08; margin: 0; font-size: 19px; font-weight: 700; }
   .rule p { margin: 6px 0 0; font-size: 16.5px; }
+  .rule figure { margin: 12px 0 4px; text-align: center; }
+  .rule figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 14px; }
+  .rule figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
+  .rule li { margin-top: 4px; }
+  .rule li::marker { color: var(--c); }
+  .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
@@ -347,7 +354,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>Obiettivo</h3><p>Arrivare per primi a 200 punti. Alla fine della mano in cui qualcuno li raggiunge, vince il totale più alto.</p></div><div class="rule"><h3>Un turno</h3><p>A turno ognuno prende una carta o si ferma. Chi riceve un numero che ha già sballa: non segna nulla in questa mano.</p></div><div class="rule"><h3>Punti della mano</h3><p>Si sommano i numeri, poi le carte bonus (da +2 a +10, ×2). Sette numeri diversi: Flip 7, la mano finisce subito e il giocatore prende 15 punti in più.</p></div>
+    <div class="rule"><h3>L’essenziale</h3><p>Un gioco da «stop o vai avanti»: prendi carte per fare tanti punti, ma mai due volte lo stesso numero. Appena qualcuno arriva a 200 punti, si finisce la mano e vince il totale più alto.</p></div><div class="rule"><h3>Stop o vai avanti?</h3><figure><img src="../../../img/rules/bc948951823.webp" alt="Un secondo 7: la mano è persa" loading="lazy"><figcaption>Un secondo 7: la mano è persa</figcaption></figure><p>Il mazziere dà una carta scoperta a ciascuno. Poi, al tuo turno, ne prendi un’altra o ti fermi per tenere i tuoi punti. Un numero che hai già? Sballi: 0 punti per questa mano.</p></div><div class="rule"><h3>Le carte azione</h3><ul><li>Freeze: il giocatore colpito si ferma subito e tiene i suoi punti.</li><li>Flip Three: deve prendere tre carte di fila.</li><li>Second Chance: annulla un doppione, una sola volta.</li></ul></div><div class="rule"><h3>Contare la mano</h3><figure><img src="../../../img/rules/3a2c1c94e3d.webp" alt="(4 + 9) × 2 + 6 = 32 punti" loading="lazy"><figcaption>(4 + 9) × 2 + 6 = 32 punti</figcaption></figure><p>Somma i tuoi numeri, raddoppia il totale con il ×2, poi aggiungi i bonus. Sette numeri diversi sono un Flip 7: la mano si ferma di colpo e guadagni 15 punti in più.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">
