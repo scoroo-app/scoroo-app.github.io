@@ -260,6 +260,22 @@
   .watchcompat { margin: 18px 0 0; color: var(--muted); font-size: 15px; }
   .watchsec .shot { flex-direction: column; align-items: center; gap: 22px; }
   .watchsec .chips { justify-content: center; margin-top: 0; }
+  /* Captures de l'appli de montre : écran rond dans un boîtier sombre (grand : le match ; bande : quatre écrans). */
+  .watchface { aspect-ratio: 1; border-radius: 50%; padding: 6%; background: radial-gradient(circle at 35% 30%, #3a4659, #111827 70%);
+    box-shadow: 0 22px 40px rgba(11,58,110,.28), inset 0 0 0 3px #4b5563; box-sizing: border-box; }
+  .watchface img { display: block; width: 100%; height: 100%; border-radius: 50%; }
+  .watchbig { position: relative; width: 250px; max-width: 72%; isolation: isolate; margin: 64px 0 76px; }
+  .watchbig::before, .watchbig::after { content: ""; position: absolute; left: 27%; right: 27%; height: 30%; background: #334155; z-index: -1; }
+  .watchbig::before { top: -22%; border-radius: 18px 18px 6px 6px; }
+  .watchbig::after { bottom: -22%; border-radius: 6px 6px 18px 18px; }
+  .watchbig .crown { position: absolute; right: -4.5%; top: 40%; width: 5%; height: 16%; border-radius: 4px; background: #64748b; }
+
+  .watchstrip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; margin-top: 48px; }
+  .watchstrip figure { margin: 0; text-align: center; }
+  .watchstrip .watchface { max-width: 190px; margin: 0 auto; }
+  .watchstrip figcaption { margin-top: 14px; font-weight: 700; font-size: 15px; }
+  .watchstrip figcaption small { display: block; margin-top: 2px; font-weight: 500; font-size: 13.5px; color: var(--muted); }
+  @media (max-width: 760px) { .watchstrip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; } }
   /* Bandeau « Nouveau » de l'en-tête, qui mène à la montre. */
   .newpill { display: inline-flex; align-items: center; gap: 8px; margin: 0 8px 10px 0; padding: 6px 8px 6px 6px; border-radius: 999px; text-decoration: none;
     background: rgba(255,170,10,.16); border: 1px solid rgba(255,209,102,.5); color: #fff; font-weight: 600; font-size: 14px; transition: background .15s; }
