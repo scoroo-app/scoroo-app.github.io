@@ -317,6 +317,7 @@
   .rest { display: flex; flex-wrap: wrap; justify-content: center; gap: calc(var(--u) * .3) calc(var(--u) * .5); margin-top: calc(var(--u) * .5); }
   .rest span { display: flex; align-items: center; gap: calc(var(--u) * .3); background: rgba(255,255,255,.08); border-radius: 999px;
     padding: calc(var(--u) * .2) calc(var(--u) * .5) calc(var(--u) * .2) calc(var(--u) * .2); font-size: calc(var(--u) * .62); font-weight: 700; }
+  .rest span.more { padding: calc(var(--u) * .2) calc(var(--u) * .6); font-weight: 800; min-height: calc(var(--u) * 1.1); }
   #confetti { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
   .cup-table .clock { float: right; font-weight: 900; font-variant-numeric: tabular-nums; }
 </style>
@@ -513,7 +514,8 @@
     // Au-delà de 6 joueurs, le classement prend toute la largeur (sur deux colonnes). Aux
     // fléchettes, la cible reste : le classement n'affiche alors que 6 joueurs, qui défilent avec
     // celui qui lance.
-    renderSide(everyone.length <= 6 || data.dartboard || data.sheet ? data : null);
+    // Feuille : à côté jusqu'à 8 joueurs (au-delà, ses colonnes seraient illisibles de loin).
+    renderSide(everyone.length <= 6 || data.dartboard || (data.sheet && everyone.length <= 8) ? data : null);
     const sideOn = !$('side').classList.contains('hidden');
     const players = data.dartboard && sideOn && everyone.length > 6 ? windowPlayers(everyone, 6) : everyone;
 
@@ -522,12 +524,22 @@
     // Beaucoup de joueurs : deux colonnes, pour que tout tienne au-dessus du bas de l'écran.
     // (À côté du panneau des manches, une seule colonne : sur deux, les noms étaient coupés.)
     const sideShown = !$('side').classList.contains('hidden');
-    const columns = players.length > 5 && width >= 640 && !sideShown ? 2 : 1;
-    const perColumn = Math.ceil(players.length / columns);
+    // Deux colonnes, ou trois et quatre (jusqu'à 25 joueurs) si les lignes y sont nettement plus
+    // hautes, comme dans l'appli.
     const gap = 16;
-    const columnW = (width - gap * (columns - 1)) / columns;
     // Comme dans l'appli : pas de ligne plus haute que le cinquième de sa largeur.
-    const rowH = Math.max(20, Math.min(height / Math.max(perColumn, 1), Math.max(36, columnW / 5), 220));
+    const rowFor = (c) => {
+      const w = (width - gap * (c - 1)) / c;
+      return Math.max(20, Math.min(height / Math.max(Math.ceil(players.length / c), 1), Math.min(220, Math.max(36, w / 5))));
+    };
+    let columns = 1;
+    if (players.length > 5 && width >= 640 && !sideShown) {
+      columns = 2;
+      for (let c = 3; c <= 4; c++) if (rowFor(c) > rowFor(columns) * 1.1) columns = c;
+    }
+    const perColumn = Math.ceil(players.length / columns);
+    const columnW = (width - gap * (columns - 1)) / columns;
+    const rowH = rowFor(columns);
     const seen = new Set();
     const toFit = [];
     // Points de la dernière manche : le meilleur en vert, le moins bon en rouge (le plus bas gagne :
@@ -911,7 +923,7 @@
     grid.style.gridTemplateRows = headH + 'px repeat(' + list.length + ', ' + rowH + 'px)';
     grid.innerHTML = '<span></span>' + targets.map((t, k) => cell(k, '<b>' + esc(t) + '</b>')).join('') + list.map((r, j) => {
       const even = j % 2 === 0 ? ' even' : '';
-      return '<span class="who' + even + '">' + avatarHtml(r, rowH * 0.8) + '</span>' + marksOf(r).map((m, k) => cell(k,
+      return '<span class="who' + even + '">' + avatarHtml(r, rowH * 0.9) + '</span>' + marksOf(r).map((m, k) => cell(k,
         '<span class="mark m' + Math.min(3, m) + '" style="width:' + mark + 'px;height:' + mark + 'px;color:' + esc(r.color) +
         (m >= 3 ? ';background:' + esc(r.color) + ';font-size:' + mark * 0.6 + 'px">✕' : '">') + '</span>', ' ln' + even)).join('');
     }).join('');
@@ -1055,7 +1067,10 @@
     el.classList.toggle('still', finaleFor === data.id);
     const places = f.places || [];
     const shown = new Set(places.map((p) => p.i));
-    const rest = (data.players || []).filter((p) => !shown.has(p.i)).slice(0, 8);
+    const others = (data.players || []).filter((p) => !shown.has(p.i));
+    // Plus de 8 joueurs sous le podium : les 7 suivants, puis « +n » pour les autres.
+    const rest = others.length > 8 ? others.slice(0, 7) : others;
+    const more = others.length > 8 ? '<span class="more">+' + (others.length - 7) + '</span>' : '';
     const u = Math.min(window.innerHeight * 0.05, window.innerWidth * 0.028);
     const colors = ['#ffb534', '#b8c2cf', '#d9935e'];
     // 7 Wonders Duel : la victoire immédiate (suprématie…), en pastille dorée sous le titre.
@@ -1063,7 +1078,7 @@
       ? '<div class="instant"><span>' + ({ science: '🧪', politics: '🗳️' }[f.instant.kind] || '🛡️') + '</span>' + esc(f.instant.label) + '</div>' : '';
     el.innerHTML = '<h2>' + esc(f.title) + '</h2>' + instant + (f.highlight ? '<div class="moment">' + esc(f.highlight) + '</div>' : '') +
       '<div class="podium"></div>' + (rest.length ? '<div class="rest">' + rest.map((p) => '<span>' + avatarHtml(p, u * 1.1) +
-      esc(p.rank) + '  ' + esc(p.name) + '  ·  ' + esc(p.score) + '</span>').join('') + '</div>' : '') + '<canvas id="confetti"></canvas>';
+      esc(p.rank) + '  ' + esc(p.name) + '  ·  ' + esc(p.score) + '</span>').join('') + more + '</div>' : '') + '<canvas id="confetti"></canvas>';
     const podium = el.querySelector('.podium');
     const H = podium.clientHeight || window.innerHeight * 0.5;
     // Même échelle pour les trois marches, calculée sur le premier (le plus haut) : le vainqueur
