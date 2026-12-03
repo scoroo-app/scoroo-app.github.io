@@ -1,0 +1,332 @@
+# Scoroo
+
+> Scoroo is a free score keeper app for Android and iPhone that counts the points of card, dice, board and darts games (Tarot, Belote, Skyjo, Papayoo, Yahtzee, Skull King, 7 Wonders, Mölkky, darts…), lets you create your own games, and scores tennis, padel, badminton, table tennis and pétanque on Wear OS and Apple Watch.
+
+## Key facts
+
+- What it is: a score keeper (score pad) app for card games, dice games, board games, darts and Mölkky. It applies each game's scoring rules, adds up the rounds and shows the winner, rankings and statistics.
+- Platforms: Android phones and tablets (Google Play, package com.scoroo.app), iPhone and iPad (App Store, id6826124200), Wear OS 3 or later smartwatches, Apple Watch Series 4 or later (watchOS 10 or later).
+- Download: https://scoroo.app/download/ (redirects to the right store) · Google Play: https://play.google.com/store/apps/details?id=com.scoroo.app · App Store: https://apps.apple.com/app/id6826124200
+- Languages: English, French, Spanish, German, Italian.
+- Price: free to download and to keep score in every game, with ads (at most one interstitial ad every 20 minutes, between games). Full version: one-time in-app purchase of €7.99, lifetime, no subscription, no ads. A rewarded video unlocks the full version for 30 minutes once a day.
+- Privacy: works offline and without an account; games are stored on the phone. An optional profile (first name, no password) is used for friends, live shared games and sync.
+- Developer: Scoroo, an independent developer based in Saint-Égrève, France. Contact: scoroo.app@gmail.com.
+- Social: https://www.instagram.com/scoroo_app/ · https://www.tiktok.com/@scoroo_app · https://www.youtube.com/@Scoroo-app
+
+## Supported games
+
+Each game has its real scoring rules and a dedicated way to enter points. Rules pages:
+
+- [Belote](https://scoroo.app/en/games/belote/) (also known as Coinche, Contrée): Classic or coinche, in teams. 4 players in 2 teams.
+- [French Tarot](https://scoroo.app/en/games/french-tarot/): 3 to 5 players, official rules.
+- [Rummy](https://scoroo.app/en/games/rummy/) (also known as Rami): Penalties, rummy in one go, elimination. 2 to 6 players.
+- [Dice game](https://scoroo.app/en/games/dice-game/) (also known as Yahtzee, Yams): The complete score sheet. 1 to 8 players.
+- [Skyjo](https://scoroo.app/en/games/skyjo/): Lowest score wins. 2 to 8 players.
+- [Flip 7](https://scoroo.app/en/games/flip-7/): Seven different numbers: +15. 2 to 18 players.
+- [Skull King](https://scoroo.app/en/games/skull-king/): Bids, tricks and pirate bonuses. 2 to 8 players (9 with the expansion).
+- [Papayoo](https://scoroo.app/en/games/papayoo/): Dodge the Payoo and the Papayoo. 3 to 8 players.
+- [7 Wonders](https://scoroo.app/en/games/7-wonders/): All expansions included. 2 to 8 players.
+- [7 Wonders Duel](https://scoroo.app/en/games/7-wonders-duel/): For two, with Pantheon and Agora. 2 players.
+- [Akropolis](https://scoroo.app/en/games/akropolis/): Stars × districts, plus stones. 2 to 4 players.
+- [Mölkky](https://scoroo.app/en/games/molkky/) (also known as Molkky): Exactly 50, throw by throw. 2 to 20 players or teams.
+- [Darts](https://scoroo.app/en/games/darts/): 501, Cricket, Killer and more. 1 to 12 players.
+- Custom: any other game, 1 to 25 players, by rounds, as a + / − counter or on a score sheet (also over several rounds), with teams. Ready-made templates such as pétanque, Scopa, Dutch and Rummikub.
+- Your own games: create a game with its name, logo, colour, players (up to 25), scoring rules, score sheet categories and rules text; share it with a QR code or a link. Friends play shared games for free.
+
+## Smartwatch app (Wear OS and Apple Watch, free)
+
+- Sports: tennis, padel, badminton, table tennis and pétanque, scored on the watch with one tap per point on your half of the screen.
+- Rules: games, sets, tie-breaks, super tie-break, advantage or golden point (and the padel star point), badminton to 21, 15 or 11 points, table tennis to 11 or 21 points, pétanque to 13 (or 11, 15) points with 1 to 6 players per team.
+- Singles and doubles: in doubles the watch shows who serves, who receives and who plays on the left or right.
+- Favourite matches: set up on the phone (players, sport, format), started with one tap on the watch, and shareable with friends.
+- Every match is sent to the phone's history, statistics and achievements.
+- Apple Watch: the session can be saved as a workout in Apple Health if the user chooses.
+
+## Main features
+
+- Game-specific entry: keypad that adds up ("12 + 8 + 5"), tap the cards in Skyjo, Flip 7 and Papayoo, tap the dartboard for darts, tap the fallen pins on the Mölkky pyramid, table view with the dealer for Belote, Tarot and Rummy.
+- Darts: 101, 301, 501, 701 (double out, optional double in) and High score (free); Cricket (with Cut-Throat), Killer, Shanghai, Conquest, Around the Clock, Halve-It and Golf (full version). Up to 12 players, checkout suggestions, darts stats (average, 180s, doubles, best checkout).
+- Skyjo with the optional expansion; Flip 7 with the Vengeance option (13, ÷2, negative cards) and brutal mode; Skull King with classic or Rascal scoring, advanced cards and the expansion; Belote and Coinche (contrée) with announcements, no-trump and all-trump; 7 Wonders with Leaders, Cities, Armada and Edifice; 7 Wonders Duel with Pantheon and Agora.
+- Game nights: each rematch is added to the night, with the night's standings after every game and a final podium (free).
+- Online play (free): friends added with a QR code or friend code, live shared games on several phones, invitations as notifications, shared tournaments.
+- Backup and sync (free): link the profile to a Google or Apple account and games, players, created games and settings sync across devices, including between Android and iPhone with a Google account. Export and import of a backup file.
+- Statistics: win rate, streaks, head-to-head, Elo rating per game, records, game-specific stats (detailed stats in the full version).
+- More than 80 achievements (free), memories (games with a note or a photo of the table), score chart, timers and time limits, home screen widget (Android and iPhone), free seasonal themes, five colour themes (full version), voice announcements (full version).
+- Tournaments (full version): knockout with seeds, consolation and third place, groups then bracket, Swiss rounds, mixed teams (mêlée), rotating tables for Tarot; several tables at once, timers, live sharing.
+- TV mode (full version): big scoreboard on the TV with Chromecast, AirPlay or a cable (HDMI, Miracast): standings, last rounds, dartboard, full score sheets, podium, tournament tables.
+- Phone and tablet layouts, portrait and landscape.
+
+## Free vs full version
+
+Free: Every game and its scoring rules; Watch app: racket sports and pétanque; Games created and shared by your friends; Friends, online play and invitations; Sync across your devices (Google or Apple account); Game nights, 80+ achievements, memories; Darts: 101 to 701 and High score; Score chart, timer, time limit; Coinche, Rummy options, seasonal themes; Result sharing, backup and import; The last 3 games in the history.
+
+Full version (€7.99, one time, for life): Full history and detailed statistics; Create and edit your own games; Big tournaments: groups, knockout, Swiss, mixed teams; TV mode and voice announcements; All darts modes, Tarot misères; Colour themes, share image templates; No ads.
+
+## Pages
+
+- [Home page (English)](https://scoroo.app/en/): Free score keeper app: Tarot, Belote, Papayoo, Skyjo, Yahtzee, Skull King, darts (501, Cricket, Killer)… Score tennis, padel and pétanque on your watch.
+- Home page in other languages: [Français](https://scoroo.app/), [Español](https://scoroo.app/es/), [Deutsch](https://scoroo.app/de/), [Italiano](https://scoroo.app/it/)
+- [Download](https://scoroo.app/download/)
+- [Privacy policy and terms of use](https://scoroo.app/privacy.html)
+- [Full details for AI assistants](https://scoroo.app/llms-full.txt)
+
+## Scoring rules of each game (as applied by Scoroo)
+
+### Belote
+
+Classic or coinche, in teams
+
+#### Classic belote
+
+- **Goal**: Two teams of two. The first team to reach the target (1000 points) wins.
+- **Components and deal**: A 32-card deck (7 to ace). Partners sit facing each other. Each player is dealt 8 cards, in batches, counterclockwise. The dealer changes every round.
+- **Card values**: Trumps: jack 20, nine 14, ace 11, ten 10, king 4, queen 3, eight and seven 0. Other suits: ace 11, ten 10, king 4, queen 3, jack 2, nine, eight and seven 0. The last trick is worth 10 points (dix de der): a round is worth 162 points.
+- **Play a card**: You must follow suit. If you can't, you must trump, unless your partner is winning the trick. When trumps are led, you must play a higher trump if you can. The highest card wins the trick; its winner leads the next one.
+- **Taking**: After 5 cards are dealt, one card is turned face up. In the first round, each player may take it (its suit becomes trumps); in the second round, another suit may be chosen. The taker receives the turned-up card, then the deal is completed to 8 cards.
+- **A round**: The taking team must score more than the defence (162 points per round, last trick included). Otherwise it fails and the defence scores 162.
+- **Bonuses**: Belote-rebelote: 20 points for the team holding the king and queen of trumps. Capot (all tricks): 250 points.
+
+#### Coinche
+
+- **Goal**: Two teams of two. The first team to reach the target (1000 points) wins.
+- **Components and deal**: A 32-card deck (7 to ace). Partners sit facing each other. Each player is dealt 8 cards, in batches, counterclockwise. The dealer changes every round.
+- **Card values**: Trumps: jack 20, nine 14, ace 11, ten 10, king 4, queen 3, eight and seven 0. Other suits: ace 11, ten 10, king 4, queen 3, jack 2, nine, eight and seven 0. The last trick is worth 10 points (dix de der): a round is worth 162 points.
+- **Play a card**: You must follow suit. If you can't, you must trump, unless your partner is winning the trick. When trumps are led, you must play a higher trump if you can. The highest card wins the trick; its winner leads the next one.
+- **Bidding**: In turn, each player bids a contract (at least 80, in steps of 10, with a trump suit) or passes. Each bid must beat the previous one. An opponent may double (coinche, ×2) and the bidding team redouble (surcoinche, ×4); bidding ends after three passes or a coinche.
+- **Contract**: The bidding team announces a contract (80 to 160, or capot). Made: contract + points taken. Failed: the defence scores 160 + contract. Coinche ×2, surcoinche ×4.
+- **Announcements**: Tierce 20, fifty 50, hundred 100, four of a kind 100 (150 for nines, 200 for jacks). The bidders' count towards the contract.
+- **No trump and all trump**: No trump: ace 19, ten 10, king 4, queen 3, jack 2, no belote. All trump: jack 14, nine 9, ace 6, ten 5, king 3, queen 1. The deal is always worth 162 points with the last trick bonus.
+- **Générale (solo slam)**: 500 bid: a single player of the bidding team must take every trick.
+- **Bonuses**: Belote-rebelote: 20 points for the team holding the king and queen of trumps. Capot (all tricks): 250 points.
+
+### French Tarot
+
+3 to 5 players, official rules
+
+- **Goal**: 3 to 5 players: each deal, the taker plays against the others.
+- **Components**: 78 cards: four suits of 14 cards (king, queen, knight, jack, then 10 to 1), 21 trumps and the Excuse. The three oudlers are the Petit (1 of trumps), the 21 of trumps and the Excuse.
+- **Card values**: Oudlers and kings: 4.5 points. Queens: 3.5. Knights: 2.5. Jacks: 1.5. All other cards: 0.5. The whole deck is worth 91 points.
+- **Deal and bidding**: Cards are dealt 3 at a time and a few form the dog (6 cards, 3 to 5 players). Each player bids a higher contract than the previous one or passes: Petite and Garde (the taker takes the dog and discards as many cards), Garde sans (the dog goes to the taker unseen), Garde contre (it goes to the defence).
+- **Play a card**: You must follow suit, otherwise trump, otherwise discard. When trumps are led, you must always play higher if you can. The Excuse can be played at any time, never wins the trick and stays with its side (which gives a 0.5-point card in exchange).
+- **Contract**: Points needed by number of oudlers: 0 → 56, 1 → 51, 2 → 41, 3 → 36.
+- **Scoring**: (25 + margin) × contract (Petite ×1, Garde ×2, Garde sans ×4, Garde contre ×6), paid by each defender. With 5 players, the taker calls a partner.
+- **Bonuses**: Petit au bout: 10 × contract. Handful: 20, 30 or 40. Slam: 200 to 400. No-face or no-trump misère: +10. Misère deal (nobody bids): everyone +10, the loser pays 10 to each player.
+- **With five players**: The taker calls a king: the player holding it becomes their secret partner, revealed when the king is played. The taker scores twice as much as their partner; the three defenders each pay their share.
+
+### Rummy
+
+Penalties, rummy in one go, elimination
+
+- **Goal**: Get rid of your cards. Penalties are counted: the lowest total wins.
+- **Components**: Two 52-card decks plus the jokers. Each player is dealt 13 cards; the rest forms the draw pile, and one card is turned up to start the discard pile.
+- **A turn**: Draw a card (from the draw or discard pile), optionally lay down melds or add to those already on the table, then discard a card. Melds: runs of at least three cards of the same suit, or sets of three or four of the same rank. The joker replaces any card.
+- **First meld**: To lay down for the first time, you often need a total of at least 51 points (face cards 10, aces 11) with at least one run without a joker. Every table has its own house rules: follow yours.
+- **A round**: The first to lay everything down scores -50 points. The others count the cards left in hand; a player who laid nothing takes a fixed penalty.
+- **Rummy in one go**: Laying everything down in one go earns a bonus or doubles the others' penalties, depending on the option.
+- **Game over**: A player reaching 0 points is out; the last one standing wins.
+
+### Dice game
+
+The complete score sheet
+
+- **Goal**: Fill the whole sheet; the highest total wins.
+- **A turn**: Roll the 5 dice up to three times, keeping any you want between rolls. Then write the result in an empty box, or scratch one (0 points) if nothing fits.
+- **Upper section**: Aces to Sixes: sum of the dice of that value. Bonus when the upper section reaches the threshold (35 points from 63).
+- **Lower section**: Three and four of a kind, chance: sum of the dice. Full house, small and large straight, five of a kind: fixed value. A box can be scratched (0 points).
+
+### Skyjo
+
+Lowest score wins
+
+- **Goal**: Have the fewest points. The game ends when a player reaches 100 points.
+- **Setup**: Cards from -2 to 12. Each player lays out 12 cards face down in 3 rows of 4, then flips two. The player with the highest total starts.
+- **A turn**: Take the card from the discard pile or the draw pile and swap it with one of your cards (the replaced card goes to the discard pile). You may instead discard the drawn card and flip one of your face-down cards. Three identical cards in the same column are discarded.
+- **End of round**: As soon as a player has revealed all their cards, every other player takes one last turn, then all cards are revealed.
+- **A round**: Everyone adds up their cards. The player who ended the round has their score doubled if it is not the lowest.
+
+### Flip 7
+
+Seven different numbers: +15
+
+- **Goal**: Be the first to 200 points. At the end of the round in which someone reaches them, the highest total wins.
+- **A turn**: In turn, each player takes a card or stops. Whoever gets a number they already have busts: they score nothing this round.
+- **Round points**: Add up your numbers, then the bonus cards (+2 to +10, ×2). Seven different numbers: Flip 7, the round ends at once and the player scores 15 extra points.
+
+### Skull King
+
+Bids, tricks and pirate bonuses
+
+- **Goal**: Have the most points after 10 rounds. In round n, everyone gets n cards.
+- **The bid**: Before playing, everyone announces at the same time how many tricks they expect to win (zero included).
+- **The cards**: Follow the led suit if you can. Black is trump. Pirates beat suits, the Skull King beats pirates, mermaids beat the Skull King. Escape never wins.
+- **Points**: Bid made: 20 points per bid trick, plus bonuses. Bid missed: −10 per trick off. Zero bid: 10 points per card if made, −10 per card otherwise.
+- **Bonuses (successful bid only)**: Suit 14 : +10 Black 14 : +20 Mermaid taken by a pirate : +20 Pirate taken by the Skull King : +30 Skull King taken by a mermaid : +40 Loot: +20 for each of the two linked players Kraken: the trick is destroyed, nobody counts it
+
+### Papayoo
+
+Dodge the Payoo and the Papayoo
+
+- **Goal**: Have the fewest points after 4 rounds.
+- **A round**: Play tricks following the suit led; the highest card of that suit takes the trick. The die picks the Papayoo suit: its 7.
+- **Points**: Only the Payoo cards (1 to 20, worth their number) and the Papayoo (40 points) count. 250 points per round.
+
+### 7 Wonders
+
+All expansions included
+
+- **Goal**: Have the most victory points after the three ages.
+- **How to play**: The game lasts three ages. At the start of each age, everyone is dealt 7 cards. Each turn, all players choose a card at the same time, play it, then pass the rest of their hand to their neighbour (left in Ages I and III, right in Age II). After 6 turns, the last card is discarded.
+- **Play a card**: Three options: build the structure (paying its cost, or for free if it is chained from a structure already built), use it face down to build a stage of your wonder, or discard it to take 3 coins.
+- **Resources and trade**: Brown and grey cards produce resources. A missing resource can be bought from a direct neighbour for 2 coins each (only 1 with some commercial buildings). The neighbour keeps their resources: they just get the coins.
+- **Military conflicts**: At the end of each age, everyone compares their shields with those of their two neighbours. More shields: victory token (1, 3 then 5 points depending on the age). Fewer: defeat token (-1). Tie: nothing.
+- **Science**: Three symbols: compass, tablet and gear. Each family scores the square of its number of symbols (1, 4, 9, 16…), and each complete set of the three symbols adds 7 points.
+- **Scoring**: Military, treasury (1 point per 3 coins), wonder, civilian, commercial, guilds and science (square of each symbol + 7 per set of three), plus the expansion categories.
+- **Tie**: The player with the most coins wins.
+- **Random draw**: The die at the top of the sheet draws wonders (and Armada boats) at random.
+- **Leaders**: Before Age I, each player chooses 4 leaders through a draft, passing cards as during the ages. At the start of each age, you may recruit one of your leaders by paying its cost in coins, use it to build a wonder stage, or discard it for 3 coins. Their points go on the Leaders line.
+- **Cities**: Black cards are added to each age. Some force the other players to pay coins: anyone who can't or won't pay takes a debt token (-1 point each). Diplomacy cards let you skip the next military conflict.
+- **Armada**: Each player has a shipyard with four ships, which move forward when you build cards of their colour. Red ships arm for the naval conflicts at the end of each age (points on the Naval row); other ships give coins or islands to explore. Explored islands and the blue ship’s points go on the Armada row.
+- **Edifice**: One edifice is offered per age. When building a wonder stage, you can contribute to its construction: once it is completed, contributors receive the bonus and those who did not contribute suffer the penalty.
+
+### 7 Wonders Duel
+
+For two, with Pantheon and Agora
+
+- **Goal**: Win by military or scientific supremacy, or have the most victory points at the end of the third age.
+- **How to play**: Three ages. The age’s cards are laid out in a structure, some face down. On your turn, take an accessible card (not covered by any other): build it, discard it for coins, or use it to build one of your wonders.
+- **Coins and resources**: Discarding a card gives 2 coins, plus 1 per yellow card you own. A missing resource is bought from the bank: 2 coins, plus 1 per unit your opponent produces with brown and grey cards.
+- **Military**: Each shield moves the Conflict pawn towards the opponent’s capital. At the end, its position scores 0, 2, 5 or 10 points. If it reaches the opponent’s capital: military supremacy, instant victory.
+- **Science**: Two identical scientific symbols give a Progress token. Six different symbols: scientific supremacy, instant victory.
+- **Wonders**: Each player picks 4 wonders, but only 7 will be built in the game: as soon as the seventh is built, the last one left is removed.
+- **Scoring**: Civilian buildings, science, commerce, guilds, wonders, Progress tokens, treasury (1 point per 3 coins) and military, plus the expansions.
+- **Tie**: The player with the most civilian (blue) building points wins; otherwise, the victory is shared.
+- **Instant victory**: The lightning button at the top of the sheet records an instant victory and ends the game.
+- **Pantheon**: Gods from five mythologies are invoked in the Pantheon for their effects. Their points, and those of the Grand Temples in Age III, go on the Gods row.
+- **Agora**: Senators are placed in the chambers of the Senate. Chambers controlled at the end score points, along with decrees and conspiracies: Senate row. Controlling every chamber: political supremacy, instant victory.
+
+### Akropolis
+
+Stars × districts, plus stones
+
+- **Goal**: Have the most points at the end of the game.
+- **A turn**: Take a three-hexagon tile from the construction site: the first one is free, each tile further along costs one stone per tile skipped. Place it in your city, next to the others or on top, resting on at least two different tiles. Covering a quarry earns a stone.
+- **Height**: A district placed on the first level is worth 2, on the second 3, and so on: building high pays off.
+- **Scoring**: For each colour: plaza stars × value of the districts that score (each district is worth its height). Plus 1 point per stone.
+- **Districts that score**: Houses: the largest group. Markets: no adjacent market. Barracks: on the edge. Temples: fully surrounded. Gardens: always.
+- **Tie**: The player with the most stones wins.
+
+### Mölkky
+
+Exactly 50, throw by throw
+
+- **Goal**: Reach exactly 50 points.
+- **Setup**: 12 numbered pins are packed in a triangle, 3 or 4 metres from the throwing line. The mölkky is thrown underhand. After each throw, fallen pins are stood up where they landed: the game gradually spreads out.
+- **A throw**: One pin: its value. Several pins: their count.
+- **Going over and misses**: Going over the target drops you back to 25. After 3 misses in a row, you are out or back to 0, depending on the option.
+
+### Darts
+
+501, Cricket, Killer and more
+
+#### 101 to 701
+
+- **Count down to 0**: Everyone starts at 501. Each dart takes off its points; the first to land exactly on 0 wins.
+- **Doubles and triples**: The outer ring counts double, the middle one triple. In the centre, the bull: 25, and 50 dead centre.
+- **Finishing**: The last dart must be a double (or the bull). 40 left? Aim for double 20. Going below 0 or to 1 cancels the turn: that's a bust.
+
+#### Cricket
+
+- **The targets**: Only 15, 16, 17, 18, 19, 20 and the bull count.
+- **Closing a number**: You need 3 marks to close a number: a single gives 1, a double 2, a triple 3.
+- **Scoring points**: Once you've closed a number, every hit on it scores its value as long as an opponent hasn't closed it. To win: close everything with at least as many points as the others.
+
+#### High score
+
+- **Highest total**: Over 10 turns of 3 darts, each dart scores its value. Highest total wins.
+- **Doubles and triples**: The outer ring counts double, the middle one triple. In the centre, the bull: 25, and 50 dead centre.
+
+#### Around the clock
+
+- **From 1 to 20**: Hit 1, then 2, and so on up to 20. The first to finish wins.
+- **The bull to finish**: After 20, you must hit the bull to finish.
+
+#### Killer
+
+- **Your number**: Each player gets a random number, shown on their card.
+- **Charging up**: Hit your number 3 times to become a killer: a single counts 1, a double 2, a triple 3.
+- **Attacking**: As a killer, each hit on an opponent's number takes a life from them, and hitting your own gives you one back (up to your starting lives). The last one standing wins.
+
+#### Shanghai
+
+- **One number per round**: In round 1, only 1 counts; in round 2, 2, and so on. Single, double or triple: you score its value.
+- **Shanghai!**: Single, double and triple of the round's number in the same turn: that's a Shanghai, instant win. Otherwise, the best total at the end wins.
+
+#### Halve-It
+
+- **One target per round**: Each round has its target: 20, 16, any double, 17, any triple, 18, 19 then the bull. Only darts that hit it score their value.
+- **Don't miss**: No dart on the target during your turn? Your score is halved. Highest total at the end wins.
+
+#### Golf
+
+- **One hole per round**: On hole 1, aim at 1; on hole 2, at 2, and so on. Your best dart of the turn sets your score: triple 1 stroke, double 2, single 3, miss 5.
+- **Fewest strokes**: A triple ends the hole right away. After 9 holes, the lowest total wins.
+
+#### Conquest
+
+- **Your territory**: Everyone starts with one number and 3 lives, in their colour on the board. If it falls, you are out.
+- **Expand**: Aim at a number next to your territories: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it lives back (3 at most).
+- **Attacking**: An opponent's territory next to yours loses 1 life per hit, 2 for a double, 3 for a treble. At 0 it is yours; if it was their starting number, that opponent is out.
+- **The bull**: The bull has a single life: whoever hits it takes it, and can then aim at any number.
+- **Winning**: The last player standing wins. With a time limit, the most territories wins, then the most lives.
+
+## Frequently asked questions
+
+### Is Scoroo free?
+
+Yes. Keeping score in every game is free, with at most one ad every 20 minutes, between games. The full version (€7.99, one time, for life) removes ads and unlocks the full history, detailed stats, game creation, big tournaments and TV mode.
+
+### Which app keeps score for French Tarot?
+
+Scoroo scores Tarot with 3, 4 or 5 players (called king): contracts from small to guard against, oudlers, petit au bout, handfuls and slam, plus misères in the full version. Tap the taker, enter their points: the app works out everyone’s score for the hand.
+
+### How do I keep score in darts?
+
+Tap the board for each dart: Scoroo subtracts the points in 501, marks the numbers in Cricket, tracks lives in Killer and suggests checkouts. 101, 301, 501, 701 and High score are free; Cricket, Killer, Shanghai, Conquest, Around the Clock, Halve-It and Golf are in the full version. Up to 12 players.
+
+### How do you score Papayoo?
+
+Each Payoo is worth its number (1 to 20) and the Papayoo, the 7 of the suit rolled on the die, is worth 40: 250 points per round. In Scoroo, tap the cards each player picked up and roll the die in the app. After 4 rounds (adjustable), the lowest score wins.
+
+### Which app keeps tennis score on a smartwatch?
+
+Scoroo, on Wear OS and Apple Watch: one tap per point, the watch counts games, sets and tie-breaks, shows who serves in doubles, and the match lands in your phone’s history. Also for padel, badminton, table tennis and pétanque. Free.
+
+### Do I need an account?
+
+No. Scoroo works without an account or connection. A profile (your first name, no password) is only needed to add friends, share games and sync your devices.
+
+### Where are my games?
+
+On your phone. Only what you choose goes through the server: your profile (first name, photo, friend code), shared games and created games you share, and sync if you link your profile to Google or Apple.
+
+### I’m changing phones, will I lose everything?
+
+No. Link your profile to a Google or Apple account, for free: games, players, created games and settings sync across your devices, even from Android to iPhone with Google. You can also export a backup to a file.
+
+### Does my friend need the full version?
+
+No. Joining a shared game or tournament, adding a shared game and playing it: all free.
+
+### Is Scoroo available on watches?
+
+Yes. The Scoroo app for Wear OS and Apple Watch scores tennis, padel, badminton, table tennis and pétanque, in singles or doubles. Set up your favourite matches on your phone and start them with one tap; matches land in your history and stats. Free.
+
+### I’m a game publisher: can my game have its own score keeper?
+
+Yes. Write to us: we create your “official” game in Scoroo, with a QR code to print on the box or the rules.
+
+## Résumé en français
+
+Appli gratuite pour compter les points : tarot, belote, Papayoo, Skyjo, Yams, fléchettes (501, Cricket, Killer)… Tennis, padel et pétanque sur votre montre. Le compteur de points de tous vos jeux de cartes, de dés et de société. Scoroo applique les règles, additionne, désigne le gagnant, et vous laisse jouer. Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque). Gratuit ; version complète à 7,99 € en achat unique, à vie. Site : https://scoroo.app/, téléchargement : https://scoroo.app/download/.
+
+Jeux : Belote et contrée, Tarot, Rami, Yams, Skyjo, Flip 7, Skull King, Papayoo, 7 Wonders, 7 Wonders Duel, Akropolis, Mölkky, Fléchettes, Personnalisé.

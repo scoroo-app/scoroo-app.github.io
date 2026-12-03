@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_es.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · El marcador de tus noches de juegos">
+<meta property="og:image:alt" content="Scoroo · Contador de puntos para cartas, dardos y tu reloj">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -254,9 +254,18 @@
   .game .more { display: inline-flex; align-items: center; gap: 4px; margin-top: 12px; font-weight: 700; font-size: 14.5px; color: var(--c); text-decoration: none; }
   .game .more .ms { font-size: 18px; }
   .game .more:hover { text-decoration: underline; }
-  .watchbadge { display: inline-block; margin-top: 18px; background: var(--gold); color: var(--ink); font-weight: 800; font-size: 14px; border-radius: 999px; padding: 5px 14px; }
+  .watchbadge { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; background: var(--gold); color: var(--ink); font-weight: 800; font-size: 14px; border-radius: 999px; padding: 5px 14px; }
+  .watchbadge .ms { font-size: 18px; }
   .watch { width: 230px; max-width: 70%; height: auto; filter: drop-shadow(0 30px 40px rgba(11,58,110,.25)); }
   .watchcompat { margin: 18px 0 0; color: var(--muted); font-size: 15px; }
+  .watchsec .shot { flex-direction: column; align-items: center; gap: 22px; }
+  .watchsec .chips { justify-content: center; margin-top: 0; }
+  /* Bandeau « Nouveau » de l'en-tête, qui mène à la montre. */
+  .newpill { display: inline-flex; align-items: center; gap: 8px; margin: 0 8px 10px 0; padding: 6px 8px 6px 6px; border-radius: 999px; text-decoration: none;
+    background: rgba(255,170,10,.16); border: 1px solid rgba(255,209,102,.5); color: #fff; font-weight: 600; font-size: 14px; transition: background .15s; }
+  .newpill:hover { background: rgba(255,170,10,.28); }
+  .newpill b { background: var(--gold); color: var(--ink); border-radius: 999px; padding: 2px 9px; font-size: 12.5px; text-transform: uppercase; letter-spacing: .06em; }
+  .newpill .ms { font-size: 18px; }
   [hidden] { display: none !important; }
 
   .ghero { background: radial-gradient(900px 420px at 90% -20%, color-mix(in srgb, var(--c) 70%, #2b5fa0) 0%, transparent 60%), linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
@@ -294,6 +303,7 @@
     <a class="brand" href="../../"><img src="../../../img/logo.png" alt="Scoroo"><span>Scoroo</span></a>
     <nav class="nav">
       <a href="../../#jeux">Juegos</a>
+      <a href="../../#montre">Reloj</a>
       <a href="../../#creer">Crear un juego</a>
       <a href="../../#tournois">Torneos</a>
       <a href="../../#prix">Precio</a>
@@ -336,7 +346,7 @@
 <section style="padding-top: 0">
   <div class="wrap">
     <h2 style="font-size: clamp(24px, 3.4vw, 32px)">Otros juegos de Scoroo</h2>
-    <div class="others"><a href="../belote/" style="--c:#e5486a"><span class="ms">playing_cards</span>Belote</a><a href="../tarot/" style="--c:#7b61ff"><span class="ms">crown</span>Tarot</a><a href="../rummy/" style="--c:#c026d3"><span class="ms">style</span>Rummy</a><a href="../yams/" style="--c:#f59e0b"><span class="ms">casino</span>Yams</a><a href="../skyjo/" style="--c:#2563eb"><span class="ms">grid_view</span>Skyjo</a><a href="../flip-7/" style="--c:#db2777"><span class="ms">filter_7</span>Flip 7</a><a href="../7-wonders/" style="--c:#9a6b3f"><span class="ms">account_balance</span>7 Wonders</a><a href="../7-wonders-duel/" style="--c:#8a5a1e"><span class="ms">swords</span>7 Wonders Duel</a><a href="../akropolis/" style="--c:#c2410c"><span class="ms">hexagon</span>Akropolis</a><a href="../molkky/" style="--c:#65a30d"><span class="ms">forest</span>Mölkky</a><a href="../dardos/" style="--c:#b91c1c"><span class="ms">target</span>Dardos</a></div>
+    <div class="others"><a href="../belote/" style="--c:#e5486a"><span class="ms">playing_cards</span>Belote</a><a href="../tarot/" style="--c:#7b61ff"><span class="ms">crown</span>Tarot</a><a href="../rummy/" style="--c:#c026d3"><span class="ms">style</span>Rummy</a><a href="../yams/" style="--c:#f59e0b"><span class="ms">casino</span>Yams</a><a href="../skyjo/" style="--c:#2563eb"><span class="ms">grid_view</span>Skyjo</a><a href="../flip-7/" style="--c:#db2777"><span class="ms">filter_7</span>Flip 7</a><a href="../papayoo/" style="--c:#059669"><span class="ms">donut_large</span>Papayoo</a><a href="../7-wonders/" style="--c:#9a6b3f"><span class="ms">account_balance</span>7 Wonders</a><a href="../7-wonders-duel/" style="--c:#8a5a1e"><span class="ms">swords</span>7 Wonders Duel</a><a href="../akropolis/" style="--c:#c2410c"><span class="ms">hexagon</span>Akropolis</a><a href="../molkky/" style="--c:#65a30d"><span class="ms">forest</span>Mölkky</a><a href="../dardos/" style="--c:#b91c1c"><span class="ms">target</span>Dardos</a></div>
   </div>
 </section>
 </main>

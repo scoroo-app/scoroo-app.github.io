@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://scoroo.app/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/belote/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/belote/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/belote/"/>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/tarot/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/tarot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/french-tarot/"/>
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/rami/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/rami/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/rummy/"/>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/yams/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/skyjo/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skyjo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skyjo/"/>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/flip-7/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flip-7/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/flip-7/"/>
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/skull-king/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skull-king/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skull-king/"/>
@@ -89,8 +89,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/skull-king/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/jeux/papayoo/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/jeux/7-wonders/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders/"/>
@@ -101,7 +112,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/7-wonders-duel/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders-duel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders-duel/"/>
@@ -112,7 +123,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/akropolis/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/akropolis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/akropolis/"/>
@@ -123,7 +134,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/molkky/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/molkky/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/molkky/"/>
@@ -134,7 +145,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/jeux/flechettes/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
@@ -145,7 +156,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/"/>
@@ -156,7 +167,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/belote/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/belote/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/belote/"/>
@@ -167,7 +178,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/french-tarot/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/tarot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/french-tarot/"/>
@@ -178,7 +189,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/rummy/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/rami/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/rummy/"/>
@@ -189,7 +200,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/dice-game/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
@@ -200,7 +211,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/skyjo/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skyjo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skyjo/"/>
@@ -211,7 +222,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/flip-7/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flip-7/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/flip-7/"/>
@@ -222,7 +233,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/skull-king/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skull-king/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skull-king/"/>
@@ -232,8 +243,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/skull-king/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/en/games/papayoo/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/en/games/7-wonders/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders/"/>
@@ -244,7 +266,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/7-wonders-duel/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders-duel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders-duel/"/>
@@ -255,7 +277,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/akropolis/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/akropolis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/akropolis/"/>
@@ -266,7 +288,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/molkky/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/molkky/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/molkky/"/>
@@ -277,7 +299,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/en/games/darts/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
@@ -288,7 +310,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/"/>
@@ -299,7 +321,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/belote/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/belote/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/belote/"/>
@@ -310,7 +332,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/tarot/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/tarot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/french-tarot/"/>
@@ -321,7 +343,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/rummy/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/rami/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/rummy/"/>
@@ -332,7 +354,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/yams/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
@@ -343,7 +365,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/skyjo/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skyjo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skyjo/"/>
@@ -354,7 +376,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/flip-7/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flip-7/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/flip-7/"/>
@@ -365,7 +387,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/skull-king/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skull-king/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skull-king/"/>
@@ -375,8 +397,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/skull-king/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/es/juegos/papayoo/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/es/juegos/7-wonders/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders/"/>
@@ -387,7 +420,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/7-wonders-duel/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders-duel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders-duel/"/>
@@ -398,7 +431,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/akropolis/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/akropolis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/akropolis/"/>
@@ -409,7 +442,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/molkky/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/molkky/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/molkky/"/>
@@ -420,7 +453,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/dardos/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
@@ -431,7 +464,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/"/>
@@ -442,7 +475,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/belote/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/belote/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/belote/"/>
@@ -453,7 +486,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/tarot/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/tarot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/french-tarot/"/>
@@ -464,7 +497,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/romme/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/rami/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/rummy/"/>
@@ -475,7 +508,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/kniffel/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
@@ -486,7 +519,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/skyjo/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skyjo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skyjo/"/>
@@ -497,7 +530,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/flip-7/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flip-7/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/flip-7/"/>
@@ -508,7 +541,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/skull-king/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skull-king/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skull-king/"/>
@@ -518,8 +551,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/skull-king/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/de/spiele/papayoo/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/de/spiele/7-wonders/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders/"/>
@@ -530,7 +574,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/7-wonders-duel/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders-duel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders-duel/"/>
@@ -541,7 +585,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/akropolis/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/akropolis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/akropolis/"/>
@@ -552,7 +596,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/molkky/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/molkky/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/molkky/"/>
@@ -563,7 +607,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/darts/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
@@ -574,7 +618,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/"/>
@@ -585,7 +629,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/belote/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/belote/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/belote/"/>
@@ -596,7 +640,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/tarocchi/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/tarot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/french-tarot/"/>
@@ -607,7 +651,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/ramino/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/rami/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/rummy/"/>
@@ -618,7 +662,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/yams/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
@@ -629,7 +673,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/skyjo/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skyjo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skyjo/"/>
@@ -640,7 +684,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/flip-7/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flip-7/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/flip-7/"/>
@@ -651,7 +695,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/skull-king/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/skull-king/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/skull-king/"/>
@@ -661,8 +705,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/skull-king/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/it/giochi/papayoo/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/papayoo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/it/giochi/7-wonders/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders/"/>
@@ -673,7 +728,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/7-wonders-duel/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/7-wonders-duel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/7-wonders-duel/"/>
@@ -684,7 +739,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/akropolis/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/akropolis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/akropolis/"/>
@@ -695,7 +750,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/molkky/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/molkky/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/molkky/"/>
@@ -706,7 +761,7 @@
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/freccette/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
@@ -717,17 +772,17 @@
   </url>
   <url>
     <loc>https://scoroo.app/download/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://scoroo.app/exemple/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://scoroo.app/privacy.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.2</priority>
   </url>
 </urlset>

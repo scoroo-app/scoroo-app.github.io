@@ -8,7 +8,8 @@ pages d'accueil et les pages des jeux y sont **générées** : ne pas les modifi
 - `rules.json` : règles des jeux, exportées depuis le dépôt de l'appli (`../Scoroo`) par
   `flutter test tool/site/rules_dump_test.dart`.
 - `build_site.mjs` : génère `index.html` (français), `<langue>/index.html`, les pages des jeux
-  (`jeux/`, `en/games/`, `es/juegos/`, `de/spiele/`, `it/giochi/`), `sitemap.xml` et `robots.txt`.
+  (`jeux/`, `en/games/`, `es/juegos/`, `de/spiele/`, `it/giochi/`), `sitemap.xml`, `robots.txt` (robots des
+  IA autorisés) et, pour les assistants d'IA, `llms.txt` et `llms-full.txt` (en anglais, format llmstxt.org).
 - `og_images.py` : images d'aperçu des liens `img/og_<langue>.jpg`, tirées de `../Scoroo/store/`.
 - `site_check.mjs` : vérifie l'affichage dans Chrome (débordements, captures dans `build/`).
 

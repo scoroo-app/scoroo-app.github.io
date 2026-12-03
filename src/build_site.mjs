@@ -10,7 +10,8 @@
 //   données structurées (appli, site, FAQ) ;
 // - une page par jeu et par langue : règles et comptage des points (jeux/<jeu>/, en/games/<jeu>/,
 //   es/juegos/…, de/spiele/…, it/giochi/…) ;
-// - sitemap.xml (avec les pages des autres langues) et robots.txt.
+// - sitemap.xml (avec les pages des autres langues) et robots.txt ;
+// - llms.txt et llms-full.txt : l'appli résumée en anglais pour les assistants d'IA.
 //
 // Domaine : SITE_URL ci-dessous (à changer si le site passe sur un nom de domaine à lui).
 import fs from 'node:fs';
@@ -165,14 +166,33 @@ function headHtml({ lang, title, description, pathOf, current, type = 'website' 
   ].join('\n');
 }
 
-const SOCIALS = ['https://www.instagram.com/scoroo_app/', 'https://www.tiktok.com/@scoroo_app'];
+const SOCIALS = ['https://www.instagram.com/scoroo_app/', 'https://www.tiktok.com/@scoroo_app', 'https://www.youtube.com/@Scoroo-app'];
+const EMAIL = 'scoroo.app@gmail.com';
+const DOWNLOAD = `${SITE_URL}/download/`;
+// Prix de la version complète affiché sur le site (le prix de lancement reste dans l'appli).
+const FULL_PRICE = '7.99';
 
-/** Données structurées de la page d'accueil : l'appli, le site et la FAQ. */
+/** Données structurées de la page d'accueil : l'éditeur, l'appli, le site et la FAQ. */
 function homeLd(lang) {
   const t = I18N[lang];
+  // Fonctions de l'appli dans la langue de la page : les jeux, puis les fonctions et la montre.
+  const featureList = [
+    ...GAMES.map((g) => t.g[g.id][0]),
+    ...t.tiles.more.map((x) => x[1]),
+    ...t.watchPoints.map((x) => x[1]),
+  ];
   return ld({
     '@context': 'https://schema.org',
     '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': `${SITE_URL}/#org`,
+        name: 'Scoroo',
+        url: `${SITE_URL}/`,
+        logo: abs('img/logo.png'),
+        email: EMAIL,
+        sameAs: SOCIALS,
+      },
       {
         '@type': 'MobileApplication',
         '@id': `${SITE_URL}/#app`,
@@ -180,14 +200,23 @@ function homeLd(lang) {
         description: t.description,
         url: abs(homePath(lang)),
         image: abs('img/logo.png'),
-        operatingSystem: 'Android, iOS',
+        screenshot: ['1_accueil', '2_tarot', '4_flechettes'].map((s) => abs(`img/${lang}_${s}.webp`)),
+        operatingSystem: 'Android, iOS, iPadOS, Wear OS, watchOS',
         applicationCategory: 'UtilitiesApplication',
+        applicationSubCategory: 'Score keeper',
         inLanguage: LANGS,
-        offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+        featureList,
+        offers: [
+          { '@type': 'Offer', name: t.freeTitle, price: '0', priceCurrency: 'EUR' },
+          { '@type': 'Offer', name: t.fullTitle, description: t.fullOnce, price: FULL_PRICE, priceCurrency: 'EUR' },
+        ],
         installUrl: [PLAY, APPLE],
+        downloadUrl: DOWNLOAD,
+        publisher: { '@id': `${SITE_URL}/#org` },
+        author: { '@id': `${SITE_URL}/#org` },
         sameAs: [PLAY, APPLE, ...SOCIALS],
       },
-      { '@type': 'WebSite', '@id': `${SITE_URL}/#site`, name: 'Scoroo', url: `${SITE_URL}/`, inLanguage: lang },
+      { '@type': 'WebSite', '@id': `${SITE_URL}/#site`, name: 'Scoroo', url: `${SITE_URL}/`, inLanguage: lang, publisher: { '@id': `${SITE_URL}/#org` } },
       {
         '@type': 'FAQPage',
         inLanguage: lang,
@@ -331,6 +360,7 @@ ${FONTS}<style>${STYLE}${GAME_STYLE}</style>
     <a class="brand" href="${home}"><img src="${base}img/logo.png" alt="Scoroo"><span>Scoroo</span></a>
     <nav class="nav">
       <a href="${home}#jeux">${esc(t.navGames)}</a>
+      <a href="${home}#montre">${esc(t.navWatch)}</a>
       <a href="${home}#creer">${esc(t.navCreate)}</a>
       <a href="${home}#tournois">${esc(t.navCups)}</a>
       <a href="${home}#prix">${esc(t.navPrice)}</a>
@@ -431,15 +461,120 @@ ${u.alts ? [...LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}"
 </urlset>
 `;
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap);
+// Robots des moteurs de recherche et des assistants d'IA : tout est permis sauf la page du Chromecast et
+// les sources. Un robot qui a son propre groupe ne lit plus celui de « * » : chacun reprend donc les
+// mêmes exclusions.
+const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'anthropic-ai',
+  'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended', 'Bingbot', 'Googlebot', 'CCBot', 'meta-externalagent'];
+const RULES_TXT = 'Allow: /\n# Page affichée par le Chromecast et sources du site, sans intérêt dans les résultats.\nDisallow: /tv/\nDisallow: /src/\n';
 fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *
-Allow: /
-# Page affichée par le Chromecast et sources du site, sans intérêt dans les résultats de recherche.
-Disallow: /tv/
-Disallow: /src/
-
+${RULES_TXT}
+# Assistants d'IA et moteurs de recherche, bienvenus (résumé du site pour eux : /llms.txt).
+${AI_BOTS.map((b) => `User-agent: ${b}`).join('\n')}
+${RULES_TXT}
 User-agent: Google-adstxt
 Disallow:
 
 Sitemap: ${SITE_URL}/sitemap.xml
 `);
-console.log(`${urls.length} pages, sitemap.xml et robots.txt écrits dans ${OUT}`);
+
+// llms.txt (format https://llmstxt.org) et llms-full.txt : l'appli décrite en anglais, faits vérifiables
+// et liens, pour les assistants d'IA (ChatGPT, Claude, Perplexity, Gemini…). Tirés des mêmes données
+// que les pages (jeux, règles, FAQ) ; les autres faits viennent du CLAUDE.md de l'appli.
+const PLAYERS = {
+  belote: '4 players in 2 teams', rami: '2 to 6 players', yams: '1 to 8 players', skyjo: '2 to 8 players',
+  flip7: '2 to 18 players', skullKing: '2 to 8 players (9 with the expansion)', papayoo: '3 to 8 players', sevenWonders: '2 to 8 players',
+  wondersDuel: '2 players', akropolis: '2 to 4 players', molkky: '2 to 20 players or teams', darts: '1 to 12 players',
+};
+// Autres noms sous lesquels on cherche ces jeux.
+const ALIASES = { yams: 'Yahtzee, Yams', belote: 'Coinche, Contrée', rami: 'Rami', molkky: 'Molkky' };
+const en = I18N.en;
+const enGames = gamePages.map((g) => ({ g, rules: RULES.en[g.page] }));
+const factsMd = `## Key facts
+
+- What it is: a score keeper (score pad) app for card games, dice games, board games, darts and Mölkky. It applies each game's scoring rules, adds up the rounds and shows the winner, rankings and statistics.
+- Platforms: Android phones and tablets (Google Play, package com.scoroo.app), iPhone and iPad (App Store, id6826124200), Wear OS 3 or later smartwatches, Apple Watch Series 4 or later (watchOS 10 or later).
+- Download: ${DOWNLOAD} (redirects to the right store) · Google Play: ${PLAY} · App Store: ${APPLE}
+- Languages: English, French, Spanish, German, Italian.
+- Price: free to download and to keep score in every game, with ads (at most one interstitial ad every 20 minutes, between games). Full version: one-time in-app purchase of €${FULL_PRICE}, lifetime, no subscription, no ads. A rewarded video unlocks the full version for 30 minutes once a day.
+- Privacy: works offline and without an account; games are stored on the phone. An optional profile (first name, no password) is used for friends, live shared games and sync.
+- Developer: Scoroo, an independent developer based in Saint-Égrève, France. Contact: ${EMAIL}.
+- Social: ${SOCIALS.join(' · ')}
+`;
+const gamesMd = `## Supported games
+
+Each game has its real scoring rules and a dedicated way to enter points. Rules pages:
+
+${enGames.map(({ g, rules }) => `- [${rules.label}](${abs(gamePath('en', g.page))})${ALIASES[g.page] ? ` (also known as ${ALIASES[g.page]})` : ''}: ${rules.tagline.replace(/\.$/, '')}. ${PLAYERS[g.page] ? PLAYERS[g.page].charAt(0).toUpperCase() + PLAYERS[g.page].slice(1) + '.' : ''}`.trim()).join('\n')}
+- Custom: any other game, 1 to 25 players, by rounds, as a + / − counter or on a score sheet (also over several rounds), with teams. Ready-made templates such as pétanque, Scopa, Dutch and Rummikub.
+- Your own games: create a game with its name, logo, colour, players (up to 25), scoring rules, score sheet categories and rules text; share it with a QR code or a link. Friends play shared games for free.
+`;
+const featuresMd = `## Main features
+
+- Game-specific entry: keypad that adds up ("12 + 8 + 5"), tap the cards in Skyjo, Flip 7 and Papayoo, tap the dartboard for darts, tap the fallen pins on the Mölkky pyramid, table view with the dealer for Belote, Tarot and Rummy.
+- Darts: 101, 301, 501, 701 (double out, optional double in) and High score (free); Cricket (with Cut-Throat), Killer, Shanghai, Conquest, Around the Clock, Halve-It and Golf (full version). Up to 12 players, checkout suggestions, darts stats (average, 180s, doubles, best checkout).
+- Skyjo with the optional expansion; Flip 7 with the Vengeance option (13, ÷2, negative cards) and brutal mode; Skull King with classic or Rascal scoring, advanced cards and the expansion; Belote and Coinche (contrée) with announcements, no-trump and all-trump; 7 Wonders with Leaders, Cities, Armada and Edifice; 7 Wonders Duel with Pantheon and Agora.
+- Game nights: each rematch is added to the night, with the night's standings after every game and a final podium (free).
+- Online play (free): friends added with a QR code or friend code, live shared games on several phones, invitations as notifications, shared tournaments.
+- Backup and sync (free): link the profile to a Google or Apple account and games, players, created games and settings sync across devices, including between Android and iPhone with a Google account. Export and import of a backup file.
+- Statistics: win rate, streaks, head-to-head, Elo rating per game, records, game-specific stats (detailed stats in the full version).
+- More than 80 achievements (free), memories (games with a note or a photo of the table), score chart, timers and time limits, home screen widget (Android and iPhone), free seasonal themes, five colour themes (full version), voice announcements (full version).
+- Tournaments (full version): knockout with seeds, consolation and third place, groups then bracket, Swiss rounds, mixed teams (mêlée), rotating tables for Tarot; several tables at once, timers, live sharing.
+- TV mode (full version): big scoreboard on the TV with Chromecast, AirPlay or a cable (HDMI, Miracast): standings, last rounds, dartboard, full score sheets, podium, tournament tables.
+- Phone and tablet layouts, portrait and landscape.
+`;
+const watchMd = `## Smartwatch app (Wear OS and Apple Watch, free)
+
+- Sports: tennis, padel, badminton, table tennis and pétanque, scored on the watch with one tap per point on your half of the screen.
+- Rules: games, sets, tie-breaks, super tie-break, advantage or golden point (and the padel star point), badminton to 21, 15 or 11 points, table tennis to 11 or 21 points, pétanque to 13 (or 11, 15) points with 1 to 6 players per team.
+- Singles and doubles: in doubles the watch shows who serves, who receives and who plays on the left or right.
+- Favourite matches: set up on the phone (players, sport, format), started with one tap on the watch, and shareable with friends.
+- Every match is sent to the phone's history, statistics and achievements.
+- Apple Watch: the session can be saved as a workout in Apple Health if the user chooses.
+`;
+const priceMd = `## Free vs full version
+
+Free: ${en.list.free.join('; ')}.
+
+Full version (€${FULL_PRICE}, one time, for life): ${en.list.full.join('; ')}.
+`;
+const pagesMd = `## Pages
+
+- [Home page (English)](${abs(homePath('en'))}): ${en.description}
+- Home page in other languages: ${LANGS.filter((l) => l !== 'en').map((l) => `[${LANG_NAMES[l]}](${abs(homePath(l))})`).join(', ')}
+- [Download](${DOWNLOAD})
+- [Privacy policy and terms of use](${abs('privacy.html')})
+- [Full details for AI assistants](${abs('llms-full.txt')})
+`;
+const llms = `# Scoroo
+
+> Scoroo is a free score keeper app for Android and iPhone that counts the points of card, dice, board and darts games (Tarot, Belote, Skyjo, Papayoo, Yahtzee, Skull King, 7 Wonders, Mölkky, darts…), lets you create your own games, and scores tennis, padel, badminton, table tennis and pétanque on Wear OS and Apple Watch.
+
+${factsMd}
+${gamesMd}
+${watchMd}
+${featuresMd}
+${priceMd}
+${pagesMd}`;
+fs.writeFileSync(path.join(OUT, 'llms.txt'), llms);
+
+const rulesMd = enGames.map(({ rules }) => `### ${rules.label}\n\n${rules.tagline}\n\n` + rules.variants.map((v) =>
+  (rules.variants.length > 1 ? `#### ${v.title}\n\n` : '') + v.sections.map((s) => `- **${s.title}**: ${s.body.replace(/\n+/g, ' ')}`).join('\n')).join('\n\n')).join('\n\n');
+const faqMd = en.faq.map(([q, a]) => `### ${q}\n\n${a}`).join('\n\n');
+const fr = I18N.fr;
+fs.writeFileSync(path.join(OUT, 'llms-full.txt'), `${llms}
+## Scoring rules of each game (as applied by Scoroo)
+
+${rulesMd}
+
+## Frequently asked questions
+
+${faqMd}
+
+## Résumé en français
+
+${fr.description} ${fr.heroLead} Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque). Gratuit ; version complète à ${FULL_PRICE.replace('.', ',')} € en achat unique, à vie. Site : ${abs('')}, téléchargement : ${DOWNLOAD}.
+
+Jeux : ${GAMES.map((g) => fr.g[g.id][0]).join(', ')}.
+`);
+console.log(`${urls.length} pages, sitemap.xml, robots.txt, llms.txt et llms-full.txt écrits dans ${OUT}`);

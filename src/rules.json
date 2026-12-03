@@ -119,6 +119,31 @@
        "body": "Un triple termine le trou tout de suite. Après 9 trous, le plus petit total gagne."
       }
      ]
+    },
+    {
+     "title": "Conquête",
+     "sections": [
+      {
+       "title": "Votre territoire",
+       "body": "Chacun part d’un numéro avec 3 vies, à sa couleur sur la cible. S’il tombe, vous êtes éliminé."
+      },
+      {
+       "title": "S’agrandir",
+       "body": "Visez un numéro voisin de vos territoires : il devient à vous avec 1 vie au simple, 2 au double, 3 au triple. Toucher un de vos territoires lui redonne des vies (3 au plus)."
+      },
+      {
+       "title": "Attaquer",
+       "body": "Un territoire adverse voisin des vôtres perd 1 vie par touche, 2 au double, 3 au triple. À 0, il est à vous ; si c’était son départ, l’adversaire est éliminé."
+      },
+      {
+       "title": "Le bull",
+       "body": "Le bull n’a qu’une vie : celui qui le touche le prend, et peut alors viser n’importe quel numéro."
+      },
+      {
+       "title": "La victoire",
+       "body": "Le dernier joueur en jeu gagne. Avec une durée limitée, le plus de territoires l’emporte, puis le plus de vies."
+      }
+     ]
     }
    ]
   },
@@ -549,6 +574,29 @@
     }
    ]
   },
+  "papayoo": {
+   "label": "Papayoo",
+   "tagline": "Évitez les Payoo et le Papayoo",
+   "variants": [
+    {
+     "title": "Papayoo",
+     "sections": [
+      {
+       "title": "But du jeu",
+       "body": "Avoir le moins de points après 4 manches."
+      },
+      {
+       "title": "Une manche",
+       "body": "On joue des plis en suivant la couleur demandée ; le plus fort de cette couleur ramasse le pli. Le dé désigne la couleur du Papayoo : son 7."
+      },
+      {
+       "title": "Points",
+       "body": "Seules comptent les Payoo (de 1 à 20, leur numéro) et le Papayoo (40 points). 250 points par manche."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Étoiles × quartiers, et les pierres",
@@ -703,6 +751,31 @@
       {
        "title": "Fewest strokes",
        "body": "A triple ends the hole right away. After 9 holes, the lowest total wins."
+      }
+     ]
+    },
+    {
+     "title": "Conquest",
+     "sections": [
+      {
+       "title": "Your territory",
+       "body": "Everyone starts with one number and 3 lives, in their colour on the board. If it falls, you are out."
+      },
+      {
+       "title": "Expand",
+       "body": "Aim at a number next to your territories: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it lives back (3 at most)."
+      },
+      {
+       "title": "Attacking",
+       "body": "An opponent's territory next to yours loses 1 life per hit, 2 for a double, 3 for a treble. At 0 it is yours; if it was their starting number, that opponent is out."
+      },
+      {
+       "title": "The bull",
+       "body": "The bull has a single life: whoever hits it takes it, and can then aim at any number."
+      },
+      {
+       "title": "Winning",
+       "body": "The last player standing wins. With a time limit, the most territories wins, then the most lives."
       }
      ]
     }
@@ -1135,6 +1208,29 @@
     }
    ]
   },
+  "papayoo": {
+   "label": "Papayoo",
+   "tagline": "Dodge the Payoo and the Papayoo",
+   "variants": [
+    {
+     "title": "Papayoo",
+     "sections": [
+      {
+       "title": "Goal",
+       "body": "Have the fewest points after 4 rounds."
+      },
+      {
+       "title": "A round",
+       "body": "Play tricks following the suit led; the highest card of that suit takes the trick. The die picks the Papayoo suit: its 7."
+      },
+      {
+       "title": "Points",
+       "body": "Only the Payoo cards (1 to 20, worth their number) and the Papayoo (40 points) count. 250 points per round."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Stars × districts, plus stones",
@@ -1289,6 +1385,31 @@
       {
        "title": "Menos golpes",
        "body": "Un triple termina el hoyo al instante. Tras 9 hoyos, gana el total más bajo."
+      }
+     ]
+    },
+    {
+     "title": "Conquista",
+     "sections": [
+      {
+       "title": "Tu territorio",
+       "body": "Cada uno empieza con un número y 3 vidas, de su color en la diana. Si cae, quedas eliminado."
+      },
+      {
+       "title": "Ampliarse",
+       "body": "Apunta a un número vecino de tus territorios: pasa a ser tuyo con 1 vida en simple, 2 en doble y 3 en triple. Acertar uno de tus territorios le devuelve vidas (3 como máximo)."
+      },
+      {
+       "title": "Atacar",
+       "body": "Un territorio rival vecino de los tuyos pierde 1 vida por acierto, 2 en doble y 3 en triple. A 0 es tuyo; si era su salida, ese rival queda eliminado."
+      },
+      {
+       "title": "El bull",
+       "body": "El bull tiene una sola vida: quien lo acierta se lo queda y puede apuntar a cualquier número."
+      },
+      {
+       "title": "La victoria",
+       "body": "Gana el último jugador en pie. Con tiempo limitado, gana quien tenga más territorios y luego más vidas."
       }
      ]
     }
@@ -1721,6 +1842,29 @@
     }
    ]
   },
+  "papayoo": {
+   "label": "Papayoo",
+   "tagline": "Esquiva los Payoo y el Papayoo",
+   "variants": [
+    {
+     "title": "Papayoo",
+     "sections": [
+      {
+       "title": "Objetivo",
+       "body": "Tener menos puntos tras 4 rondas."
+      },
+      {
+       "title": "Una ronda",
+       "body": "Se juegan bazas siguiendo el palo pedido; la carta más alta de ese palo se lleva la baza. El dado elige el palo del Papayoo: su 7."
+      },
+      {
+       "title": "Puntos",
+       "body": "Solo cuentan los Payoo (del 1 al 20, su número) y el Papayoo (40 puntos). 250 puntos por ronda."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Estrellas × barrios, más las piedras",
@@ -1875,6 +2019,31 @@
       {
        "title": "Wenigste Schläge",
        "body": "Ein Triple beendet das Loch sofort. Nach 9 Löchern gewinnt die niedrigste Summe."
+      }
+     ]
+    },
+    {
+     "title": "Eroberung",
+     "sections": [
+      {
+       "title": "Dein Gebiet",
+       "body": "Jeder startet mit einer Zahl und 3 Leben, in seiner Farbe auf der Scheibe. Fällt sie, bist du raus."
+      },
+      {
+       "title": "Erweitern",
+       "body": "Ziel auf eine Zahl neben deinen Gebieten: Sie gehört dir mit 1 Leben beim Single, 2 beim Double, 3 beim Triple. Ein Treffer auf eigenes Gebiet gibt Leben zurück (höchstens 3)."
+      },
+      {
+       "title": "Angreifen",
+       "body": "Ein gegnerisches Gebiet neben deinen verliert 1 Leben pro Treffer, 2 beim Double, 3 beim Triple. Bei 0 gehört es dir; war es seine Startzahl, ist der Gegner raus."
+      },
+      {
+       "title": "Das Bull",
+       "body": "Das Bull hat nur ein Leben: Wer es trifft, nimmt es und darf dann jede Zahl anvisieren."
+      },
+      {
+       "title": "Der Sieg",
+       "body": "Der letzte Spieler im Spiel gewinnt. Mit Zeitlimit gewinnt, wer die meisten Gebiete hat, dann die meisten Leben."
       }
      ]
     }
@@ -2307,6 +2476,29 @@
     }
    ]
   },
+  "papayoo": {
+   "label": "Papayoo",
+   "tagline": "Meide die Payoo und den Papayoo",
+   "variants": [
+    {
+     "title": "Papayoo",
+     "sections": [
+      {
+       "title": "Ziel",
+       "body": "Nach 4 Runden die wenigsten Punkte haben."
+      },
+      {
+       "title": "Eine Runde",
+       "body": "Man spielt Stiche und bedient die ausgespielte Farbe; die höchste Karte dieser Farbe gewinnt den Stich. Der Würfel bestimmt die Farbe des Papayoo: ihre 7."
+      },
+      {
+       "title": "Punkte",
+       "body": "Es zählen nur die Payoo (1 bis 20, ihr Wert) und der Papayoo (40 Punkte). 250 Punkte pro Runde."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Sterne × Viertel, plus Steine",
@@ -2461,6 +2653,31 @@
       {
        "title": "Meno colpi",
        "body": "Un triplo chiude subito la buca. Dopo 9 buche, vince il totale più basso."
+      }
+     ]
+    },
+    {
+     "title": "Conquista",
+     "sections": [
+      {
+       "title": "Il tuo territorio",
+       "body": "Ognuno parte da un numero con 3 vite, del suo colore sul bersaglio. Se cade, sei eliminato."
+      },
+      {
+       "title": "Allargarsi",
+       "body": "Mira a un numero vicino ai tuoi territori: diventa tuo con 1 vita col singolo, 2 col doppio, 3 col triplo. Colpire un tuo territorio gli ridà vite (3 al massimo)."
+      },
+      {
+       "title": "Attaccare",
+       "body": "Un territorio avversario vicino ai tuoi perde 1 vita per colpo, 2 col doppio, 3 col triplo. A 0 è tuo; se era la sua partenza, l'avversario è eliminato."
+      },
+      {
+       "title": "Il bull",
+       "body": "Il bull ha una sola vita: chi lo colpisce lo prende e può mirare a qualsiasi numero."
+      },
+      {
+       "title": "La vittoria",
+       "body": "Vince l'ultimo giocatore in gioco. Con un tempo limite vince chi ha più territori, poi più vite."
       }
      ]
     }
@@ -2888,6 +3105,29 @@
       {
        "title": "Bonus (solo con scommessa riuscita)",
        "body": "14 di colore : +10\n14 nero : +20\nSirena presa da un pirata : +20\nPirata preso dallo Skull King : +30\nSkull King preso da una sirena : +40\nBottino: +20 per ciascuno dei due giocatori legati\nKraken: la presa è distrutta, nessuno la conta"
+      }
+     ]
+    }
+   ]
+  },
+  "papayoo": {
+   "label": "Papayoo",
+   "tagline": "Evita i Payoo e il Papayoo",
+   "variants": [
+    {
+     "title": "Papayoo",
+     "sections": [
+      {
+       "title": "Obiettivo",
+       "body": "Avere meno punti dopo 4 round."
+      },
+      {
+       "title": "Una mano",
+       "body": "Si giocano prese rispondendo al seme richiesto; la carta più alta di quel seme prende. Il dado sceglie il seme del Papayoo: il suo 7."
+      },
+      {
+       "title": "Punti",
+       "body": "Contano solo i Payoo (da 1 a 20, il loro numero) e il Papayoo (40 punti). 250 punti per round."
       }
      ]
     }
