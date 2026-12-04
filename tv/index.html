@@ -1074,6 +1074,12 @@
     });
     zone('<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.bullOut + '"/>', GREEN, 25, 1, [c, c - r * (RING.bullIn + RING.bullOut) / 2], r * 0.07);
     zone('<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.bullIn + '"/>', RED, 25, 2, [c, c], r * 0.07);
+    // Conquête : les vies du bull en cœurs au centre (deux au plus, côte à côte).
+    const bull = zones.get('25:2');
+    if (bull && typeof bull[4] === 'number' && bull[5] > 0) {
+      const most = bull[5], s = r * (most > 1 ? 0.085 : 0.1);
+      for (let l = 0; l < most; l++) out += heart(c + (most > 1 ? (l - (most - 1) / 2) * s * 1.05 : 0), c, s, l < bull[4]);
+    }
     // Contour extérieur seulement (masque : rien n'est tracé à l'intérieur des zones entourées, donc
     // pas de trait entre deux d'entre elles), sur un liseré sombre, comme dans l'appli.
     if (outlined.length) {
