@@ -59,6 +59,11 @@
   /* Tour par tour : la ligne de celui qui joue, cerclée de blanc, avec « À jouer ». */
   .row.turn { box-shadow: inset 0 0 0 3px #fff, 0 0 24px rgba(255,255,255,.25); }
   .row.turn { background: rgba(255,255,255,.14); }
+  /* Joueur éliminé : ligne estompée et grise, avatar en noir et blanc, nom barré, « Éliminé » à la place du score. */
+  .row.out { opacity: .6; }
+  .row.out .avatar { filter: grayscale(1); }
+  .row.out .name > span { text-decoration: line-through; text-decoration-thickness: .08em; text-decoration-color: rgba(255,255,255,.7); }
+  .outtag { display: inline-flex; align-items: center; gap: .25em; color: #ff6b6b; border: solid #ff6b6b; font-weight: 900; letter-spacing: .06em; white-space: nowrap; }
   .rank { color: var(--muted); font-weight: 800; flex: none; }
   .avatar { border-radius: 50%; display: grid; place-items: center; font-weight: 900; flex: none; }
   .name { flex: 1; min-width: 0; font-weight: 800; line-height: 1.1; }
@@ -572,11 +577,12 @@
       });
       el.classList.toggle('leader', !!p.leader);
       el.classList.toggle('turn', !!p.turn);
+      el.classList.toggle('out', !!p.out);
       const [rank, avatar, kn, bid, name, co, crown, delta, score] = el.children;
       // Killer : son numéro, en blanc sur sa couleur (la même que sur la cible).
       const hasNumber = typeof p.killerNumber === 'number';
       // La carte prend la couleur du joueur, celle de son numéro sur la cible.
-      el.style.background = p.killerColor ? mix(p.killerColor, '#0e1726', p.turn ? 0.45 : 0.6) : '';
+      el.style.background = p.out ? 'rgba(255,255,255,.04)' : p.killerColor ? mix(p.killerColor, '#0e1726', p.turn ? 0.45 : 0.6) : '';
       kn.textContent = hasNumber ? String(p.killerNumber) : '';
       // Couleur claire (jaune, cyan) : chiffre foncé, plus lisible que le blanc.
       Object.assign(kn.style, { display: hasNumber ? '' : 'none', background: p.killerColor || '#6c7385', color: light(p.killerColor) ? '#111827' : '#fff',
@@ -591,7 +597,7 @@
       if (hasBid) bid.firstChild.style.fontSize = h * 0.12 + 'px';
       // Mölkky : les ratés consécutifs, en points (rouges quand le lancer est raté).
       const misses = name.children[1];
-      misses.innerHTML = typeof p.misses === 'number'
+      misses.innerHTML = p.out ? '' : typeof p.misses === 'number'
         ? [0, 1, 2].map((m) => '<b style="width:' + h * 0.13 + 'px;height:' + h * 0.13 + 'px;background:' +
             (m < p.misses ? '#ff6b6b' : 'rgba(255,255,255,.24)') + '"></b>').join('')
         : Array.isArray(p.ammo) ? ammoHtml(p.ammo[0], p.ammo[1], h * 0.22) + (p.killer ? crossHtml(h * 0.22) : '') : '';
@@ -606,7 +612,7 @@
       const chip = p.checkout && columnW >= h * 6;
       // Sortie possible sous le nom : elle remplace les fléchettes du tour (déjà sur la cible), la
       // ligne restant assez courte pour être lue en entier.
-      name.children[2].textContent = [p.dealer ? data.dealerLabel : null,
+      name.children[2].textContent = p.out ? '' : [p.dealer ? data.dealerLabel : null,
         // La feuille est affichée à côté : pas besoin du « 6 / 13 » sous les noms (la barre reste).
         p.checkout && !chip ? data.checkoutLabel + ' ' + p.checkout : typeof p.bid === 'number' || (data.sheet && sideOn) ? null : p.note].filter(Boolean).join(' · ');
       name.children[2].style.fontSize = h * 0.2 + 'px';
@@ -629,7 +635,12 @@
       Object.assign(delta.style, { fontSize: h * 0.24 + 'px', marginRight: p.delta ? h * 0.2 + 'px' : '0' });
       score.style.fontSize = h * 0.46 + 'px';
       // Killer : les vies en cœurs à la place du score (perdues : cœurs vides).
-      if (Array.isArray(p.lives)) {
+      if (p.out) {
+        row.score = undefined;
+        score.style.minWidth = '';
+        score.innerHTML = '<span class="outtag" style="font-size:' + h * 0.17 + 'px;padding:' + h * 0.06 + 'px ' + h * 0.16 + 'px;border-radius:' + h * 0.2 +
+          'px;border-width:' + Math.max(1.5, h * 0.03) + 'px">✕ ' + esc(String(p.out).toUpperCase()) + '</span>';
+      } else if (Array.isArray(p.lives)) {
         row.score = undefined;
         let hearts = '';
         for (let l = 0; l < p.lives[1]; l++) {
@@ -1009,19 +1020,39 @@
     }
     // Conquête : les vies de chaque territoire en cœurs sur le simple intérieur, de l'extérieur vers
     // le centre (pleins pour les vies qui restent, vides pour les autres), comme sur le téléphone.
+    // Killer : les vies de chaque joueur (`lives` : [segment, restantes, au plus]) dans le secteur de son numéro.
+    const sectorLives = new Map((board.lives || []).map((l) => [l[0], [l[1], l[2]]]));
+    const heart = (x, y, s, filled) => {
+      const at = 'translate(' + (x - s / 2) + ' ' + (y - s / 2) + ') scale(' + s / 24 + ')';
+      return filled
+        ? '<path transform="' + at + ' translate(0 1.2)" fill="#000" fill-opacity=".25" d="' + HEART + '"/>' +
+          '<path transform="' + at + '" fill="#fff" d="' + HEART + '"/>'
+        : '<path transform="' + at + '" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2.2" stroke-linejoin="round" d="' + HEART + '"/>';
+    };
     BOARD_ORDER.forEach((seg, k) => {
       const z = zones.get(seg + ':1');
-      if (!z || typeof z[4] !== 'number' || !(z[5] > 0)) return;
+      const killerLives = !(z && typeof z[4] === 'number');
+      const [lives, most] = killerLives ? sectorLives.get(seg) || [0, 0] : [z[4], z[5]];
+      if (!(most > 0)) return;
       const mid = -Math.PI / 2 + k * step;
-      [0.47, 0.37, 0.27].forEach((radius, l) => {
-        if (l >= z[5]) return;
-        const [x, y] = pt(radius, mid), s = r * (0.085 - l * 0.009);
-        const at = 'translate(' + (x - s / 2) + ' ' + (y - s / 2) + ') scale(' + s / 24 + ')';
-        out += l < z[4]
-          ? '<path transform="' + at + ' translate(0 1.2)" fill="#000" fill-opacity=".25" d="' + HEART + '"/>' +
-            '<path transform="' + at + '" fill="#fff" d="' + HEART + '"/>'
-          : '<path transform="' + at + '" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2.2" stroke-linejoin="round" d="' + HEART + '"/>';
-      });
+      // Killer : le simple intérieur du secteur à la couleur de son joueur, sous ses cœurs (sauf
+      // s'il est déjà allumé pour celui qui lance).
+      const tint = owned.get(seg);
+      if (killerLives && !z && tint) {
+        out += '<path d="' + sector(RING.bullOut, RING.tripleIn, mid - step / 2) + '" fill="' + tint + '" fill-opacity=".6"/>';
+      }
+      if (most <= 4) {
+        const radii = most <= 3 ? [0.47, 0.37, 0.27] : [0.48, 0.405, 0.33, 0.258];
+        for (let l = 0; l < most; l++) {
+          const [x, y] = pt(radii[l], mid);
+          out += heart(x, y, r * (most <= 3 ? 0.085 - l * 0.009 : 0.075 - l * 0.007), l < lives);
+        }
+      } else {
+        // Beaucoup de vies (Killer à 5 et plus) : un cœur et le nombre de vies restantes.
+        const [x, y] = pt(0.44, mid), [tx, ty] = pt(0.31, mid);
+        out += heart(x, y, r * 0.09, lives > 0) +
+          '<text x="' + tx + '" y="' + ty + '" font-size="' + r * 0.085 + '" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central">' + lives + '</text>';
+      }
     });
     zone('<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.bullOut + '"/>', GREEN, 25, 1, [c, c - r * (RING.bullIn + RING.bullOut) / 2], r * 0.07);
     zone('<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.bullIn + '"/>', RED, 25, 2, [c, c], r * 0.07);
@@ -1167,12 +1198,15 @@
   // Au plus [count] joueurs, dans l'ordre du jeu : la liste défile avec celui qui lance (le
   // précédent au-dessus, les suivants dessous), comme si on la faisait descendre ; chacun passe à
   // l'écran à son tour. Le rang reste écrit sur chaque ligne.
+  // Les éliminés ne viennent qu'à la fin, s'il reste de la place (les mieux classés d'abord).
   function windowPlayers(players, count) {
     if (players.length <= count) return players;
     const order = players.slice().sort((a, b) => (a.i || 0) - (b.i || 0));
-    const turn = order.findIndex((p) => p.turn);
-    const start = turn < 0 ? 0 : Math.max(0, Math.min(turn - 1, order.length - count));
-    return order.slice(start, start + count);
+    const alive = order.filter((p) => !p.out);
+    if (alive.length < count) return alive.concat(players.filter((p) => p.out).slice(0, count - alive.length));
+    const turn = alive.findIndex((p) => p.turn);
+    const start = turn < 0 ? 0 : Math.max(0, Math.min(turn - 1, alive.length - count));
+    return alive.slice(start, start + count);
   }
 
   function animate(row, el, target) {
