@@ -1007,6 +1007,22 @@
       const [x1, y1] = pt(RING.bullOut, a), [x2, y2] = pt(RING.doubleOut, a);
       out += '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="rgba(255,255,255,.35)" stroke-width="1"/>';
     }
+    // Conquête : les vies de chaque territoire en cœurs sur le simple intérieur, de l'extérieur vers
+    // le centre (pleins pour les vies qui restent, vides pour les autres), comme sur le téléphone.
+    BOARD_ORDER.forEach((seg, k) => {
+      const z = zones.get(seg + ':1');
+      if (!z || typeof z[4] !== 'number' || !(z[5] > 0)) return;
+      const mid = -Math.PI / 2 + k * step;
+      [0.47, 0.37, 0.27].forEach((radius, l) => {
+        if (l >= z[5]) return;
+        const [x, y] = pt(radius, mid), s = r * (0.085 - l * 0.009);
+        const at = 'translate(' + (x - s / 2) + ' ' + (y - s / 2) + ') scale(' + s / 24 + ')';
+        out += l < z[4]
+          ? '<path transform="' + at + ' translate(0 1.2)" fill="#000" fill-opacity=".25" d="' + HEART + '"/>' +
+            '<path transform="' + at + '" fill="#fff" d="' + HEART + '"/>'
+          : '<path transform="' + at + '" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2.2" stroke-linejoin="round" d="' + HEART + '"/>';
+      });
+    });
     zone('<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.bullOut + '"/>', GREEN, 25, 1, [c, c - r * (RING.bullIn + RING.bullOut) / 2], r * 0.07);
     zone('<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.bullIn + '"/>', RED, 25, 2, [c, c], r * 0.07);
     const text = (x, y, t, fs, extra) => '<text x="' + x + '" y="' + y + '" font-size="' + fs + '" font-weight="900" fill="#fff" ' +
@@ -1015,6 +1031,17 @@
     BOARD_ORDER.forEach((seg, k) => {
       const [x, y] = pt((RING.doubleOut + RING.numbers) / 2, -Math.PI / 2 + k * step);
       const mine = owned.get(seg);
+      // Conquête : le départ d'un joueur, son numéro sur une pastille à sa couleur.
+      const home = zones.get(seg + ':1');
+      if (home && home[6] === true) {
+        const w = r * (String(seg).length > 1 ? 0.2 : 0.15), hgt = r * 0.15;
+        const rgb = parseInt(String(home[2]).slice(1, 7), 16);
+        const lum = 0.299 * (rgb >> 16) + 0.587 * ((rgb >> 8) & 255) + 0.114 * (rgb & 255);
+        out += '<rect x="' + (x - w / 2) + '" y="' + (y - hgt / 2) + '" width="' + w + '" height="' + hgt + '" rx="' + r * 0.05 +
+          '" fill="' + home[2] + '" stroke="#fff" stroke-width="' + r * 0.012 + '"/>' +
+          text(x, y, String(seg), r * 0.118).replace('fill="#fff"', 'fill="' + (lum > 160 ? '#111827' : '#fff') + '"');
+        return;
+      }
       out += mine
         ? text(x, y, String(seg), r * 0.118).replace('fill="#fff"', 'fill="' + mine + '"')
         : text(x, y, String(seg), r * 0.098).replace('font-weight="900" fill="#fff"',
