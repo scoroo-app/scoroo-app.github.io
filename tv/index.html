@@ -1066,10 +1066,12 @@
       const home = zones.get(seg + ':1');
       if (home && home[6] === true) {
         const w = r * (String(seg).length > 1 ? 0.2 : 0.15), hgt = r * 0.15;
-        const rgb = parseInt(String(home[2]).slice(1, 7), 16);
+        // Pastille toujours vive, même si le territoire est assombri (hors de portée).
+        const badge = mine || home[2];
+        const rgb = parseInt(String(badge).slice(1, 7), 16);
         const lum = 0.299 * (rgb >> 16) + 0.587 * ((rgb >> 8) & 255) + 0.114 * (rgb & 255);
         out += '<rect x="' + (x - w / 2) + '" y="' + (y - hgt / 2) + '" width="' + w + '" height="' + hgt + '" rx="' + r * 0.05 +
-          '" fill="' + home[2] + '" stroke="#fff" stroke-width="' + r * 0.012 + '"/>' +
+          '" fill="' + badge + '" stroke="#fff" stroke-width="' + r * 0.012 + '"/>' +
           text(x, y, String(seg), r * 0.118).replace('fill="#fff"', 'fill="' + (lum > 160 ? '#111827' : '#fff') + '"');
         return;
       }
