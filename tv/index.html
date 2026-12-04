@@ -600,7 +600,7 @@
       misses.innerHTML = p.out ? '' : typeof p.misses === 'number'
         ? [0, 1, 2].map((m) => '<b style="width:' + h * 0.13 + 'px;height:' + h * 0.13 + 'px;background:' +
             (m < p.misses ? '#ff6b6b' : 'rgba(255,255,255,.24)') + '"></b>').join('')
-        : Array.isArray(p.ammo) ? ammoHtml(p.ammo[0], p.ammo[1], h * 0.22) + (p.killer ? crossHtml(h * 0.22) : '') : '';
+        : Array.isArray(p.ammo) ? ammoHtml(p.ammo[0], p.ammo[1], h * 0.36) + (p.killer ? crossHtml(h * 0.32) : '') : '';
       rank.textContent = p.rank || '';
       Object.assign(rank.style, { width: h * 0.75 + 'px', fontSize: h * 0.27 + 'px' });
       avatar.innerHTML = avatarHtml(p, h * 0.62);
