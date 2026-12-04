@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>The rules</h2>
-    <div class="rule"><h3>The basics</h3><p>Take turns knocking down pins with the mölkky. The first to reach exactly 50 points wins.</p></div><div class="rule"><h3>Setup</h3><figure><img src="../../../img/rules/97242f55db8.webp" alt="The 1 and 2 in front, the 12 in the heart of the triangle" loading="lazy"><figcaption>The 1 and 2 in front, the 12 in the heart of the triangle</figcaption></figure><p>Pack the 12 pins in a triangle, 3 or 4 metres from the throwing line. The mölkky is thrown underhand. After each throw, the pins are stood up where they fell: the game slowly spreads out.</p></div><div class="rule"><h3>Scoring a throw</h3><p>One pin down: it’s worth its number. Several: how many fell. Knocking down the 12 alone scores 12, but the 12 and the 3 together only score 2.</p></div><div class="rule"><h3>Too many points, or none at all</h3><p>Go over 50 and you drop back to 25. Miss three throws in a row and you’re out (or back to 0, depending on the option).</p></div>
+    <div class="facts"><span><span class="ms">group</span>2 to 12 players</span><span><span class="ms">schedule</span>20 to 45 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Easy</span><span><span class="ms">cake</span>Ages 6+</span><p><span class="ms">inventory_2</span>A Mölkky set (12 pins and the throwing pin)</p></div><div class="rule"><h3>The basics</h3><p>Take turns knocking down pins with the mölkky. The first to reach exactly 50 points wins.</p></div><div class="rule"><h3>Setup</h3><figure><img src="../../../img/rules/97242f55db8.webp" alt="The 1 and 2 in front, the 12 in the heart of the triangle" loading="lazy"><figcaption>The 1 and 2 in front, the 12 in the heart of the triangle</figcaption></figure><p>Pack the 12 pins in a triangle, 3 or 4 metres from the throwing line. The mölkky is thrown underhand. After each throw, the pins are stood up where they fell: the game slowly spreads out.</p></div><div class="rule"><h3>Scoring a throw</h3><p>One pin down: it’s worth its number. Several: how many fell. Knocking down the 12 alone scores 12, but the 12 and the 3 together only score 2.</p></div><div class="rule"><h3>Too many points, or none at all</h3><p>Go over 50 and you drop back to 25. Miss three throws in a row and you’re out (or back to 0, depending on the option).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

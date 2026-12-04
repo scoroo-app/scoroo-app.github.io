@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       <div class="phone"><img src="../../img/fr_5_yams.webp" alt="Capture d’écran de Scoroo : Yams" loading="lazy"></div>
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>L’essentiel</h3><figure><img src="../../img/rules/b5192099d65.webp" alt="Un full : trois 6 et deux 2" loading="lazy"><figcaption>Un full : trois 6 et deux 2</figcaption></figure><p>Avec 5 dés, remplissez les 13 cases de votre feuille. Quand tout le monde a fini, le plus gros total gagne.</p></div><div class="rule"><h3>À votre tour</h3><p>Lancez les 5 dés. Vous pouvez relancer ceux que vous voulez, deux fois au plus. Inscrivez ensuite le résultat dans une case libre. Rien ne va ? Barrez une case : elle vaudra 0.</p></div><div class="rule"><h3>Le haut de la feuille</h3><p>Des As aux Six, ne comptez que les dés de la case : trois 5 dans la case des 5, c’est 15. Si le haut atteint 63 points, vous gagnez 35 points de bonus.</p></div><div class="rule"><h3>Le bas de la feuille</h3><figure><img src="../../img/rules/0e5e38b2e04.webp" alt="Une grande suite" loading="lazy"><figcaption>Une grande suite</figcaption></figure><ul><li>Brelan et carré : la somme des 5 dés</li><li>Full (un brelan et une paire) : 25</li><li>Petite suite (4 dés qui se suivent) : 30</li><li>Grande suite (5 dés qui se suivent) : 40</li><li>Yams (5 dés identiques) : 50</li><li>Chance : la somme des 5 dés</li></ul></div>
+    <div class="facts"><span><span class="ms">group</span>2 à 8 joueurs</span><span><span class="ms">schedule</span>20 à 40 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dès 7 ans</span><p><span class="ms">inventory_2</span>5 dés</p></div><div class="rule"><h3>L’essentiel</h3><figure><img src="../../img/rules/b5192099d65.webp" alt="Un full : trois 6 et deux 2" loading="lazy"><figcaption>Un full : trois 6 et deux 2</figcaption></figure><p>Avec 5 dés, remplissez les 13 cases de votre feuille. Quand tout le monde a fini, le plus gros total gagne.</p></div><div class="rule"><h3>À votre tour</h3><p>Lancez les 5 dés. Vous pouvez relancer ceux que vous voulez, deux fois au plus. Inscrivez ensuite le résultat dans une case libre. Rien ne va ? Barrez une case : elle vaudra 0.</p></div><div class="rule"><h3>Le haut de la feuille</h3><p>Des As aux Six, ne comptez que les dés de la case : trois 5 dans la case des 5, c’est 15. Si le haut atteint 63 points, vous gagnez 35 points de bonus.</p></div><div class="rule"><h3>Le bas de la feuille</h3><figure><img src="../../img/rules/0e5e38b2e04.webp" alt="Une grande suite" loading="lazy"><figcaption>Une grande suite</figcaption></figure><ul><li>Brelan et carré : la somme des 5 dés</li><li>Full (un brelan et une paire) : 25</li><li>Petite suite (4 dés qui se suivent) : 30</li><li>Grande suite (5 dés qui se suivent) : 40</li><li>Yams (5 dés identiques) : 50</li><li>Chance : la somme des 5 dés</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

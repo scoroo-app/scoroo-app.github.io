@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       <div class="phone"><img src="../../../img/it_5_yams.webp" alt="Schermata di Scoroo : Yams" loading="lazy"></div>
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>L’essenziale</h3><figure><img src="../../../img/rules/b5192099d65.webp" alt="Un full: tre 6 e due 2" loading="lazy"><figcaption>Un full: tre 6 e due 2</figcaption></figure><p>Con 5 dadi, riempi le 13 caselle del tuo foglio. Quando tutti hanno finito, vince il totale più alto.</p></div><div class="rule"><h3>Al tuo turno</h3><p>Lancia i 5 dadi. Puoi rilanciare quelli che vuoi, al massimo due volte. Poi segna il risultato in una casella libera. Non va bene niente? Barra una casella: varrà 0.</p></div><div class="rule"><h3>La parte alta del foglio</h3><p>Dagli Assi ai Sei, conta solo i dadi della casella: tre 5 nella casella dei 5 fanno 15. Se la parte alta arriva a 63 punti, guadagni 35 punti di bonus.</p></div><div class="rule"><h3>La parte bassa del foglio</h3><figure><img src="../../../img/rules/0e5e38b2e04.webp" alt="Una scala grande" loading="lazy"><figcaption>Una scala grande</figcaption></figure><ul><li>Tris e poker: la somma dei 5 dadi</li><li>Full (un tris e una coppia): 25</li><li>Scala piccola (4 dadi in fila): 30</li><li>Scala grande (5 dadi in fila): 40</li><li>Yams (5 dadi uguali): 50</li><li>Chance: la somma dei 5 dadi</li></ul></div>
+    <div class="facts"><span><span class="ms">group</span>Da 2 a 8 giocatori</span><span><span class="ms">schedule</span>20-40 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dai 7 anni</span><p><span class="ms">inventory_2</span>5 dadi</p></div><div class="rule"><h3>L’essenziale</h3><figure><img src="../../../img/rules/b5192099d65.webp" alt="Un full: tre 6 e due 2" loading="lazy"><figcaption>Un full: tre 6 e due 2</figcaption></figure><p>Con 5 dadi, riempi le 13 caselle del tuo foglio. Quando tutti hanno finito, vince il totale più alto.</p></div><div class="rule"><h3>Al tuo turno</h3><p>Lancia i 5 dadi. Puoi rilanciare quelli che vuoi, al massimo due volte. Poi segna il risultato in una casella libera. Non va bene niente? Barra una casella: varrà 0.</p></div><div class="rule"><h3>La parte alta del foglio</h3><p>Dagli Assi ai Sei, conta solo i dadi della casella: tre 5 nella casella dei 5 fanno 15. Se la parte alta arriva a 63 punti, guadagni 35 punti di bonus.</p></div><div class="rule"><h3>La parte bassa del foglio</h3><figure><img src="../../../img/rules/0e5e38b2e04.webp" alt="Una scala grande" loading="lazy"><figcaption>Una scala grande</figcaption></figure><ul><li>Tris e poker: la somma dei 5 dadi</li><li>Full (un tris e una coppia): 25</li><li>Scala piccola (4 dadi in fila): 30</li><li>Scala grande (5 dadi in fila): 40</li><li>Yams (5 dadi uguali): 50</li><li>Chance: la somma dei 5 dadi</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>Die Regeln</h2>
-    <div class="rule"><h3>Das Wichtigste</h3><p>Reihum werft ihr mit dem Mölkky Kegel um. Wer zuerst genau 50 Punkte erreicht, gewinnt.</p></div><div class="rule"><h3>Aufbau</h3><figure><img src="../../../img/rules/97242f55db8.webp" alt="Die 1 und die 2 vorne, die 12 mitten im Dreieck" loading="lazy"><figcaption>Die 1 und die 2 vorne, die 12 mitten im Dreieck</figcaption></figure><p>Stellt die 12 Kegel eng im Dreieck auf, 3 bis 4 Meter von der Wurflinie entfernt. Das Mölkky wird von unten geworfen. Nach jedem Wurf werden die Kegel dort aufgestellt, wo sie umgefallen sind: Das Feld verteilt sich nach und nach.</p></div><div class="rule"><h3>Einen Wurf zählen</h3><p>Nur ein Kegel umgefallen: Er zählt seine Zahl. Mehrere: ihre Anzahl. Die 12 allein bringt 12, die 12 und die 3 zusammen aber nur 2.</p></div><div class="rule"><h3>Zu viele Punkte oder gar keine</h3><p>Über 50 hinaus fällst du auf 25 zurück. Dreimal hintereinander daneben, und du scheidest aus (oder fängst wieder bei 0 an, je nach Option).</p></div>
+    <div class="facts"><span><span class="ms">group</span>2 bis 12 Spieler</span><span><span class="ms">schedule</span>20 bis 45 Min.</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Leicht</span><span><span class="ms">cake</span>Ab 6 Jahren</span><p><span class="ms">inventory_2</span>Ein Mölkky-Set (12 Kegel und das Wurfholz)</p></div><div class="rule"><h3>Das Wichtigste</h3><p>Reihum werft ihr mit dem Mölkky Kegel um. Wer zuerst genau 50 Punkte erreicht, gewinnt.</p></div><div class="rule"><h3>Aufbau</h3><figure><img src="../../../img/rules/97242f55db8.webp" alt="Die 1 und die 2 vorne, die 12 mitten im Dreieck" loading="lazy"><figcaption>Die 1 und die 2 vorne, die 12 mitten im Dreieck</figcaption></figure><p>Stellt die 12 Kegel eng im Dreieck auf, 3 bis 4 Meter von der Wurflinie entfernt. Das Mölkky wird von unten geworfen. Nach jedem Wurf werden die Kegel dort aufgestellt, wo sie umgefallen sind: Das Feld verteilt sich nach und nach.</p></div><div class="rule"><h3>Einen Wurf zählen</h3><p>Nur ein Kegel umgefallen: Er zählt seine Zahl. Mehrere: ihre Anzahl. Die 12 allein bringt 12, die 12 und die 3 zusammen aber nur 2.</p></div><div class="rule"><h3>Zu viele Punkte oder gar keine</h3><p>Über 50 hinaus fällst du auf 25 zurück. Dreimal hintereinander daneben, und du scheidest aus (oder fängst wieder bei 0 an, je nach Option).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

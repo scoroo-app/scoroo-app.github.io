@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       <div class="phone"><img src="../../../img/de_5_yams.webp" alt="Screenshot von Scoroo : Kniffel" loading="lazy"></div>
     </div>
     <h2>Die Regeln</h2>
-    <div class="rule"><h3>Das Wichtigste</h3><figure><img src="../../../img/rules/b5192099d65.webp" alt="Ein Full House: drei 6en und zwei 2en" loading="lazy"><figcaption>Ein Full House: drei 6en und zwei 2en</figcaption></figure><p>Mit 5 Würfeln füllst du die 13 Felder deines Blocks. Wenn alle fertig sind, gewinnt die höchste Summe.</p></div><div class="rule"><h3>Du bist dran</h3><p>Wirf die 5 Würfel. Du darfst beliebige davon nochmal werfen, höchstens zweimal. Dann trägst du das Ergebnis in ein freies Feld ein. Nichts passt? Streich ein Feld: Es zählt 0.</p></div><div class="rule"><h3>Der obere Teil</h3><p>Von Einsern bis Sechsern zählen nur die Würfel des Felds: drei 5en bei den Fünfern sind 15. Erreicht der obere Teil 63 Punkte, bekommst du 35 Bonuspunkte.</p></div><div class="rule"><h3>Der untere Teil</h3><figure><img src="../../../img/rules/0e5e38b2e04.webp" alt="Eine große Straße" loading="lazy"><figcaption>Eine große Straße</figcaption></figure><ul><li>Dreier- und Viererpasch: die Summe der 5 Würfel</li><li>Full House (ein Dreierpasch und ein Paar): 25</li><li>Kleine Straße (4 Würfel in Folge): 30</li><li>Große Straße (5 Würfel in Folge): 40</li><li>Kniffel (5 gleiche Würfel): 50</li><li>Chance: die Summe der 5 Würfel</li></ul></div>
+    <div class="facts"><span><span class="ms">group</span>2 bis 8 Spieler</span><span><span class="ms">schedule</span>20 bis 40 Min.</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Leicht</span><span><span class="ms">cake</span>Ab 7 Jahren</span><p><span class="ms">inventory_2</span>5 Würfel</p></div><div class="rule"><h3>Das Wichtigste</h3><figure><img src="../../../img/rules/b5192099d65.webp" alt="Ein Full House: drei 6en und zwei 2en" loading="lazy"><figcaption>Ein Full House: drei 6en und zwei 2en</figcaption></figure><p>Mit 5 Würfeln füllst du die 13 Felder deines Blocks. Wenn alle fertig sind, gewinnt die höchste Summe.</p></div><div class="rule"><h3>Du bist dran</h3><p>Wirf die 5 Würfel. Du darfst beliebige davon nochmal werfen, höchstens zweimal. Dann trägst du das Ergebnis in ein freies Feld ein. Nichts passt? Streich ein Feld: Es zählt 0.</p></div><div class="rule"><h3>Der obere Teil</h3><p>Von Einsern bis Sechsern zählen nur die Würfel des Felds: drei 5en bei den Fünfern sind 15. Erreicht der obere Teil 63 Punkte, bekommst du 35 Bonuspunkte.</p></div><div class="rule"><h3>Der untere Teil</h3><figure><img src="../../../img/rules/0e5e38b2e04.webp" alt="Eine große Straße" loading="lazy"><figcaption>Eine große Straße</figcaption></figure><ul><li>Dreier- und Viererpasch: die Summe der 5 Würfel</li><li>Full House (ein Dreierpasch und ein Paar): 25</li><li>Kleine Straße (4 Würfel in Folge): 30</li><li>Große Straße (5 Würfel in Folge): 40</li><li>Kniffel (5 gleiche Würfel): 50</li><li>Chance: die Summe der 5 Würfel</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

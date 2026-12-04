@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>L’essenziale</h3><p>Un gioco da «stop o vai avanti»: prendi carte per fare tanti punti, ma mai due volte lo stesso numero. Appena qualcuno arriva a 200 punti, si finisce la mano e vince il totale più alto.</p></div><div class="rule"><h3>Stop o vai avanti?</h3><figure><img src="../../../img/rules/bc948951823.webp" alt="Un secondo 7: la mano è persa" loading="lazy"><figcaption>Un secondo 7: la mano è persa</figcaption></figure><p>Il mazziere dà una carta scoperta a ciascuno. Poi, al tuo turno, ne prendi un’altra o ti fermi per tenere i tuoi punti. Un numero che hai già? Sballi: 0 punti per questa mano.</p></div><div class="rule"><h3>Le carte azione</h3><ul><li>Freeze: il giocatore colpito si ferma subito e tiene i suoi punti.</li><li>Flip Three: deve prendere tre carte di fila.</li><li>Second Chance: annulla un doppione, una sola volta.</li></ul></div><div class="rule"><h3>Contare la mano</h3><figure><img src="../../../img/rules/3a2c1c94e3d.webp" alt="(4 + 9) × 2 + 6 = 32 punti" loading="lazy"><figcaption>(4 + 9) × 2 + 6 = 32 punti</figcaption></figure><p>Somma i tuoi numeri, raddoppia il totale con il ×2, poi aggiungi i bonus. Sette numeri diversi sono un Flip 7: la mano si ferma di colpo e guadagni 15 punti in più.</p></div>
+    <div class="facts"><span><span class="ms">group</span>Da 3 a 8 giocatori</span><span><span class="ms">schedule</span>20-30 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dai 8 anni</span><p><span class="ms">inventory_2</span>Il gioco Flip 7</p></div><div class="rule"><h3>L’essenziale</h3><p>Un gioco da «stop o vai avanti»: prendi carte per fare tanti punti, ma mai due volte lo stesso numero. Appena qualcuno arriva a 200 punti, si finisce la mano e vince il totale più alto.</p></div><div class="rule"><h3>Stop o vai avanti?</h3><figure><img src="../../../img/rules/bc948951823.webp" alt="Un secondo 7: la mano è persa" loading="lazy"><figcaption>Un secondo 7: la mano è persa</figcaption></figure><p>Il mazziere dà una carta scoperta a ciascuno. Poi, al tuo turno, ne prendi un’altra o ti fermi per tenere i tuoi punti. Un numero che hai già? Sballi: 0 punti per questa mano.</p></div><div class="rule"><h3>Le carte azione</h3><ul><li>Freeze: il giocatore colpito si ferma subito e tiene i suoi punti.</li><li>Flip Three: deve prendere tre carte di fila.</li><li>Second Chance: annulla un doppione, una sola volta.</li></ul></div><div class="rule"><h3>Contare la mano</h3><figure><img src="../../../img/rules/3a2c1c94e3d.webp" alt="(4 + 9) × 2 + 6 = 32 punti" loading="lazy"><figcaption>(4 + 9) × 2 + 6 = 32 punti</figcaption></figure><p>Somma i tuoi numeri, raddoppia il totale con il ×2, poi aggiungi i bonus. Sette numeri diversi sono un Flip 7: la mano si ferma di colpo e guadagni 15 punti in più.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

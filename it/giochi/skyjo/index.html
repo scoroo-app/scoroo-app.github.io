@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>L’essenziale</h3><p>L’obiettivo: avere meno punti possibile. La partita finisce appena qualcuno arriva a 100 punti, e vince il totale più basso.</p></div><div class="rule"><h3>Preparazione</h3><figure><img src="../../../img/rules/f7477bd9f78.webp" alt="12 carte, di cui 2 scoperte" loading="lazy"><figcaption>12 carte, di cui 2 scoperte</figcaption></figure><p>Ognuno dispone davanti a sé 12 carte coperte, in 3 file da 4, e ne scopre 2. Inizia chi ha il totale più alto con le sue due carte.</p></div><div class="rule"><h3>Al tuo turno</h3><figure><img src="../../../img/rules/b152fcf456e.webp" alt="Tre carte uguali in una colonna: spariscono" loading="lazy"><figcaption>Tre carte uguali in una colonna: spariscono</figcaption></figure><p>Prendi la carta degli scarti o quella del mazzo. Scambiala con una delle tue carte, coperta o no, che va negli scarti. Se viene dal mazzo, puoi anche scartarla e scoprire una delle tue carte coperte.</p></div><div class="rule"><h3>Fine della mano</h3><p>Appena qualcuno ha scoperto tutte le sue carte, gli altri giocano ancora un turno. Poi si scopre tutto e ognuno conta il suo totale.</p><p class="tip">💡 Attenzione: chi ha finito per primo raddoppia il punteggio se non ha il totale più basso (ed è positivo).</p></div>
+    <div class="facts"><span><span class="ms">group</span>Da 2 a 8 giocatori</span><span><span class="ms">schedule</span>30-45 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dai 8 anni</span><p><span class="ms">inventory_2</span>Il gioco Skyjo</p></div><div class="rule"><h3>L’essenziale</h3><p>L’obiettivo: avere meno punti possibile. La partita finisce appena qualcuno arriva a 100 punti, e vince il totale più basso.</p></div><div class="rule"><h3>Preparazione</h3><figure><img src="../../../img/rules/f7477bd9f78.webp" alt="12 carte, di cui 2 scoperte" loading="lazy"><figcaption>12 carte, di cui 2 scoperte</figcaption></figure><p>Ognuno dispone davanti a sé 12 carte coperte, in 3 file da 4, e ne scopre 2. Inizia chi ha il totale più alto con le sue due carte.</p></div><div class="rule"><h3>Al tuo turno</h3><figure><img src="../../../img/rules/b152fcf456e.webp" alt="Tre carte uguali in una colonna: spariscono" loading="lazy"><figcaption>Tre carte uguali in una colonna: spariscono</figcaption></figure><p>Prendi la carta degli scarti o quella del mazzo. Scambiala con una delle tue carte, coperta o no, che va negli scarti. Se viene dal mazzo, puoi anche scartarla e scoprire una delle tue carte coperte.</p></div><div class="rule"><h3>Fine della mano</h3><p>Appena qualcuno ha scoperto tutte le sue carte, gli altri giocano ancora un turno. Poi si scopre tutto e ognuno conta il suo totale.</p><p class="tip">💡 Attenzione: chi ha finito per primo raddoppia il punteggio se non ha il totale più basso (ed è positivo).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

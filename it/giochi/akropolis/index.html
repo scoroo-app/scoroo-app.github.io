@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>L’essenziale</h3><p>Ognuno costruisce la sua città tessera dopo tessera. Alla fine della partita vince chi ha più punti.</p></div><div class="rule"><h3>Preparazione</h3><p>Ognuno riceve una tessera di partenza e delle pietre: 1 per il primo giocatore, 2 per il secondo, e così via. Si scoprono alcune tessere per formare il cantiere.</p></div><div class="rule"><h3>Al tuo turno</h3><p>Prendi una tessera di tre esagoni dal cantiere. La prima è gratis; ogni tessera più lontana costa una pietra per ogni tessera saltata. Posala nella tua città, accanto alle altre o sopra, appoggiandola su almeno due tessere. Coprire una cava ti fa guadagnare una pietra.</p></div><div class="rule"><h3>Costruire in altezza</h3><p>Un quartiere al primo piano vale 2, al secondo 3, e così via: più è alto, più rende.</p></div><div class="rule"><h3>Contare i punti</h3><p>Per ogni colore, moltiplica le stelle delle tue piazze per il valore dei quartieri che contano. Aggiungi 1 punto per pietra.</p><ul><li>Abitazioni: solo il tuo gruppo più grande.</li><li>Mercati: senza altri mercati accanto.</li><li>Caserme: sul bordo della città.</li><li>Templi: completamente circondati.</li><li>Giardini: sempre.</li></ul><p class="tip">💡 In caso di parità, vince chi ha più pietre.</p></div>
+    <div class="facts"><span><span class="ms">group</span>Da 2 a 4 giocatori</span><span><span class="ms">schedule</span>25-30 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dai 8 anni</span><p><span class="ms">inventory_2</span>Il gioco Akropolis</p></div><div class="rule"><h3>L’essenziale</h3><p>Ognuno costruisce la sua città tessera dopo tessera. Alla fine della partita vince chi ha più punti.</p></div><div class="rule"><h3>Preparazione</h3><p>Ognuno riceve una tessera di partenza e delle pietre: 1 per il primo giocatore, 2 per il secondo, e così via. Si scoprono alcune tessere per formare il cantiere.</p></div><div class="rule"><h3>Al tuo turno</h3><p>Prendi una tessera di tre esagoni dal cantiere. La prima è gratis; ogni tessera più lontana costa una pietra per ogni tessera saltata. Posala nella tua città, accanto alle altre o sopra, appoggiandola su almeno due tessere. Coprire una cava ti fa guadagnare una pietra.</p></div><div class="rule"><h3>Costruire in altezza</h3><p>Un quartiere al primo piano vale 2, al secondo 3, e così via: più è alto, più rende.</p></div><div class="rule"><h3>Contare i punti</h3><p>Per ogni colore, moltiplica le stelle delle tue piazze per il valore dei quartieri che contano. Aggiungi 1 punto per pietra.</p><ul><li>Abitazioni: solo il tuo gruppo più grande.</li><li>Mercati: senza altri mercati accanto.</li><li>Caserme: sul bordo della città.</li><li>Templi: completamente circondati.</li><li>Giardini: sempre.</li></ul><p class="tip">💡 In caso di parità, vince chi ha più pietre.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

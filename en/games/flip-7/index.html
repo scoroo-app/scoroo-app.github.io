@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>The rules</h2>
-    <div class="rule"><h3>The basics</h3><p>A push-your-luck game: take cards to score big, but never the same number twice. As soon as a player reaches 200 points, you finish the round and the highest total wins.</p></div><div class="rule"><h3>Stop or keep going?</h3><figure><img src="../../../img/rules/bc948951823.webp" alt="A second 7: the round is lost" loading="lazy"><figcaption>A second 7: the round is lost</figcaption></figure><p>The dealer gives everyone one card face up. Then, on your turn, you take another card or stop to bank your points. A number you already have? You bust: 0 points this round.</p></div><div class="rule"><h3>Action cards</h3><ul><li>Freeze: the targeted player stops right away and keeps their points.</li><li>Flip Three: they must take three cards in a row.</li><li>Second Chance: it cancels one duplicate, once.</li></ul></div><div class="rule"><h3>Scoring the round</h3><figure><img src="../../../img/rules/3a2c1c94e3d.webp" alt="(4 + 9) × 2 + 6 = 32 points" loading="lazy"><figcaption>(4 + 9) × 2 + 6 = 32 points</figcaption></figure><p>Add up your numbers, double the total with the ×2, then add the bonuses. Seven different numbers is a Flip 7: the round stops dead and you score 15 extra points.</p></div>
+    <div class="facts"><span><span class="ms">group</span>3 to 8 players</span><span><span class="ms">schedule</span>20 to 30 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Easy</span><span><span class="ms">cake</span>Ages 8+</span><p><span class="ms">inventory_2</span>The Flip 7 game</p></div><div class="rule"><h3>The basics</h3><p>A push-your-luck game: take cards to score big, but never the same number twice. As soon as a player reaches 200 points, you finish the round and the highest total wins.</p></div><div class="rule"><h3>Stop or keep going?</h3><figure><img src="../../../img/rules/bc948951823.webp" alt="A second 7: the round is lost" loading="lazy"><figcaption>A second 7: the round is lost</figcaption></figure><p>The dealer gives everyone one card face up. Then, on your turn, you take another card or stop to bank your points. A number you already have? You bust: 0 points this round.</p></div><div class="rule"><h3>Action cards</h3><ul><li>Freeze: the targeted player stops right away and keeps their points.</li><li>Flip Three: they must take three cards in a row.</li><li>Second Chance: it cancels one duplicate, once.</li></ul></div><div class="rule"><h3>Scoring the round</h3><figure><img src="../../../img/rules/3a2c1c94e3d.webp" alt="(4 + 9) × 2 + 6 = 32 points" loading="lazy"><figcaption>(4 + 9) × 2 + 6 = 32 points</figcaption></figure><p>Add up your numbers, double the total with the ×2, then add the bonuses. Seven different numbers is a Flip 7: the round stops dead and you score 15 extra points.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

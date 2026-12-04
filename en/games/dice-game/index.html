@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       <div class="phone"><img src="../../../img/en_5_yams.webp" alt="Scoroo screenshot : Dice game" loading="lazy"></div>
     </div>
     <h2>The rules</h2>
-    <div class="rule"><h3>The basics</h3><figure><img src="../../../img/rules/b5192099d65.webp" alt="A full house: three 6s and two 2s" loading="lazy"><figcaption>A full house: three 6s and two 2s</figcaption></figure><p>With 5 dice, fill in the 13 boxes on your sheet. When everyone’s done, the highest total wins.</p></div><div class="rule"><h3>On your turn</h3><p>Roll the 5 dice. You can reroll any of them, up to twice. Then write the result in an empty box. Nothing works? Scratch a box: it’s worth 0.</p></div><div class="rule"><h3>The upper section</h3><p>From Aces to Sixes, only count the dice for that box: three 5s in the Fives box is 15. If the upper section reaches 63 points, you get a 35-point bonus.</p></div><div class="rule"><h3>The lower section</h3><figure><img src="../../../img/rules/0e5e38b2e04.webp" alt="A large straight" loading="lazy"><figcaption>A large straight</figcaption></figure><ul><li>Three and four of a kind: the sum of all 5 dice</li><li>Full house (three of a kind and a pair): 25</li><li>Small straight (4 dice in a row): 30</li><li>Large straight (5 dice in a row): 40</li><li>Five of a kind (5 matching dice): 50</li><li>Chance: the sum of all 5 dice</li></ul></div>
+    <div class="facts"><span><span class="ms">group</span>2 to 8 players</span><span><span class="ms">schedule</span>20 to 40 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Easy</span><span><span class="ms">cake</span>Ages 7+</span><p><span class="ms">inventory_2</span>5 dice</p></div><div class="rule"><h3>The basics</h3><figure><img src="../../../img/rules/b5192099d65.webp" alt="A full house: three 6s and two 2s" loading="lazy"><figcaption>A full house: three 6s and two 2s</figcaption></figure><p>With 5 dice, fill in the 13 boxes on your sheet. When everyone’s done, the highest total wins.</p></div><div class="rule"><h3>On your turn</h3><p>Roll the 5 dice. You can reroll any of them, up to twice. Then write the result in an empty box. Nothing works? Scratch a box: it’s worth 0.</p></div><div class="rule"><h3>The upper section</h3><p>From Aces to Sixes, only count the dice for that box: three 5s in the Fives box is 15. If the upper section reaches 63 points, you get a 35-point bonus.</p></div><div class="rule"><h3>The lower section</h3><figure><img src="../../../img/rules/0e5e38b2e04.webp" alt="A large straight" loading="lazy"><figcaption>A large straight</figcaption></figure><ul><li>Three and four of a kind: the sum of all 5 dice</li><li>Full house (three of a kind and a pair): 25</li><li>Small straight (4 dice in a row): 30</li><li>Large straight (5 dice in a row): 40</li><li>Five of a kind (5 matching dice): 50</li><li>Chance: the sum of all 5 dice</li></ul></div>
   </div>
 </section>
 <section style="padding-top: 0">

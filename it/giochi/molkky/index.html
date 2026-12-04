@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>Le regole</h2>
-    <div class="rule"><h3>L’essenziale</h3><p>A turno, abbatti i birilli con il mölkky. Vince il primo che arriva esattamente a 50 punti.</p></div><div class="rule"><h3>Preparazione</h3><figure><img src="../../../img/rules/97242f55db8.webp" alt="L’1 e il 2 davanti, il 12 al centro del triangolo" loading="lazy"><figcaption>L’1 e il 2 davanti, il 12 al centro del triangolo</figcaption></figure><p>Disponi i 12 birilli stretti a triangolo, a 3 o 4 metri dalla linea di lancio. Il mölkky si lancia dal basso. Dopo ogni lancio, i birilli si rialzano dove sono caduti: il gioco si sparpaglia a poco a poco.</p></div><div class="rule"><h3>Contare un lancio</h3><p>Un solo birillo caduto: vale il suo numero. Più birilli: il loro numero. Abbattere solo il 12 vale 12, ma il 12 e il 3 insieme solo 2.</p></div><div class="rule"><h3>Troppi punti, o niente</h3><p>Oltre 50, torni a 25. Tre lanci mancati di fila e sei eliminato (o ripartisci da 0, secondo l’opzione).</p></div>
+    <div class="facts"><span><span class="ms">group</span>Da 2 a 12 giocatori</span><span><span class="ms">schedule</span>20-45 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dai 6 anni</span><p><span class="ms">inventory_2</span>Un set di Mölkky (12 birilli e il bastone)</p></div><div class="rule"><h3>L’essenziale</h3><p>A turno, abbatti i birilli con il mölkky. Vince il primo che arriva esattamente a 50 punti.</p></div><div class="rule"><h3>Preparazione</h3><figure><img src="../../../img/rules/97242f55db8.webp" alt="L’1 e il 2 davanti, il 12 al centro del triangolo" loading="lazy"><figcaption>L’1 e il 2 davanti, il 12 al centro del triangolo</figcaption></figure><p>Disponi i 12 birilli stretti a triangolo, a 3 o 4 metri dalla linea di lancio. Il mölkky si lancia dal basso. Dopo ogni lancio, i birilli si rialzano dove sono caduti: il gioco si sparpaglia a poco a poco.</p></div><div class="rule"><h3>Contare un lancio</h3><p>Un solo birillo caduto: vale il suo numero. Più birilli: il loro numero. Abbattere solo il 12 vale 12, ma il 12 e il 3 insieme solo 2.</p></div><div class="rule"><h3>Troppi punti, o niente</h3><p>Oltre 50, torni a 25. Tre lanci mancati di fila e sei eliminato (o ripartisci da 0, secondo l’opzione).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

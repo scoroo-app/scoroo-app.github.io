@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>The rules</h2>
-    <div class="rule"><h3>The basics</h3><p>Everyone builds their city tile by tile. The most points at the end of the game wins.</p></div><div class="rule"><h3>Setup</h3><p>Everyone gets a starting tile and some stones: 1 for the first player, 2 for the second, and so on. A few tiles are revealed to make the construction site.</p></div><div class="rule"><h3>On your turn</h3><p>Take a three-hexagon tile from the construction site. The first one is free; each tile further along costs one stone per tile skipped. Place it in your city, next to the others or on top, resting on at least two tiles. Covering a quarry earns a stone.</p></div><div class="rule"><h3>Building up</h3><p>A district on the first level is worth 2, on the second 3, and so on: the higher, the better.</p></div><div class="rule"><h3>Scoring</h3><p>For each colour, multiply the stars on your plazas by the value of the districts that score. Add 1 point per stone.</p><ul><li>Houses: only your largest group.</li><li>Markets: with no other market next to them.</li><li>Barracks: on the edge of the city.</li><li>Temples: completely surrounded.</li><li>Gardens: always.</li></ul><p class="tip">💡 In a tie, the most stones wins.</p></div>
+    <div class="facts"><span><span class="ms">group</span>2 to 4 players</span><span><span class="ms">schedule</span>25 to 30 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Easy</span><span><span class="ms">cake</span>Ages 8+</span><p><span class="ms">inventory_2</span>The Akropolis game</p></div><div class="rule"><h3>The basics</h3><p>Everyone builds their city tile by tile. The most points at the end of the game wins.</p></div><div class="rule"><h3>Setup</h3><p>Everyone gets a starting tile and some stones: 1 for the first player, 2 for the second, and so on. A few tiles are revealed to make the construction site.</p></div><div class="rule"><h3>On your turn</h3><p>Take a three-hexagon tile from the construction site. The first one is free; each tile further along costs one stone per tile skipped. Place it in your city, next to the others or on top, resting on at least two tiles. Covering a quarry earns a stone.</p></div><div class="rule"><h3>Building up</h3><p>A district on the first level is worth 2, on the second 3, and so on: the higher, the better.</p></div><div class="rule"><h3>Scoring</h3><p>For each colour, multiply the stars on your plazas by the value of the districts that score. Add 1 point per stone.</p><ul><li>Houses: only your largest group.</li><li>Markets: with no other market next to them.</li><li>Barracks: on the edge of the city.</li><li>Temples: completely surrounded.</li><li>Gardens: always.</li></ul><p class="tip">💡 In a tie, the most stones wins.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

@@ -6,6 +6,14 @@
    "variants": [
     {
      "title": "101 à 701",
+     "facts": {
+      "players": "1 à 8 joueurs",
+      "duration": "15 à 30 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Descendre à 0",
@@ -26,6 +34,14 @@
     },
     {
      "title": "Cricket",
+     "facts": {
+      "players": "2 à 4 joueurs",
+      "duration": "20 à 30 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Les cibles",
@@ -46,6 +62,14 @@
     },
     {
      "title": "Score max",
+     "facts": {
+      "players": "1 à 8 joueurs",
+      "duration": "10 à 15 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Le plus gros total",
@@ -61,6 +85,14 @@
     },
     {
      "title": "Tour de l'horloge",
+     "facts": {
+      "players": "1 à 8 joueurs",
+      "duration": "10 à 20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Du 1 au 20",
@@ -76,6 +108,14 @@
     },
     {
      "title": "Killer",
+     "facts": {
+      "players": "3 à 8 joueurs",
+      "duration": "15 à 30 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 10 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Votre numéro",
@@ -96,6 +136,14 @@
     },
     {
      "title": "Shanghai",
+     "facts": {
+      "players": "2 à 8 joueurs",
+      "duration": "15 à 20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Un numéro par manche",
@@ -111,6 +159,14 @@
     },
     {
      "title": "Halve-It",
+     "facts": {
+      "players": "2 à 8 joueurs",
+      "duration": "15 à 20 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Une cible par manche",
@@ -126,6 +182,14 @@
     },
     {
      "title": "Golf",
+     "facts": {
+      "players": "2 à 8 joueurs",
+      "duration": "15 à 20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Un trou par manche",
@@ -141,6 +205,14 @@
     },
     {
      "title": "Conquête",
+     "facts": {
+      "players": "3 à 8 joueurs",
+      "duration": "20 à 30 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Une cible et 3 fléchettes par joueur"
+     },
      "sections": [
       {
        "title": "Votre territoire",
@@ -177,6 +249,14 @@
    "variants": [
     {
      "title": "Belote classique",
+     "facts": {
+      "players": "4 joueurs",
+      "duration": "30 à 45 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Un jeu de 32 cartes"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -225,6 +305,14 @@
     },
     {
      "title": "Belote contrée (coinche)",
+     "facts": {
+      "players": "4 joueurs",
+      "duration": "45 à 60 min",
+      "level": 3,
+      "levelLabel": "Difficile",
+      "age": "Dès 12 ans",
+      "equipment": "Un jeu de 32 cartes"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -296,6 +384,14 @@
    "variants": [
     {
      "title": "Tarot",
+     "facts": {
+      "players": "3 à 5 joueurs",
+      "duration": "45 à 90 min",
+      "level": 3,
+      "levelLabel": "Difficile",
+      "age": "Dès 12 ans",
+      "equipment": "Un jeu de tarot (78 cartes)"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -358,6 +454,14 @@
    "variants": [
     {
      "title": "Rami",
+     "facts": {
+      "players": "2 à 6 joueurs",
+      "duration": "30 à 60 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 8 ans",
+      "equipment": "Deux jeux de 52 cartes et leurs jokers"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -409,6 +513,14 @@
    "variants": [
     {
      "title": "Yams",
+     "facts": {
+      "players": "2 à 8 joueurs",
+      "duration": "20 à 40 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 7 ans",
+      "equipment": "5 dés"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -448,6 +560,14 @@
    "variants": [
     {
      "title": "Skyjo",
+     "facts": {
+      "players": "2 à 8 joueurs",
+      "duration": "30 à 45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu Skyjo"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -480,6 +600,14 @@
    "variants": [
     {
      "title": "Mölkky",
+     "facts": {
+      "players": "2 à 12 joueurs",
+      "duration": "20 à 45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 6 ans",
+      "equipment": "Un jeu de Mölkky (12 quilles et le bâton)"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -509,6 +637,14 @@
    "variants": [
     {
      "title": "7 Wonders",
+     "facts": {
+      "players": "3 à 7 joueurs",
+      "duration": "30 à 45 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Le jeu 7 Wonders"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -571,6 +707,14 @@
    "variants": [
     {
      "title": "7 Wonders Duel",
+     "facts": {
+      "players": "2 joueurs",
+      "duration": "30 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Le jeu 7 Wonders Duel"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -619,6 +763,14 @@
    "variants": [
     {
      "title": "Flip 7",
+     "facts": {
+      "players": "3 à 8 joueurs",
+      "duration": "20 à 30 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu Flip 7"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -655,6 +807,14 @@
    "variants": [
     {
      "title": "Skull King",
+     "facts": {
+      "players": "2 à 8 joueurs",
+      "duration": "30 à 60 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu Skull King"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -702,6 +862,14 @@
    "variants": [
     {
      "title": "Papayoo",
+     "facts": {
+      "players": "3 à 8 joueurs",
+      "duration": "30 à 45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu Papayoo"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -737,6 +905,14 @@
    "variants": [
     {
      "title": "Akropolis",
+     "facts": {
+      "players": "2 à 4 joueurs",
+      "duration": "25 à 30 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu Akropolis"
+     },
      "sections": [
       {
        "title": "L’essentiel",
@@ -778,6 +954,14 @@
    "variants": [
     {
      "title": "101 to 701",
+     "facts": {
+      "players": "1 to 8 players",
+      "duration": "15 to 30 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "Count down to 0",
@@ -798,6 +982,14 @@
     },
     {
      "title": "Cricket",
+     "facts": {
+      "players": "2 to 4 players",
+      "duration": "20 to 30 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "The targets",
@@ -818,6 +1010,14 @@
     },
     {
      "title": "High score",
+     "facts": {
+      "players": "1 to 8 players",
+      "duration": "10 to 15 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "Highest total",
@@ -833,6 +1033,14 @@
     },
     {
      "title": "Around the clock",
+     "facts": {
+      "players": "1 to 8 players",
+      "duration": "10 to 20 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "From 1 to 20",
@@ -848,6 +1056,14 @@
     },
     {
      "title": "Killer",
+     "facts": {
+      "players": "3 to 8 players",
+      "duration": "15 to 30 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 10+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "Your number",
@@ -868,6 +1084,14 @@
     },
     {
      "title": "Shanghai",
+     "facts": {
+      "players": "2 to 8 players",
+      "duration": "15 to 20 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "One number per round",
@@ -883,6 +1107,14 @@
     },
     {
      "title": "Halve-It",
+     "facts": {
+      "players": "2 to 8 players",
+      "duration": "15 to 20 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "One target per round",
@@ -898,6 +1130,14 @@
     },
     {
      "title": "Golf",
+     "facts": {
+      "players": "2 to 8 players",
+      "duration": "15 to 20 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "One hole per round",
@@ -913,6 +1153,14 @@
     },
     {
      "title": "Conquest",
+     "facts": {
+      "players": "3 to 8 players",
+      "duration": "20 to 30 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "A dartboard and 3 darts per player"
+     },
      "sections": [
       {
        "title": "Your territory",
@@ -949,6 +1197,14 @@
    "variants": [
     {
      "title": "Classic belote",
+     "facts": {
+      "players": "4 players",
+      "duration": "30 to 45 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "A 32-card deck"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -997,6 +1253,14 @@
     },
     {
      "title": "Coinche",
+     "facts": {
+      "players": "4 players",
+      "duration": "45 to 60 min",
+      "level": 3,
+      "levelLabel": "Hard",
+      "age": "Ages 12+",
+      "equipment": "A 32-card deck"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1068,6 +1332,14 @@
    "variants": [
     {
      "title": "French Tarot",
+     "facts": {
+      "players": "3 to 5 players",
+      "duration": "45 to 90 min",
+      "level": 3,
+      "levelLabel": "Hard",
+      "age": "Ages 12+",
+      "equipment": "A French tarot deck (78 cards)"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1130,6 +1402,14 @@
    "variants": [
     {
      "title": "Rummy",
+     "facts": {
+      "players": "2 to 6 players",
+      "duration": "30 to 60 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 8+",
+      "equipment": "Two 52-card decks and their jokers"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1181,6 +1461,14 @@
    "variants": [
     {
      "title": "Dice game",
+     "facts": {
+      "players": "2 to 8 players",
+      "duration": "20 to 40 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 7+",
+      "equipment": "5 dice"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1220,6 +1508,14 @@
    "variants": [
     {
      "title": "Skyjo",
+     "facts": {
+      "players": "2 to 8 players",
+      "duration": "30 to 45 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "The Skyjo game"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1252,6 +1548,14 @@
    "variants": [
     {
      "title": "Mölkky",
+     "facts": {
+      "players": "2 to 12 players",
+      "duration": "20 to 45 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 6+",
+      "equipment": "A Mölkky set (12 pins and the throwing pin)"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1281,6 +1585,14 @@
    "variants": [
     {
      "title": "7 Wonders",
+     "facts": {
+      "players": "3 to 7 players",
+      "duration": "30 to 45 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "The 7 Wonders game"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1343,6 +1655,14 @@
    "variants": [
     {
      "title": "7 Wonders Duel",
+     "facts": {
+      "players": "2 players",
+      "duration": "30 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "The 7 Wonders Duel game"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1391,6 +1711,14 @@
    "variants": [
     {
      "title": "Flip 7",
+     "facts": {
+      "players": "3 to 8 players",
+      "duration": "20 to 30 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "The Flip 7 game"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1427,6 +1755,14 @@
    "variants": [
     {
      "title": "Skull King",
+     "facts": {
+      "players": "2 to 8 players",
+      "duration": "30 to 60 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 8+",
+      "equipment": "The Skull King game"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1474,6 +1810,14 @@
    "variants": [
     {
      "title": "Papayoo",
+     "facts": {
+      "players": "3 to 8 players",
+      "duration": "30 to 45 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "The Papayoo game"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1509,6 +1853,14 @@
    "variants": [
     {
      "title": "Akropolis",
+     "facts": {
+      "players": "2 to 4 players",
+      "duration": "25 to 30 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "The Akropolis game"
+     },
      "sections": [
       {
        "title": "The basics",
@@ -1550,6 +1902,14 @@
    "variants": [
     {
      "title": "101 a 701",
+     "facts": {
+      "players": "1 a 8 jugadores",
+      "duration": "15 a 30 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "Bajar a 0",
@@ -1570,6 +1930,14 @@
     },
     {
      "title": "Cricket",
+     "facts": {
+      "players": "2 a 4 jugadores",
+      "duration": "20 a 30 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "Los objetivos",
@@ -1590,6 +1958,14 @@
     },
     {
      "title": "Puntuación máxima",
+     "facts": {
+      "players": "1 a 8 jugadores",
+      "duration": "10 a 15 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "El total más alto",
@@ -1605,6 +1981,14 @@
     },
     {
      "title": "Vuelta al reloj",
+     "facts": {
+      "players": "1 a 8 jugadores",
+      "duration": "10 a 20 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "Del 1 al 20",
@@ -1620,6 +2004,14 @@
     },
     {
      "title": "Killer",
+     "facts": {
+      "players": "3 a 8 jugadores",
+      "duration": "15 a 30 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 10 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "Tu número",
@@ -1640,6 +2032,14 @@
     },
     {
      "title": "Shanghai",
+     "facts": {
+      "players": "2 a 8 jugadores",
+      "duration": "15 a 20 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "Un número por ronda",
@@ -1655,6 +2055,14 @@
     },
     {
      "title": "Halve-It",
+     "facts": {
+      "players": "2 a 8 jugadores",
+      "duration": "15 a 20 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "Un objetivo por ronda",
@@ -1670,6 +2078,14 @@
     },
     {
      "title": "Golf",
+     "facts": {
+      "players": "2 a 8 jugadores",
+      "duration": "15 a 20 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "Un hoyo por ronda",
@@ -1685,6 +2101,14 @@
     },
     {
      "title": "Conquista",
+     "facts": {
+      "players": "3 a 8 jugadores",
+      "duration": "20 a 30 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "Una diana y 3 dardos por jugador"
+     },
      "sections": [
       {
        "title": "Tu territorio",
@@ -1721,6 +2145,14 @@
    "variants": [
     {
      "title": "Belote clásica",
+     "facts": {
+      "players": "4 jugadores",
+      "duration": "30 a 45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "Una baraja de 32 cartas"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -1769,6 +2201,14 @@
     },
     {
      "title": "Belote coinche",
+     "facts": {
+      "players": "4 jugadores",
+      "duration": "45 a 60 min",
+      "level": 3,
+      "levelLabel": "Difícil",
+      "age": "Desde 12 años",
+      "equipment": "Una baraja de 32 cartas"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -1840,6 +2280,14 @@
    "variants": [
     {
      "title": "Tarot",
+     "facts": {
+      "players": "3 a 5 jugadores",
+      "duration": "45 a 90 min",
+      "level": 3,
+      "levelLabel": "Difícil",
+      "age": "Desde 12 años",
+      "equipment": "Una baraja de tarot francés (78 cartas)"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -1902,6 +2350,14 @@
    "variants": [
     {
      "title": "Rummy",
+     "facts": {
+      "players": "2 a 6 jugadores",
+      "duration": "30 a 60 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 8 años",
+      "equipment": "Dos barajas de 52 cartas y sus comodines"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -1953,6 +2409,14 @@
    "variants": [
     {
      "title": "Yams",
+     "facts": {
+      "players": "2 a 8 jugadores",
+      "duration": "20 a 40 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 7 años",
+      "equipment": "5 dados"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -1992,6 +2456,14 @@
    "variants": [
     {
      "title": "Skyjo",
+     "facts": {
+      "players": "2 a 8 jugadores",
+      "duration": "30 a 45 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "El juego Skyjo"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -2024,6 +2496,14 @@
    "variants": [
     {
      "title": "Mölkky",
+     "facts": {
+      "players": "2 a 12 jugadores",
+      "duration": "20 a 45 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 6 años",
+      "equipment": "Un juego de Mölkky (12 bolos y el palo)"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -2053,6 +2533,14 @@
    "variants": [
     {
      "title": "7 Wonders",
+     "facts": {
+      "players": "3 a 7 jugadores",
+      "duration": "30 a 45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "El juego 7 Wonders"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -2115,6 +2603,14 @@
    "variants": [
     {
      "title": "7 Wonders Duel",
+     "facts": {
+      "players": "2 jugadores",
+      "duration": "30 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "El juego 7 Wonders Duel"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -2163,6 +2659,14 @@
    "variants": [
     {
      "title": "Flip 7",
+     "facts": {
+      "players": "3 a 8 jugadores",
+      "duration": "20 a 30 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "El juego Flip 7"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -2199,6 +2703,14 @@
    "variants": [
     {
      "title": "Skull King",
+     "facts": {
+      "players": "2 a 8 jugadores",
+      "duration": "30 a 60 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 8 años",
+      "equipment": "El juego Skull King"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -2246,6 +2758,14 @@
    "variants": [
     {
      "title": "Papayoo",
+     "facts": {
+      "players": "3 a 8 jugadores",
+      "duration": "30 a 45 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "El juego Papayoo"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -2281,6 +2801,14 @@
    "variants": [
     {
      "title": "Akropolis",
+     "facts": {
+      "players": "2 a 4 jugadores",
+      "duration": "25 a 30 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "El juego Akropolis"
+     },
      "sections": [
       {
        "title": "Lo esencial",
@@ -2322,6 +2850,14 @@
    "variants": [
     {
      "title": "101 bis 701",
+     "facts": {
+      "players": "1 bis 8 Spieler",
+      "duration": "15 bis 30 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Runter auf 0",
@@ -2342,6 +2878,14 @@
     },
     {
      "title": "Cricket",
+     "facts": {
+      "players": "2 bis 4 Spieler",
+      "duration": "20 bis 30 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Die Ziele",
@@ -2362,6 +2906,14 @@
     },
     {
      "title": "Highscore",
+     "facts": {
+      "players": "1 bis 8 Spieler",
+      "duration": "10 bis 15 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Die höchste Summe",
@@ -2377,6 +2929,14 @@
     },
     {
      "title": "Around the Clock",
+     "facts": {
+      "players": "1 bis 8 Spieler",
+      "duration": "10 bis 20 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Von 1 bis 20",
@@ -2392,6 +2952,14 @@
     },
     {
      "title": "Killer",
+     "facts": {
+      "players": "3 bis 8 Spieler",
+      "duration": "15 bis 30 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 10 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Deine Zahl",
@@ -2412,6 +2980,14 @@
     },
     {
      "title": "Shanghai",
+     "facts": {
+      "players": "2 bis 8 Spieler",
+      "duration": "15 bis 20 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Eine Zahl pro Runde",
@@ -2427,6 +3003,14 @@
     },
     {
      "title": "Halve-It",
+     "facts": {
+      "players": "2 bis 8 Spieler",
+      "duration": "15 bis 20 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Ein Ziel pro Runde",
@@ -2442,6 +3026,14 @@
     },
     {
      "title": "Golf",
+     "facts": {
+      "players": "2 bis 8 Spieler",
+      "duration": "15 bis 20 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Ein Loch pro Runde",
@@ -2457,6 +3049,14 @@
     },
     {
      "title": "Eroberung",
+     "facts": {
+      "players": "3 bis 8 Spieler",
+      "duration": "20 bis 30 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Eine Dartscheibe und 3 Pfeile pro Spieler"
+     },
      "sections": [
       {
        "title": "Dein Gebiet",
@@ -2493,6 +3093,14 @@
    "variants": [
     {
      "title": "Klassische Belote",
+     "facts": {
+      "players": "4 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Ein Skatblatt (32 Karten)"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2541,6 +3149,14 @@
     },
     {
      "title": "Coinche",
+     "facts": {
+      "players": "4 Spieler",
+      "duration": "45 bis 60 Min.",
+      "level": 3,
+      "levelLabel": "Schwer",
+      "age": "Ab 12 Jahren",
+      "equipment": "Ein Skatblatt (32 Karten)"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2612,6 +3228,14 @@
    "variants": [
     {
      "title": "Tarot",
+     "facts": {
+      "players": "3 bis 5 Spieler",
+      "duration": "45 bis 90 Min.",
+      "level": 3,
+      "levelLabel": "Schwer",
+      "age": "Ab 12 Jahren",
+      "equipment": "Ein französisches Tarockspiel (78 Karten)"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2674,6 +3298,14 @@
    "variants": [
     {
      "title": "Rommé",
+     "facts": {
+      "players": "2 bis 6 Spieler",
+      "duration": "30 bis 60 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 8 Jahren",
+      "equipment": "Zwei Kartenspiele mit 52 Karten und ihre Joker"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2725,6 +3357,14 @@
    "variants": [
     {
      "title": "Kniffel",
+     "facts": {
+      "players": "2 bis 8 Spieler",
+      "duration": "20 bis 40 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 7 Jahren",
+      "equipment": "5 Würfel"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2764,6 +3404,14 @@
    "variants": [
     {
      "title": "Skyjo",
+     "facts": {
+      "players": "2 bis 8 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel Skyjo"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2796,6 +3444,14 @@
    "variants": [
     {
      "title": "Mölkky",
+     "facts": {
+      "players": "2 bis 12 Spieler",
+      "duration": "20 bis 45 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 6 Jahren",
+      "equipment": "Ein Mölkky-Set (12 Kegel und das Wurfholz)"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2825,6 +3481,14 @@
    "variants": [
     {
      "title": "7 Wonders",
+     "facts": {
+      "players": "3 bis 7 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Das Spiel 7 Wonders"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2887,6 +3551,14 @@
    "variants": [
     {
      "title": "7 Wonders Duel",
+     "facts": {
+      "players": "2 Spieler",
+      "duration": "30 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Das Spiel 7 Wonders Duel"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2935,6 +3607,14 @@
    "variants": [
     {
      "title": "Flip 7",
+     "facts": {
+      "players": "3 bis 8 Spieler",
+      "duration": "20 bis 30 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel Flip 7"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -2971,6 +3651,14 @@
    "variants": [
     {
      "title": "Skull King",
+     "facts": {
+      "players": "2 bis 8 Spieler",
+      "duration": "30 bis 60 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel Skull King"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -3018,6 +3706,14 @@
    "variants": [
     {
      "title": "Papayoo",
+     "facts": {
+      "players": "3 bis 8 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel Papayoo"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -3053,6 +3749,14 @@
    "variants": [
     {
      "title": "Akropolis",
+     "facts": {
+      "players": "2 bis 4 Spieler",
+      "duration": "25 bis 30 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel Akropolis"
+     },
      "sections": [
       {
        "title": "Das Wichtigste",
@@ -3094,6 +3798,14 @@
    "variants": [
     {
      "title": "Da 101 a 701",
+     "facts": {
+      "players": "Da 1 a 8 giocatori",
+      "duration": "15-30 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "Scendere a 0",
@@ -3114,6 +3826,14 @@
     },
     {
      "title": "Cricket",
+     "facts": {
+      "players": "Da 2 a 4 giocatori",
+      "duration": "20-30 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "I bersagli",
@@ -3134,6 +3854,14 @@
     },
     {
      "title": "Punteggio max",
+     "facts": {
+      "players": "Da 1 a 8 giocatori",
+      "duration": "10-15 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "Il totale più alto",
@@ -3149,6 +3877,14 @@
     },
     {
      "title": "Giro dell'orologio",
+     "facts": {
+      "players": "Da 1 a 8 giocatori",
+      "duration": "10-20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "Dall'1 al 20",
@@ -3164,6 +3900,14 @@
     },
     {
      "title": "Killer",
+     "facts": {
+      "players": "Da 3 a 8 giocatori",
+      "duration": "15-30 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 10 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "Il tuo numero",
@@ -3184,6 +3928,14 @@
     },
     {
      "title": "Shanghai",
+     "facts": {
+      "players": "Da 2 a 8 giocatori",
+      "duration": "15-20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "Un numero per mano",
@@ -3199,6 +3951,14 @@
     },
     {
      "title": "Halve-It",
+     "facts": {
+      "players": "Da 2 a 8 giocatori",
+      "duration": "15-20 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "Un bersaglio per mano",
@@ -3214,6 +3974,14 @@
     },
     {
      "title": "Golf",
+     "facts": {
+      "players": "Da 2 a 8 giocatori",
+      "duration": "15-20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "Una buca per mano",
@@ -3229,6 +3997,14 @@
     },
     {
      "title": "Conquista",
+     "facts": {
+      "players": "Da 3 a 8 giocatori",
+      "duration": "20-30 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Un bersaglio e 3 freccette a giocatore"
+     },
      "sections": [
       {
        "title": "Il tuo territorio",
@@ -3265,6 +4041,14 @@
    "variants": [
     {
      "title": "Belote classica",
+     "facts": {
+      "players": "4 giocatori",
+      "duration": "30-45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Un mazzo da 32 carte"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3313,6 +4097,14 @@
     },
     {
      "title": "Belote coinche",
+     "facts": {
+      "players": "4 giocatori",
+      "duration": "45-60 min",
+      "level": 3,
+      "levelLabel": "Difficile",
+      "age": "Dai 12 anni",
+      "equipment": "Un mazzo da 32 carte"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3384,6 +4176,14 @@
    "variants": [
     {
      "title": "Tarocchi",
+     "facts": {
+      "players": "Da 3 a 5 giocatori",
+      "duration": "45-90 min",
+      "level": 3,
+      "levelLabel": "Difficile",
+      "age": "Dai 12 anni",
+      "equipment": "Un mazzo di tarocchi francesi (78 carte)"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3446,6 +4246,14 @@
    "variants": [
     {
      "title": "Ramino",
+     "facts": {
+      "players": "Da 2 a 6 giocatori",
+      "duration": "30-60 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 8 anni",
+      "equipment": "Due mazzi da 52 carte e i loro jolly"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3497,6 +4305,14 @@
    "variants": [
     {
      "title": "Yams",
+     "facts": {
+      "players": "Da 2 a 8 giocatori",
+      "duration": "20-40 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 7 anni",
+      "equipment": "5 dadi"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3536,6 +4352,14 @@
    "variants": [
     {
      "title": "Skyjo",
+     "facts": {
+      "players": "Da 2 a 8 giocatori",
+      "duration": "30-45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Skyjo"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3568,6 +4392,14 @@
    "variants": [
     {
      "title": "Mölkky",
+     "facts": {
+      "players": "Da 2 a 12 giocatori",
+      "duration": "20-45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 6 anni",
+      "equipment": "Un set di Mölkky (12 birilli e il bastone)"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3597,6 +4429,14 @@
    "variants": [
     {
      "title": "7 Wonders",
+     "facts": {
+      "players": "Da 3 a 7 giocatori",
+      "duration": "30-45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Il gioco 7 Wonders"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3659,6 +4499,14 @@
    "variants": [
     {
      "title": "7 Wonders Duel",
+     "facts": {
+      "players": "2 giocatori",
+      "duration": "30 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Il gioco 7 Wonders Duel"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3707,6 +4555,14 @@
    "variants": [
     {
      "title": "Flip 7",
+     "facts": {
+      "players": "Da 3 a 8 giocatori",
+      "duration": "20-30 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Flip 7"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3743,6 +4599,14 @@
    "variants": [
     {
      "title": "Skull King",
+     "facts": {
+      "players": "Da 2 a 8 giocatori",
+      "duration": "30-60 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Skull King"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3790,6 +4654,14 @@
    "variants": [
     {
      "title": "Papayoo",
+     "facts": {
+      "players": "Da 3 a 8 giocatori",
+      "duration": "30-45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Papayoo"
+     },
      "sections": [
       {
        "title": "L’essenziale",
@@ -3825,6 +4697,14 @@
    "variants": [
     {
      "title": "Akropolis",
+     "facts": {
+      "players": "Da 2 a 4 giocatori",
+      "duration": "25-30 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Akropolis"
+     },
      "sections": [
       {
        "title": "L’essenziale",

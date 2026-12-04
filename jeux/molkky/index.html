@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>Les règles</h2>
-    <div class="rule"><h3>L’essentiel</h3><p>À tour de rôle, renversez des quilles avec le mölkky. Le premier à atteindre exactement 50 points gagne.</p></div><div class="rule"><h3>Mise en place</h3><figure><img src="../../img/rules/97242f55db8.webp" alt="Le 1 et le 2 devant, le 12 au cœur du triangle" loading="lazy"><figcaption>Le 1 et le 2 devant, le 12 au cœur du triangle</figcaption></figure><p>Serrez les 12 quilles en triangle, à 3 ou 4 mètres de la ligne de lancer. Le mölkky se lance par en dessous. Après chaque lancer, on relève les quilles là où elles sont tombées : le jeu s’éparpille peu à peu.</p></div><div class="rule"><h3>Compter un lancer</h3><p>Une seule quille tombée : elle vaut son numéro. Plusieurs : leur nombre. Faire tomber le 12 seul rapporte 12, mais le 12 et le 3 ensemble, seulement 2.</p></div><div class="rule"><h3>Trop de points, ou rien du tout</h3><p>Au-delà de 50, vous retombez à 25. Trois lancers ratés d’affilée, et vous êtes éliminé (ou vous repartez à 0, selon l’option).</p></div>
+    <div class="facts"><span><span class="ms">group</span>2 à 12 joueurs</span><span><span class="ms">schedule</span>20 à 45 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dès 6 ans</span><p><span class="ms">inventory_2</span>Un jeu de Mölkky (12 quilles et le bâton)</p></div><div class="rule"><h3>L’essentiel</h3><p>À tour de rôle, renversez des quilles avec le mölkky. Le premier à atteindre exactement 50 points gagne.</p></div><div class="rule"><h3>Mise en place</h3><figure><img src="../../img/rules/97242f55db8.webp" alt="Le 1 et le 2 devant, le 12 au cœur du triangle" loading="lazy"><figcaption>Le 1 et le 2 devant, le 12 au cœur du triangle</figcaption></figure><p>Serrez les 12 quilles en triangle, à 3 ou 4 mètres de la ligne de lancer. Le mölkky se lance par en dessous. Après chaque lancer, on relève les quilles là où elles sont tombées : le jeu s’éparpille peu à peu.</p></div><div class="rule"><h3>Compter un lancer</h3><p>Une seule quille tombée : elle vaut son numéro. Plusieurs : leur nombre. Faire tomber le 12 seul rapporte 12, mais le 12 et le 3 ensemble, seulement 2.</p></div><div class="rule"><h3>Trop de points, ou rien du tout</h3><p>Au-delà de 50, vous retombez à 25. Trois lancers ratés d’affilée, et vous êtes éliminé (ou vous repartez à 0, selon l’option).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">

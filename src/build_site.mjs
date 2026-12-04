@@ -308,6 +308,14 @@ const GAME_STYLE = `
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -330,8 +338,15 @@ function buildGame(lang, g) {
   const shot = GAME_SHOTS[g.page];
   const several = rules.variants.length > 1;
   const body = (text) => esc(text).replace(/\n/g, '<br>');
+  // Fiche du jeu (joueurs, durée, difficulté, âge, matériel), en tête de chaque variante.
+  const facts = (f) => !f ? '' : `<div class="facts">` +
+    `<span><span class="ms">group</span>${esc(f.players)}</span>` +
+    `<span><span class="ms">schedule</span>${esc(f.duration)}</span>` +
+    `<span><i class="lvl">${[1, 2, 3].map((i) => `<b${i <= f.level ? ' class="on"' : ''}></b>`).join('')}</i>${esc(f.levelLabel)}</span>` +
+    `<span><span class="ms">cake</span>${esc(f.age)}</span>` +
+    `<p><span class="ms">inventory_2</span>${esc(f.equipment)}</p></div>`;
   const sections = rules.variants.map((v) =>
-    (several ? `<h3 class="variant">${esc(v.title)}</h3>` : '') +
+    (several ? `<h3 class="variant">${esc(v.title)}</h3>` : '') + facts(v.facts) +
     v.sections.map((x) => {
       const h = several ? 'h4' : 'h3';
       // Dessin de l'appli (cartes, table, dés, cible…), légende en texte.

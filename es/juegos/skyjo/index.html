@@ -311,6 +311,14 @@
   .rule ul { margin: 8px 0 0; padding-left: 20px; font-size: 16.5px; }
   .rule li { margin-top: 4px; }
   .rule li::marker { color: var(--c); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid color-mix(in srgb, var(--c, #888) 30%, transparent); }
+  .facts > span { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15.5px; }
+  .facts .ms { color: var(--c, #555); font-size: 22px; }
+  .facts p { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 2px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--c, #888) 20%, transparent); color: var(--muted); font-size: 15px; }
+  .facts .lvl { display: inline-flex; align-items: flex-end; gap: 2px; height: 18px; width: 22px; justify-content: center; }
+  .facts .lvl b { width: 5px; border-radius: 2px; background: color-mix(in srgb, var(--c, #888) 25%, transparent); }
+  .facts .lvl b:nth-child(1) { height: 8px; } .facts .lvl b:nth-child(2) { height: 13px; } .facts .lvl b:nth-child(3) { height: 18px; }
+  .facts .lvl b.on { background: var(--c, #555); }
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
@@ -354,7 +362,7 @@
       
     </div>
     <h2>Las reglas</h2>
-    <div class="rule"><h3>Lo esencial</h3><p>El objetivo: tener los menos puntos posibles. La partida termina en cuanto alguien llega a 100 puntos, y gana el total más bajo.</p></div><div class="rule"><h3>Preparación</h3><figure><img src="../../../img/rules/f7477bd9f78.webp" alt="12 cartas, 2 de ellas volteadas" loading="lazy"><figcaption>12 cartas, 2 de ellas volteadas</figcaption></figure><p>Cada uno coloca delante 12 cartas boca abajo, en 3 filas de 4, y voltea 2. Empieza aquel cuyas dos cartas sumen más.</p></div><div class="rule"><h3>En tu turno</h3><figure><img src="../../../img/rules/b152fcf456e.webp" alt="Tres cartas iguales en una columna: desaparecen" loading="lazy"><figcaption>Tres cartas iguales en una columna: desaparecen</figcaption></figure><p>Coge la carta del descarte o la del mazo. Cámbiala por una de tus cartas, oculta o no, que va al descarte. Si viene del mazo, también puedes tirarla y voltear una de tus cartas ocultas.</p></div><div class="rule"><h3>Fin de la ronda</h3><p>En cuanto alguien ha volteado todas sus cartas, los demás juegan un turno más. Luego se voltea todo y cada uno suma su total.</p><p class="tip">💡 Ojo: a quien ha terminado primero se le dobla la puntuación si no tiene el total más bajo (y es positivo).</p></div>
+    <div class="facts"><span><span class="ms">group</span>2 a 8 jugadores</span><span><span class="ms">schedule</span>30 a 45 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Fácil</span><span><span class="ms">cake</span>Desde 8 años</span><p><span class="ms">inventory_2</span>El juego Skyjo</p></div><div class="rule"><h3>Lo esencial</h3><p>El objetivo: tener los menos puntos posibles. La partida termina en cuanto alguien llega a 100 puntos, y gana el total más bajo.</p></div><div class="rule"><h3>Preparación</h3><figure><img src="../../../img/rules/f7477bd9f78.webp" alt="12 cartas, 2 de ellas volteadas" loading="lazy"><figcaption>12 cartas, 2 de ellas volteadas</figcaption></figure><p>Cada uno coloca delante 12 cartas boca abajo, en 3 filas de 4, y voltea 2. Empieza aquel cuyas dos cartas sumen más.</p></div><div class="rule"><h3>En tu turno</h3><figure><img src="../../../img/rules/b152fcf456e.webp" alt="Tres cartas iguales en una columna: desaparecen" loading="lazy"><figcaption>Tres cartas iguales en una columna: desaparecen</figcaption></figure><p>Coge la carta del descarte o la del mazo. Cámbiala por una de tus cartas, oculta o no, que va al descarte. Si viene del mazo, también puedes tirarla y voltear una de tus cartas ocultas.</p></div><div class="rule"><h3>Fin de la ronda</h3><p>En cuanto alguien ha volteado todas sus cartas, los demás juegan un turno más. Luego se voltea todo y cada uno suma su total.</p><p class="tip">💡 Ojo: a quien ha terminado primero se le dobla la puntuación si no tiene el total más bajo (y es positivo).</p></div>
   </div>
 </section>
 <section style="padding-top: 0">
