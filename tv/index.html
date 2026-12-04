@@ -583,15 +583,25 @@
       const hasNumber = typeof p.killerNumber === 'number';
       // La carte prend la couleur du joueur, celle de son numéro sur la cible.
       el.style.background = p.out ? 'rgba(255,255,255,.04)' : p.killerColor ? mix(p.killerColor, '#0e1726', p.turn ? 0.45 : 0.6) : '';
-      kn.textContent = hasNumber ? String(p.killerNumber) : '';
-      // Couleur claire (jaune, cyan) : chiffre foncé, plus lisible que le blanc.
-      // Conquête (`shield`) : sur un blason, comme son départ autour de la cible.
       const shield = p.shield === true;
-      Object.assign(kn.style, { display: hasNumber ? '' : 'none', background: p.killerColor || '#6c7385', color: light(p.killerColor) ? '#111827' : '#fff',
-        height: h * (shield ? 0.62 : 0.5) + 'px',
-        minWidth: h * (shield ? 0.6 : 0.56) + 'px', fontSize: h * 0.3 + 'px', borderRadius: shield ? '0' : h * 0.14 + 'px',
-        padding: shield ? '0 ' + h * 0.08 + 'px ' + h * 0.14 + 'px' : '0 ' + h * 0.08 + 'px',
-        clipPath: shield ? 'polygon(8% 0, 92% 0, 100% 9%, 100% 50%, 96% 68%, 85% 82%, 68% 93%, 50% 100%, 32% 93%, 15% 82%, 4% 68%, 0 50%, 0 9%)' : 'none',
+      if (hasNumber && shield) {
+        const sh = h * 0.58, sw = sh * (p.killerNumber >= 10 ? 1.08 : 0.86), cc = sw * 0.18;
+        const d = 'M' + cc + ' 0L' + (sw - cc) + ' 0Q' + sw + ' 0 ' + sw + ' ' + cc + 'L' + sw + ' ' + sh * 0.5 +
+          'Q' + sw + ' ' + sh * 0.82 + ' ' + sw / 2 + ' ' + sh + 'Q0 ' + sh * 0.82 + ' 0 ' + sh * 0.5 + 'L0 ' + cc + 'Q0 0 ' + cc + ' 0Z';
+        kn.innerHTML = '<svg width="' + sw + '" height="' + sh + '" viewBox="0 0 ' + sw + ' ' + sh + '" style="display:block;overflow:visible">' +
+          '<path d="' + d + '" fill="' + (p.killerColor || '#6c7385') + '" stroke="rgba(255,255,255,.5)" stroke-width="' + sh * 0.04 + '"/>' +
+          '<text x="' + sw / 2 + '" y="' + sh * 0.4 + '" font-size="' + sh * 0.5 + '" font-weight="900" text-anchor="middle" dominant-baseline="central" fill="' +
+          (light(p.killerColor) ? '#111827' : '#fff') + '">' + p.killerNumber + '</text></svg>';
+      } else {
+        kn.textContent = hasNumber ? String(p.killerNumber) : '';
+      }
+      // Couleur claire (jaune, cyan) : chiffre foncé, plus lisible que le blanc.
+      // Conquête (`shield`) : un blason dessiné (SVG ci-dessus), sans fond ni marge autour.
+      Object.assign(kn.style, { display: hasNumber ? '' : 'none', background: shield ? 'transparent' : p.killerColor || '#6c7385',
+        color: light(p.killerColor) ? '#111827' : '#fff',
+        height: shield ? 'auto' : h * 0.5 + 'px',
+        minWidth: shield ? '0' : h * 0.56 + 'px', fontSize: h * 0.3 + 'px', borderRadius: h * 0.14 + 'px',
+        padding: shield ? '0' : '0 ' + h * 0.08 + 'px',
         marginRight: h * 0.2 + 'px' });
       // Skull King : le pari de la manche en cours, en grand dans une pastille dorée.
       const hasBid = typeof p.bid === 'number';
@@ -1072,8 +1082,8 @@
         '<rect x="0" y="0" width="' + size + '" height="' + size + '" fill="#fff"/>' +
         outlined.map((sh) => sh.replace('/>', ' fill="#000"/>')).join('') + '</mask></defs>' +
         '<g mask="url(#' + id + ')" fill="none" stroke-linejoin="round">' +
-        outlined.map((sh) => sh.replace('/>', ' stroke="#000" stroke-opacity=".45" stroke-width="' + r * 0.075 + '"/>')).join('') +
-        outlined.map((sh) => sh.replace('/>', ' stroke="#fff" stroke-width="' + r * 0.045 + '"/>')).join('') + '</g>';
+        outlined.map((sh) => sh.replace('/>', ' stroke="#000" stroke-opacity=".45" stroke-width="' + r * 0.058 + '"/>')).join('') +
+        outlined.map((sh) => sh.replace('/>', ' stroke="#fff" stroke-width="' + r * 0.034 + '"/>')).join('') + '</g>';
     }
     // Conquête : blason d'un départ (même forme que l'appli).
     const shield = (cx, cy, w, h) => {
@@ -1135,9 +1145,10 @@
         const radius = mult === 3 ? (RING.tripleIn + RING.tripleOut) / 2 : mult === 2 ? (RING.doubleIn + RING.doubleOut) / 2 : (RING.tripleOut + RING.doubleIn) / 2;
         [x, y] = pt(radius, -Math.PI / 2 + k * step + (i - 1) * step * 0.22);
       }
-      // Pastilles plus grandes que dans l'appli : la télé se regarde de loin.
-      out += '<circle cx="' + x + '" cy="' + y + '" r="' + r * 0.1 + '" fill="#fff"/><circle cx="' + x + '" cy="' + y + '" r="' + r * 0.077 + '" fill="#0B3A6E"/>' +
-        text(x, y, String(i + 1), r * 0.1);
+      // Petites pastilles (un peu plus grandes que dans l'appli : la télé se regarde de loin), qui ne
+      // cachent ni les cœurs ni les libellés.
+      out += '<circle cx="' + x + '" cy="' + y + '" r="' + r * 0.052 + '" fill="#fff"/><circle cx="' + x + '" cy="' + y + '" r="' + r * 0.041 + '" fill="#0B3A6E"/>' +
+        text(x, y, String(i + 1), r * 0.053);
     });
     svg.innerHTML = out;
     // Pastille sombre sous chaque libellé, à la taille réelle du texte : bien centrée, quelle que
