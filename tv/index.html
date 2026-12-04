@@ -585,9 +585,13 @@
       el.style.background = p.out ? 'rgba(255,255,255,.04)' : p.killerColor ? mix(p.killerColor, '#0e1726', p.turn ? 0.45 : 0.6) : '';
       kn.textContent = hasNumber ? String(p.killerNumber) : '';
       // Couleur claire (jaune, cyan) : chiffre foncé, plus lisible que le blanc.
+      // Conquête (`shield`) : sur un blason, comme son départ autour de la cible.
+      const shield = p.shield === true;
       Object.assign(kn.style, { display: hasNumber ? '' : 'none', background: p.killerColor || '#6c7385', color: light(p.killerColor) ? '#111827' : '#fff',
-        height: h * 0.5 + 'px',
-        minWidth: h * 0.56 + 'px', fontSize: h * 0.3 + 'px', borderRadius: h * 0.14 + 'px', padding: '0 ' + h * 0.08 + 'px',
+        height: h * (shield ? 0.62 : 0.5) + 'px',
+        minWidth: h * (shield ? 0.6 : 0.56) + 'px', fontSize: h * 0.3 + 'px', borderRadius: shield ? '0' : h * 0.14 + 'px',
+        padding: shield ? '0 ' + h * 0.08 + 'px ' + h * 0.14 + 'px' : '0 ' + h * 0.08 + 'px',
+        clipPath: shield ? 'polygon(8% 0, 92% 0, 100% 9%, 100% 50%, 96% 68%, 85% 82%, 68% 93%, 50% 100%, 32% 93%, 15% 82%, 4% 68%, 0 50%, 0 9%)' : 'none',
         marginRight: h * 0.2 + 'px' });
       // Skull King : le pari de la manche en cours, en grand dans une pastille dorée.
       const hasBid = typeof p.bid === 'number';
@@ -964,6 +968,7 @@
   // fléchettes du tour numérotées ; au Cricket, la grille des numéros dessous.
   const BOARD_ORDER = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5];
   const RING = { bullIn: 0.075, bullOut: 0.16, tripleIn: 0.54, tripleOut: 0.66, doubleIn: 0.87, doubleOut: 1, numbers: 1.17 };
+  let boardMasks = 0;
   function fillDartboard(el, board, cricket) {
     // Cricket : la cible et la grille côte à côte (l'une sous l'autre, elles ne tenaient pas).
     // Ni titre ni fond : la cible prend toute la place (le joueur qui lance est cerclé à gauche).
@@ -992,6 +997,8 @@
     let out = '<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.numbers + '" fill="#263042"/>' +
       '<circle cx="' + c + '" cy="' + c + '" r="' + (r * RING.numbers - r * 0.008) + '" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="' + r * 0.016 + '"/>';
     const labels = [];
+    // Conquête : territoires de celui qui lance (`z[7]`), entourés de blanc à la fin.
+    const outlined = [];
     const zone = (shape, base, seg, mult, at, fs, label) => {
       out += shape.replace('/>', ' fill="' + base + '"/>');
       const z = zones.get(seg + ':' + mult);
@@ -1001,6 +1008,7 @@
         out += shape.replace('/>', ' fill="' + fill + '"' + (mult === 1 ? ' fill-opacity=".6"' : '') +
           (sober ? ' stroke="rgba(255,255,255,.45)" stroke-width="1"/>' : ' stroke="#fff" stroke-width="1.6"/>'));
         if (label !== false && z[3]) labels.push([at, z[3], fs]);
+        if (z[7] === true) outlined.push(shape);
       } else if (any) {
         out += shape.replace('/>', ' fill="#000" fill-opacity=".5"/>');
       }
@@ -1056,12 +1064,47 @@
     });
     zone('<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.bullOut + '"/>', GREEN, 25, 1, [c, c - r * (RING.bullIn + RING.bullOut) / 2], r * 0.07);
     zone('<circle cx="' + c + '" cy="' + c + '" r="' + r * RING.bullIn + '"/>', RED, 25, 2, [c, c], r * 0.07);
+    // Contour extérieur seulement (masque : rien n'est tracé à l'intérieur des zones entourées, donc
+    // pas de trait entre deux d'entre elles), sur un liseré sombre, comme dans l'appli.
+    if (outlined.length) {
+      const id = 'ol' + (++boardMasks);
+      out += '<defs><mask id="' + id + '" maskUnits="userSpaceOnUse" x="0" y="0" width="' + size + '" height="' + size + '">' +
+        '<rect x="0" y="0" width="' + size + '" height="' + size + '" fill="#fff"/>' +
+        outlined.map((sh) => sh.replace('/>', ' fill="#000"/>')).join('') + '</mask></defs>' +
+        '<g mask="url(#' + id + ')" fill="none" stroke-linejoin="round">' +
+        outlined.map((sh) => sh.replace('/>', ' stroke="#000" stroke-opacity=".45" stroke-width="' + r * 0.075 + '"/>')).join('') +
+        outlined.map((sh) => sh.replace('/>', ' stroke="#fff" stroke-width="' + r * 0.045 + '"/>')).join('') + '</g>';
+    }
+    // Conquête : blason d'un départ (même forme que l'appli).
+    const shield = (cx, cy, w, h) => {
+      const l = cx - w / 2, t = cy - h / 2, rr = l + w, b = t + h, cc = w * 0.18;
+      return 'M' + (l + cc) + ' ' + t + 'L' + (rr - cc) + ' ' + t + 'Q' + rr + ' ' + t + ' ' + rr + ' ' + (t + cc) +
+        'L' + rr + ' ' + (t + h * 0.5) + 'Q' + rr + ' ' + (t + h * 0.82) + ' ' + cx + ' ' + b +
+        'Q' + l + ' ' + (t + h * 0.82) + ' ' + l + ' ' + (t + h * 0.5) + 'L' + l + ' ' + (t + cc) +
+        'Q' + l + ' ' + t + ' ' + (l + cc) + ' ' + t + 'Z';
+    };
     const text = (x, y, t, fs, extra) => '<text x="' + x + '" y="' + y + '" font-size="' + fs + '" font-weight="900" fill="#fff" ' +
       'text-anchor="middle" dominant-baseline="central"' + (extra || '') + '>' + esc(t) + '</text>';
     // Numéros un peu moins gras, comme sur une vraie cible.
     BOARD_ORDER.forEach((seg, k) => {
       const [x, y] = pt((RING.doubleOut + RING.numbers) / 2, -Math.PI / 2 + k * step);
       const mine = owned.get(seg);
+      // Conquête : le départ de chaque joueur sur un blason à sa couleur, cerclé de blanc et un peu
+      // plus grand pour celui qui lance.
+      const homeZone = zones.get(seg + ':1');
+      if (mine && homeZone && homeZone[6] === true) {
+        const active = board.active === seg, k2 = active ? 1.15 : 1;
+        const fs = r * 0.118 * (active ? 1.05 : 0.92);
+        const w = Math.max(String(seg).length * fs * 0.62 + r * 0.07, r * 0.17) * k2, h = r * 0.19 * k2;
+        const rgb = parseInt(String(mine).slice(1, 7), 16);
+        const lum = 0.299 * (rgb >> 16) + 0.587 * ((rgb >> 8) & 255) + 0.114 * (rgb & 255);
+        const d = shield(x, y + r * 0.012, w, h);
+        out += '<path d="' + d + '" transform="translate(0 ' + r * 0.01 + ')" fill="#000" fill-opacity=".35"/>' +
+          '<path d="' + d + '" fill="' + mine + '" stroke="' + (active ? '#fff' : 'rgba(255,255,255,.55)') +
+          '" stroke-width="' + (active ? r * 0.02 : r * 0.008) + '" stroke-linejoin="round"/>' +
+          text(x, y - r * 0.006, String(seg), fs).replace('fill="#fff"', 'fill="' + (lum > 160 ? '#111827' : '#fff') + '"');
+        return;
+      }
       // Numéro du joueur qui lance (Killer : son numéro ; Conquête : son départ), sur une pastille
       // à sa couleur cerclée de blanc ; les autres numéros des joueurs restent dans leur couleur.
       if (board.active === seg && mine) {
