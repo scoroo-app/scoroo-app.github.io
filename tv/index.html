@@ -1063,8 +1063,10 @@
       const [x, y] = pt((RING.doubleOut + RING.numbers) / 2, -Math.PI / 2 + k * step);
       const mine = owned.get(seg);
       // Conquête : le départ d'un joueur, son numéro sur une pastille à sa couleur.
+      // Killer : le numéro du joueur qui lance, sur une pastille cerclée de blanc.
       const home = zones.get(seg + ':1');
-      if (home && home[6] === true) {
+      const active = board.active === seg && mine;
+      if ((home && home[6] === true) || active) {
         const w = r * (String(seg).length > 1 ? 0.2 : 0.15), hgt = r * 0.15;
         // Pastille toujours vive, même si le territoire est assombri (hors de portée).
         const badge = mine || home[2];
