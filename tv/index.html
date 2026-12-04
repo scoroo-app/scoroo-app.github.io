@@ -1062,14 +1062,11 @@
     BOARD_ORDER.forEach((seg, k) => {
       const [x, y] = pt((RING.doubleOut + RING.numbers) / 2, -Math.PI / 2 + k * step);
       const mine = owned.get(seg);
-      // Conquête : le départ d'un joueur, son numéro sur une pastille à sa couleur.
-      // Killer : le numéro du joueur qui lance, sur une pastille cerclée de blanc.
-      const home = zones.get(seg + ':1');
-      const active = board.active === seg && mine;
-      if ((home && home[6] === true) || active) {
+      // Numéro du joueur qui lance (Killer : son numéro ; Conquête : son départ), sur une pastille
+      // à sa couleur cerclée de blanc ; les autres numéros des joueurs restent dans leur couleur.
+      if (board.active === seg && mine) {
         const w = r * (String(seg).length > 1 ? 0.2 : 0.15), hgt = r * 0.15;
-        // Pastille toujours vive, même si le territoire est assombri (hors de portée).
-        const badge = mine || home[2];
+        const badge = mine;
         const rgb = parseInt(String(badge).slice(1, 7), 16);
         const lum = 0.299 * (rgb >> 16) + 0.587 * ((rgb >> 8) & 255) + 0.114 * (rgb & 255);
         out += '<rect x="' + (x - w / 2) + '" y="' + (y - hgt / 2) + '" width="' + w + '" height="' + hgt + '" rx="' + r * 0.05 +
