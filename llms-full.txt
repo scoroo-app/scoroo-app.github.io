@@ -273,8 +273,8 @@ Exactly 50, throw by throw
 - **Your territory**: Everyone starts with one number and 3 lives, in their colour on the board. If it falls, you are out.
 - **Expand**: Aim at a number next to your territories, here the 9 or the 5 beside the 12: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it as many lives back (3 at most).
 - **Attacking**: An opponent's territory next to yours loses 1 life per hit, 2 for a double, 3 for a treble. At 0 it is yours; if it was their starting number, that opponent is out.
-- **The bull**: The bull has a single life: whoever hits it takes it, and can then aim at any number.
-- **Winning**: The last player standing wins. With a time limit, the most territories wins, then the most lives.
+- **The bull**: The bull has 2 lives at most: the 25 is worth 1, the centre (50) is worth 2. It is attacked like a territory; taken with the centre, it goes to its new owner with 2 lives. Whoever holds it can aim at any number.
+- **Winning**: The last player standing wins. With a time limit, the highest score wins: the lives of all your territories added up (on a tie, the most territories).
 
 ## Frequently asked questions
 

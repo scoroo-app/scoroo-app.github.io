@@ -231,12 +231,12 @@
       },
       {
        "title": "Le bull",
-       "body": "Le bull n’a qu’une vie : celui qui le touche le prend, et peut alors viser n’importe quel numéro.",
-       "figure": "img/rules/23970cbf200.webp"
+       "body": "Le bull a 2 vies au plus : le 25 en vaut 1, le centre (50) en vaut 2. Il s’attaque comme un territoire ; pris au centre, il passe à son nouveau propriétaire avec 2 vies. Celui qui le tient peut viser n’importe quel numéro.",
+       "figure": "img/rules/0276628a26d.webp"
       },
       {
        "title": "La victoire",
-       "body": "Le dernier joueur en jeu gagne. Avec une durée limitée, le plus de territoires l’emporte, puis le plus de vies.",
+       "body": "Le dernier joueur en jeu gagne. Avec une durée limitée, le score l’emporte : les vies de tous vos territoires additionnées (à égalité, le plus de territoires).",
        "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
@@ -1179,12 +1179,12 @@
       },
       {
        "title": "The bull",
-       "body": "The bull has a single life: whoever hits it takes it, and can then aim at any number.",
-       "figure": "img/rules/23970cbf200.webp"
+       "body": "The bull has 2 lives at most: the 25 is worth 1, the centre (50) is worth 2. It is attacked like a territory; taken with the centre, it goes to its new owner with 2 lives. Whoever holds it can aim at any number.",
+       "figure": "img/rules/0276628a26d.webp"
       },
       {
        "title": "Winning",
-       "body": "The last player standing wins. With a time limit, the most territories wins, then the most lives.",
+       "body": "The last player standing wins. With a time limit, the highest score wins: the lives of all your territories added up (on a tie, the most territories).",
        "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
@@ -2127,12 +2127,12 @@
       },
       {
        "title": "El bull",
-       "body": "El bull tiene una sola vida: quien lo acierta se lo queda y puede apuntar a cualquier número.",
-       "figure": "img/rules/23970cbf200.webp"
+       "body": "El bull tiene 2 vidas como máximo: el 25 vale 1 y el centro (50) vale 2. Se ataca como un territorio; si se conquista con el centro, pasa a su nuevo dueño con 2 vidas. Quien lo tiene puede apuntar a cualquier número.",
+       "figure": "img/rules/0276628a26d.webp"
       },
       {
        "title": "La victoria",
-       "body": "Gana el último jugador en pie. Con tiempo limitado, gana quien tenga más territorios y luego más vidas.",
+       "body": "Gana el último jugador en pie. Con tiempo limitado, gana la mayor puntuación: las vidas de todos tus territorios sumadas (en caso de empate, más territorios).",
        "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
@@ -3075,12 +3075,12 @@
       },
       {
        "title": "Das Bull",
-       "body": "Das Bull hat nur ein Leben: Wer es trifft, nimmt es und darf dann jede Zahl anvisieren.",
-       "figure": "img/rules/23970cbf200.webp"
+       "body": "Das Bull hat höchstens 2 Leben: die 25 zählt 1, die Mitte (50) zählt 2. Es wird wie ein Gebiet angegriffen; mit der Mitte erobert, geht es mit 2 Leben an seinen neuen Besitzer. Wer es hält, darf jede Zahl anvisieren.",
+       "figure": "img/rules/0276628a26d.webp"
       },
       {
        "title": "Der Sieg",
-       "body": "Der letzte Spieler im Spiel gewinnt. Mit Zeitlimit gewinnt, wer die meisten Gebiete hat, dann die meisten Leben.",
+       "body": "Der letzte Spieler im Spiel gewinnt. Mit Zeitlimit gewinnt die höchste Punktzahl: die Leben aller deiner Gebiete zusammengezählt (bei Gleichstand die meisten Gebiete).",
        "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
@@ -4023,12 +4023,12 @@
       },
       {
        "title": "Il bull",
-       "body": "Il bull ha una sola vita: chi lo colpisce lo prende e può mirare a qualsiasi numero.",
-       "figure": "img/rules/23970cbf200.webp"
+       "body": "Il bull ha al massimo 2 vite: il 25 ne vale 1, il centro (50) ne vale 2. Si attacca come un territorio; conquistato con il centro, passa al nuovo proprietario con 2 vite. Chi lo tiene può mirare a qualsiasi numero.",
+       "figure": "img/rules/0276628a26d.webp"
       },
       {
        "title": "La vittoria",
-       "body": "Vince l'ultimo giocatore in gioco. Con un tempo limite vince chi ha più territori, poi più vite.",
+       "body": "Vince l'ultimo giocatore in gioco. Con un tempo limite vince il punteggio più alto: le vite di tutti i tuoi territori sommate (a parità, più territori).",
        "figure": "img/rules/f541c6e45c7.webp"
       }
      ]
