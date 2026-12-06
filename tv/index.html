@@ -694,6 +694,14 @@
         el.textContent = text;
         Object.assign(el.style, { lineHeight: '', fontSize: single * 0.99 + 'px' });
       }
+      // La taille ne suit pas exactement la largeur (crénage, arrondis, gras) : on vérifie, et tant
+      // que le nom dépasse encore, il rétrécit. Sans ça, le dernier prénom d'une équipe sur deux
+      // lignes était rogné à droite (Time's Up en équipes, 07/12/2026).
+      let fs = parseFloat(el.style.fontSize);
+      for (let k = 0; k < 30 && el.clientWidth > 0 && el.scrollWidth > el.clientWidth + 0.5; k++) {
+        fs *= 0.96;
+        el.style.fontSize = fs + 'px';
+      }
     });
     for (const [i, row] of rows) {
       if (!seen.has(i)) { row.el.remove(); rows.delete(i); }
