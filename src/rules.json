@@ -226,12 +226,12 @@
       },
       {
        "title": "Attaquer",
-       "body": "Un territoire adverse voisin des vôtres perd 1 vie par touche, 2 au double, 3 au triple. À 0, il est à vous ; si c’était son départ, l’adversaire est éliminé.",
+       "body": "Un territoire adverse voisin des vôtres perd 1 vie par touche, 2 au double, 3 au triple. Vidé tout juste, il redevient libre ; avec des touches en trop, il est à vous avec ce surplus (à 1 vie : le simple le libère, le double le prend avec 1 vie, le triple avec 2). Si c’était son départ, l’adversaire est éliminé.",
        "figure": "img/rules/cdd1aba35c7.webp"
       },
       {
        "title": "Le bull",
-       "body": "Le bull a 2 vies au plus : le 25 en vaut 1, le centre (50) en vaut 2. Il s’attaque comme un territoire ; pris au centre, il passe à son nouveau propriétaire avec 2 vies. Celui qui le tient peut viser n’importe quel numéro.",
+       "body": "Le bull a 2 vies au plus : le 25 en vaut 1, le centre (50) en vaut 2. Il se prend et s’attaque comme un territoire. Celui qui le tient peut viser n’importe quel numéro.",
        "figure": "img/rules/0276628a26d.webp"
       },
       {
@@ -899,6 +899,47 @@
     }
    ]
   },
+  "timesUp": {
+   "label": "Time's Up",
+   "tagline": "Décrire, un seul mot, mimer",
+   "variants": [
+    {
+     "title": "Time's Up",
+     "facts": {
+      "players": "4 à 12 joueurs",
+      "duration": "30 à 45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 10 ans",
+      "equipment": "Le jeu Time’s Up (ou des papiers avec des noms célèbres)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "En équipes de deux ou plus. Les mêmes cartes reviennent à chaque manche, avec de moins en moins d’indices. Une carte trouvée rapporte 1 point à l’équipe ; après la dernière manche, le plus gros total gagne."
+      },
+      {
+       "title": "Un tour",
+       "body": "Un joueur de l’équipe fait deviner les cartes à ses partenaires pendant 30 secondes. À la fin du temps, l’équipe suivante prend la main, avec un autre joueur qui fait deviner.",
+       "tip": "Touchez « Trouvé ! » à chaque carte devinée : Scoroo compte et passe la main tout seul."
+      },
+      {
+       "title": "Les manches",
+       "body": "Quand toutes les cartes ont été trouvées, on les mélange et la manche suivante commence :",
+       "points": [
+        "Décrire : Tout est permis pour faire deviner, sauf dire le nom ou un mot de la carte.",
+        "Un seul mot : Un seul mot pour faire deviner. On ne peut pas passer de carte.",
+        "Mimer : Uniquement des gestes, sans un bruit."
+       ]
+      },
+      {
+       "title": "Le temps qui reste",
+       "body": "Si la dernière carte est trouvée en plein tour, l’équipe garde le temps qui lui reste et commence la manche suivante avec."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Étoiles × quartiers, et les pierres",
@@ -1174,12 +1215,12 @@
       },
       {
        "title": "Attacking",
-       "body": "An opponent's territory next to yours loses 1 life per hit, 2 for a double, 3 for a treble. At 0 it is yours; if it was their starting number, that opponent is out.",
+       "body": "An enemy territory next to yours loses 1 life per hit, 2 for a double, 3 for a triple. Emptied exactly, it becomes free again; with extra hits, it is yours with the surplus (at 1 life: a single frees it, a double takes it with 1 life, a triple with 2). If it was their starting number, the opponent is out.",
        "figure": "img/rules/cdd1aba35c7.webp"
       },
       {
        "title": "The bull",
-       "body": "The bull has 2 lives at most: the 25 is worth 1, the centre (50) is worth 2. It is attacked like a territory; taken with the centre, it goes to its new owner with 2 lives. Whoever holds it can aim at any number.",
+       "body": "The bull has 2 lives at most: the 25 is worth 1, the centre (50) is worth 2. It is taken and attacked like a territory. Whoever holds it can aim at any number.",
        "figure": "img/rules/0276628a26d.webp"
       },
       {
@@ -1847,6 +1888,47 @@
     }
    ]
   },
+  "timesUp": {
+   "label": "Time's Up",
+   "tagline": "Describe, one word, mime",
+   "variants": [
+    {
+     "title": "Time's Up",
+     "facts": {
+      "players": "4 to 12 players",
+      "duration": "30 to 45 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 10+",
+      "equipment": "The Time’s Up game (or slips of paper with famous names)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "In teams of two or more. The same cards come back every round, with fewer and fewer clues. Each card guessed is worth 1 point to the team; after the last round, the highest total wins."
+      },
+      {
+       "title": "A turn",
+       "body": "One player gets their teammates to guess the cards for 30 seconds. When time runs out, the next team takes over, with another player giving the clues.",
+       "tip": "Tap “Got it!” for each card guessed: Scoroo counts and hands over by itself."
+      },
+      {
+       "title": "The rounds",
+       "body": "Once all the cards have been guessed, shuffle them and the next round begins:",
+       "points": [
+        "Describe : Anything goes to get it guessed, except saying the name or a word on the card.",
+        "One word : Just one word to get it guessed. No passing cards.",
+        "Mime : Gestures only, not a sound."
+       ]
+      },
+      {
+       "title": "Time left over",
+       "body": "If the last card is guessed mid-turn, the team keeps its remaining time and starts the next round with it."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Stars × districts, plus stones",
@@ -2122,12 +2204,12 @@
       },
       {
        "title": "Atacar",
-       "body": "Un territorio rival vecino de los tuyos pierde 1 vida por acierto, 2 en doble y 3 en triple. A 0 es tuyo; si era su salida, ese rival queda eliminado.",
+       "body": "Un territorio rival vecino de los tuyos pierde 1 vida por impacto, 2 con un doble, 3 con un triple. Vaciado justo, vuelve a quedar libre; con impactos de sobra, pasa a ser tuyo con ese excedente (con 1 vida: el simple lo libera, el doble lo gana con 1 vida, el triple con 2). Si era su número de salida, el rival queda eliminado.",
        "figure": "img/rules/cdd1aba35c7.webp"
       },
       {
        "title": "El bull",
-       "body": "El bull tiene 2 vidas como máximo: el 25 vale 1 y el centro (50) vale 2. Se ataca como un territorio; si se conquista con el centro, pasa a su nuevo dueño con 2 vidas. Quien lo tiene puede apuntar a cualquier número.",
+       "body": "El bull tiene 2 vidas como máximo: el 25 vale 1, el centro (50) vale 2. Se gana y se ataca como un territorio. Quien lo tiene puede apuntar a cualquier número.",
        "figure": "img/rules/0276628a26d.webp"
       },
       {
@@ -2795,6 +2877,47 @@
     }
    ]
   },
+  "timesUp": {
+   "label": "Time's Up",
+   "tagline": "Describir, una palabra, mímica",
+   "variants": [
+    {
+     "title": "Time's Up",
+     "facts": {
+      "players": "4 a 12 jugadores",
+      "duration": "30 a 45 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 10 años",
+      "equipment": "El juego Time’s Up (o papelitos con nombres famosos)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "En equipos de dos o más. Las mismas cartas vuelven en cada ronda, con cada vez menos pistas. Cada carta acertada da 1 punto al equipo; tras la última ronda, gana el total más alto."
+      },
+      {
+       "title": "Un turno",
+       "body": "Un jugador hace adivinar las cartas a sus compañeros durante 30 segundos. Al acabar el tiempo, el siguiente equipo toma el relevo, con otro jugador que hace adivinar.",
+       "tip": "Toca «¡Acertada!» en cada carta adivinada: Scoroo cuenta y pasa el turno solo."
+      },
+      {
+       "title": "Las rondas",
+       "body": "Cuando se han adivinado todas las cartas, se barajan y empieza la siguiente ronda:",
+       "points": [
+        "Describir : Vale todo para que lo adivinen, salvo decir el nombre o una palabra de la carta.",
+        "Una palabra : Una sola palabra para que lo adivinen. No se puede pasar carta.",
+        "Mímica : Solo gestos, sin hacer ruido."
+       ]
+      },
+      {
+       "title": "El tiempo que sobra",
+       "body": "Si la última carta se adivina en pleno turno, el equipo conserva el tiempo que le queda y empieza la siguiente ronda con él."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Estrellas × barrios, más las piedras",
@@ -3070,12 +3193,12 @@
       },
       {
        "title": "Angreifen",
-       "body": "Ein gegnerisches Gebiet neben deinen verliert 1 Leben pro Treffer, 2 beim Double, 3 beim Triple. Bei 0 gehört es dir; war es seine Startzahl, ist der Gegner raus.",
+       "body": "Ein gegnerisches Gebiet neben deinen verliert 1 Leben pro Treffer, 2 beim Double, 3 beim Triple. Genau geleert, wird es wieder frei; mit überzähligen Treffern gehört es dir mit diesem Überschuss (bei 1 Leben: das Single macht es frei, das Double erobert es mit 1 Leben, das Triple mit 2). War es seine Startzahl, scheidet der Gegner aus.",
        "figure": "img/rules/cdd1aba35c7.webp"
       },
       {
        "title": "Das Bull",
-       "body": "Das Bull hat höchstens 2 Leben: die 25 zählt 1, die Mitte (50) zählt 2. Es wird wie ein Gebiet angegriffen; mit der Mitte erobert, geht es mit 2 Leben an seinen neuen Besitzer. Wer es hält, darf jede Zahl anvisieren.",
+       "body": "Das Bull hat höchstens 2 Leben: die 25 zählt 1, die Mitte (50) zählt 2. Es wird wie ein Gebiet erobert und angegriffen. Wer es hält, darf auf jede Zahl zielen.",
        "figure": "img/rules/0276628a26d.webp"
       },
       {
@@ -3743,6 +3866,47 @@
     }
    ]
   },
+  "timesUp": {
+   "label": "Time's Up",
+   "tagline": "Erklären, ein Wort, Pantomime",
+   "variants": [
+    {
+     "title": "Time's Up",
+     "facts": {
+      "players": "4 bis 12 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 10 Jahren",
+      "equipment": "Das Spiel Time’s Up (oder Zettel mit berühmten Namen)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "In Teams zu zweit oder mehr. Dieselben Karten kommen jede Runde wieder, mit immer weniger Hinweisen. Jede erratene Karte bringt dem Team 1 Punkt; nach der letzten Runde gewinnt die höchste Summe."
+      },
+      {
+       "title": "Ein Zug",
+       "body": "Ein Spieler lässt sein Team 30 Sekunden lang die Karten erraten. Ist die Zeit um, ist das nächste Team dran, mit einem anderen Spieler, der erklärt.",
+       "tip": "Tippe bei jeder erratenen Karte auf „Erraten!“: Scoroo zählt und gibt von selbst weiter."
+      },
+      {
+       "title": "Die Runden",
+       "body": "Sind alle Karten erraten, werden sie gemischt und die nächste Runde beginnt:",
+       "points": [
+        "Erklären : Alles ist erlaubt, nur nicht den Namen oder ein Wort der Karte sagen.",
+        "Ein Wort : Nur ein einziges Wort. Karten dürfen nicht übersprungen werden.",
+        "Pantomime : Nur Gesten, kein Laut."
+       ]
+      },
+      {
+       "title": "Die restliche Zeit",
+       "body": "Wird die letzte Karte mitten im Zug erraten, behält das Team seine restliche Zeit und beginnt damit die nächste Runde."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Sterne × Viertel, plus Steine",
@@ -4018,12 +4182,12 @@
       },
       {
        "title": "Attaccare",
-       "body": "Un territorio avversario vicino ai tuoi perde 1 vita per colpo, 2 col doppio, 3 col triplo. A 0 è tuo; se era la sua partenza, l'avversario è eliminato.",
+       "body": "Un territorio avversario vicino ai tuoi perde 1 vita per colpo, 2 con un doppio, 3 con un triplo. Svuotato esattamente, torna libero; con colpi in più, diventa tuo con l’eccedenza (a 1 vita: il singolo lo libera, il doppio lo prende con 1 vita, il triplo con 2). Se era il suo numero di partenza, l’avversario è eliminato.",
        "figure": "img/rules/cdd1aba35c7.webp"
       },
       {
        "title": "Il bull",
-       "body": "Il bull ha al massimo 2 vite: il 25 ne vale 1, il centro (50) ne vale 2. Si attacca come un territorio; conquistato con il centro, passa al nuovo proprietario con 2 vite. Chi lo tiene può mirare a qualsiasi numero.",
+       "body": "Il bull ha al massimo 2 vite: il 25 vale 1, il centro (50) vale 2. Si prende e si attacca come un territorio. Chi lo tiene può mirare a qualsiasi numero.",
        "figure": "img/rules/0276628a26d.webp"
       },
       {
@@ -4686,6 +4850,47 @@
       {
        "title": "Contare i punti",
        "body": "Ognuno conta le Payoo delle sue prese (il loro numero), più 40 se ha raccolto il Papayoo. Una mano distribuisce sempre 250 punti in tutto."
+      }
+     ]
+    }
+   ]
+  },
+  "timesUp": {
+   "label": "Time's Up",
+   "tagline": "Descrivere, una parola, mimare",
+   "variants": [
+    {
+     "title": "Time's Up",
+     "facts": {
+      "players": "Da 4 a 12 giocatori",
+      "duration": "30-45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 10 anni",
+      "equipment": "Il gioco Time’s Up (o bigliettini con nomi famosi)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "A squadre di due o più. Le stesse carte tornano a ogni manche, con sempre meno indizi. Ogni carta indovinata vale 1 punto per la squadra; dopo l’ultima manche vince il totale più alto."
+      },
+      {
+       "title": "Un turno",
+       "body": "Un giocatore fa indovinare le carte ai compagni per 30 secondi. Allo scadere del tempo tocca alla squadra successiva, con un altro giocatore che fa indovinare.",
+       "tip": "Tocca «Indovinata!» per ogni carta indovinata: Scoroo conta e passa il turno da solo."
+      },
+      {
+       "title": "Le manche",
+       "body": "Quando tutte le carte sono state indovinate, si mescolano e inizia la manche successiva:",
+       "points": [
+        "Descrivere : Tutto è permesso per farlo indovinare, tranne dire il nome o una parola della carta.",
+        "Una parola : Una sola parola per farlo indovinare. Non si possono passare carte.",
+        "Mimare : Solo gesti, senza un suono."
+       ]
+      },
+      {
+       "title": "Il tempo rimasto",
+       "body": "Se l’ultima carta viene indovinata a metà turno, la squadra tiene il tempo rimasto e inizia con quello la manche successiva."
       }
      ]
     }

@@ -116,7 +116,7 @@ const S = {
 };
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const fmt = (s, vars) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
 const ld = (data) => `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
 
@@ -512,7 +512,7 @@ Sitemap: ${SITE_URL}/sitemap.xml
 // que les pages (jeux, règles, FAQ) ; les autres faits viennent du CLAUDE.md de l'appli.
 const PLAYERS = {
   belote: '4 players in 2 teams', rami: '2 to 6 players', yams: '1 to 8 players', skyjo: '2 to 8 players',
-  flip7: '2 to 18 players', skullKing: '2 to 8 players (9 with the expansion)', papayoo: '3 to 8 players', sevenWonders: '2 to 8 players',
+  flip7: '2 to 18 players', skullKing: '2 to 8 players (9 with the expansion)', papayoo: '3 to 8 players', timesUp: '4 to 20 players in teams', sevenWonders: '2 to 8 players',
   wondersDuel: '2 players', akropolis: '2 to 4 players', molkky: '2 to 20 players or teams', darts: '1 to 12 players',
 };
 // Autres noms sous lesquels on cherche ces jeux.

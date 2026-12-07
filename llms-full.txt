@@ -25,6 +25,7 @@ Each game has its real scoring rules and a dedicated way to enter points. Rules 
 - [Flip 7](https://scoroo.app/en/games/flip-7/): Seven different numbers: +15. 2 to 18 players.
 - [Skull King](https://scoroo.app/en/games/skull-king/): Bids, tricks and pirate bonuses. 2 to 8 players (9 with the expansion).
 - [Papayoo](https://scoroo.app/en/games/papayoo/): Dodge the Payoo and the Papayoo. 3 to 8 players.
+- [Time's Up](https://scoroo.app/en/games/times-up/): Describe, one word, mime. 4 to 20 players in teams.
 - [7 Wonders](https://scoroo.app/en/games/7-wonders/): All expansions included. 2 to 8 players.
 - [7 Wonders Duel](https://scoroo.app/en/games/7-wonders-duel/): For two, with Pantheon and Agora. 2 players.
 - [Akropolis](https://scoroo.app/en/games/akropolis/): Stars × districts, plus stones. 2 to 4 players.
@@ -172,6 +173,15 @@ Dodge the Payoo and the Papayoo
 - **The tricks**: The leader picks a suit, and the others must follow it if they can. If not, it’s time to get rid of a Payoo! The highest card of the suit led takes the trick.
 - **Scoring**: Everyone counts the Payoo in their tricks (their numbers), plus 40 if they took the Papayoo. A round always hands out 250 points in all.
 
+### Time's Up
+
+Describe, one word, mime
+
+- **The basics**: In teams of two or more. The same cards come back every round, with fewer and fewer clues. Each card guessed is worth 1 point to the team; after the last round, the highest total wins.
+- **A turn**: One player gets their teammates to guess the cards for 30 seconds. When time runs out, the next team takes over, with another player giving the clues. Tap “Got it!” for each card guessed: Scoroo counts and hands over by itself.
+- **The rounds**: Once all the cards have been guessed, shuffle them and the next round begins: Describe : Anything goes to get it guessed, except saying the name or a word on the card. One word : Just one word to get it guessed. No passing cards. Mime : Gestures only, not a sound.
+- **Time left over**: If the last card is guessed mid-turn, the team keeps its remaining time and starts the next round with it.
+
 ### 7 Wonders
 
 All expansions included
@@ -272,8 +282,8 @@ Exactly 50, throw by throw
 
 - **Your territory**: Everyone starts with one number and 3 lives, in their colour on the board. If it falls, you are out.
 - **Expand**: Aim at a number next to your territories, here the 9 or the 5 beside the 12: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it as many lives back (3 at most).
-- **Attacking**: An opponent's territory next to yours loses 1 life per hit, 2 for a double, 3 for a treble. At 0 it is yours; if it was their starting number, that opponent is out.
-- **The bull**: The bull has 2 lives at most: the 25 is worth 1, the centre (50) is worth 2. It is attacked like a territory; taken with the centre, it goes to its new owner with 2 lives. Whoever holds it can aim at any number.
+- **Attacking**: An enemy territory next to yours loses 1 life per hit, 2 for a double, 3 for a triple. Emptied exactly, it becomes free again; with extra hits, it is yours with the surplus (at 1 life: a single frees it, a double takes it with 1 life, a triple with 2). If it was their starting number, the opponent is out.
+- **The bull**: The bull has 2 lives at most: the 25 is worth 1, the centre (50) is worth 2. It is taken and attacked like a territory. Whoever holds it can aim at any number.
 - **Winning**: The last player standing wins. With a time limit, the highest score wins: the lives of all your territories added up (on a tie, the most territories).
 
 ## Frequently asked questions
@@ -326,4 +336,4 @@ Yes. Write to us: we create your “official” game in Scoroo, with a QR code t
 
 Appli gratuite pour compter les points : tarot, belote, Papayoo, Skyjo, Yams, fléchettes (501, Cricket, Killer)… Tennis, padel et pétanque sur votre montre. Le compteur de points de tous vos jeux de cartes, de dés et de société. Scoroo applique les règles, additionne, désigne le gagnant, et vous laisse jouer. Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque). Gratuit ; version complète à 7,99 € en achat unique, à vie. Site : https://scoroo.app/, téléchargement : https://scoroo.app/download/.
 
-Jeux : Belote et contrée, Tarot, Rami, Yams, Skyjo, Flip 7, Skull King, Papayoo, 7 Wonders, 7 Wonders Duel, Akropolis, Mölkky, Fléchettes, Personnalisé.
+Jeux : Belote et contrée, Tarot, Rami, Yams, Skyjo, Flip 7, Skull King, Papayoo, Time's Up, 7 Wonders, 7 Wonders Duel, Akropolis, Mölkky, Fléchettes, Personnalisé.

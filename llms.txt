@@ -25,6 +25,7 @@ Each game has its real scoring rules and a dedicated way to enter points. Rules 
 - [Flip 7](https://scoroo.app/en/games/flip-7/): Seven different numbers: +15. 2 to 18 players.
 - [Skull King](https://scoroo.app/en/games/skull-king/): Bids, tricks and pirate bonuses. 2 to 8 players (9 with the expansion).
 - [Papayoo](https://scoroo.app/en/games/papayoo/): Dodge the Payoo and the Papayoo. 3 to 8 players.
+- [Time's Up](https://scoroo.app/en/games/times-up/): Describe, one word, mime. 4 to 20 players in teams.
 - [7 Wonders](https://scoroo.app/en/games/7-wonders/): All expansions included. 2 to 8 players.
 - [7 Wonders Duel](https://scoroo.app/en/games/7-wonders-duel/): For two, with Pantheon and Agora. 2 players.
 - [Akropolis](https://scoroo.app/en/games/akropolis/): Stars × districts, plus stones. 2 to 4 players.

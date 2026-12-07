@@ -100,6 +100,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/jeux/times-up/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/jeux/7-wonders/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
@@ -252,6 +263,17 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/papayoo/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/papayoo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/games/times-up/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
   </url>
   <url>
     <loc>https://scoroo.app/en/games/7-wonders/</loc>
@@ -408,6 +430,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/es/juegos/times-up/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/es/juegos/7-wonders/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
@@ -562,6 +595,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/de/spiele/times-up/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/de/spiele/7-wonders/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
@@ -714,6 +758,17 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/papayoo/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/papayoo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/giochi/times-up/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/7-wonders/</loc>
