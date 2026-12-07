@@ -557,7 +557,7 @@ const watchMd = `## Smartwatch app (Wear OS and Apple Watch, free)
 - Sports: tennis, padel, badminton, table tennis and pétanque, scored on the watch with one tap per point on your half of the screen.
 - Rules: games, sets, tie-breaks, super tie-break, advantage or golden point (and the padel star point), badminton to 21, 15 or 11 points, table tennis to 11 or 21 points, pétanque to 13 (or 11, 15) points with 1 to 6 players per team.
 - Singles and doubles: in doubles the watch shows who serves, who receives and who plays on the left or right.
-- Favourite matches: set up on the phone (players, sport, format), started with one tap on the watch, and shareable with friends.
+- Favourite matches: set up on the phone (players, sport, format), started with one tap on the watch, and shareable with friends. One favourite match is free; unlimited favourite matches come with the full version.
 - Every match is sent to the phone's history, statistics and achievements.
 - Apple Watch: the session can be saved as a workout in Apple Health if the user chooses.
 `;

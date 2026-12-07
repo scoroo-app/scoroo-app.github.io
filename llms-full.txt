@@ -38,7 +38,7 @@ Each game has its real scoring rules and a dedicated way to enter points. Rules 
 - Sports: tennis, padel, badminton, table tennis and pétanque, scored on the watch with one tap per point on your half of the screen.
 - Rules: games, sets, tie-breaks, super tie-break, advantage or golden point (and the padel star point), badminton to 21, 15 or 11 points, table tennis to 11 or 21 points, pétanque to 13 (or 11, 15) points with 1 to 6 players per team.
 - Singles and doubles: in doubles the watch shows who serves, who receives and who plays on the left or right.
-- Favourite matches: set up on the phone (players, sport, format), started with one tap on the watch, and shareable with friends.
+- Favourite matches: set up on the phone (players, sport, format), started with one tap on the watch, and shareable with friends. One favourite match is free; unlimited favourite matches come with the full version.
 - Every match is sent to the phone's history, statistics and achievements.
 - Apple Watch: the session can be saved as a workout in Apple Health if the user chooses.
 
@@ -58,9 +58,9 @@ Each game has its real scoring rules and a dedicated way to enter points. Rules 
 
 ## Free vs full version
 
-Free: Every game and its scoring rules; Watch app: racket sports and pétanque; Games created and shared by your friends; Friends, online play and invitations; Sync across your devices (Google or Apple account); Game nights, 80+ achievements, memories; Darts: 101 to 701 and High score; Score chart, timer, time limit; Coinche, Rummy options, seasonal themes; Result sharing, backup and import; The last 3 games in the history.
+Free: Every game and its scoring rules; Watch app: racket sports and pétanque, one favourite match; Games created and shared by your friends; Friends, online play and invitations; Sync across your devices (Google or Apple account); Game nights, 80+ achievements, memories; Darts: 101 to 701 and High score; Score chart, timer, time limit; Coinche, Rummy options, seasonal themes; Result sharing, backup and import; The last 3 games in the history.
 
-Full version (€7.99, one time, for life): Full history and detailed statistics; Create and edit your own games; Big tournaments: groups, knockout, Swiss, mixed teams; TV mode and voice announcements; All darts modes, Tarot misères; Colour themes, share image templates; No ads.
+Full version (€7.99, one time, for life): Full history and detailed statistics; Create and edit your own games; Big tournaments: groups, knockout, Swiss, mixed teams; TV mode and voice announcements; Unlimited favourite matches on the watch; All darts modes, Tarot misères; Colour themes, share image templates; No ads.
 
 ## Pages
 
@@ -316,7 +316,7 @@ No. Joining a shared game or tournament, adding a shared game and playing it: al
 
 ### Is Scoroo available on watches?
 
-Yes. The Scoroo app for Wear OS and Apple Watch scores tennis, padel, badminton, table tennis and pétanque, in singles or doubles. Set up your favourite matches on your phone and start them with one tap; matches land in your history and stats. Free.
+Yes. The Scoroo app for Wear OS and Apple Watch scores tennis, padel, badminton, table tennis and pétanque, in singles or doubles. Set up your favourite matches on your phone (one free, unlimited with the full version) and start them with one tap; matches land in your history and stats. Free.
 
 ### I’m a game publisher: can my game have its own score keeper?
 
