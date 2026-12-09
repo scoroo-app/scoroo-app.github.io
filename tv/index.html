@@ -41,6 +41,9 @@
   .event.pirate::before { top: calc(var(--u) * -.9); }
   .event.pirate::after { bottom: calc(var(--u) * -.9); }
   .event.pirate p.next { color: rgba(90,58,30,.8); }
+  /* Habillage d'un jeu : la carte de la manche à ses couleurs, son pictogramme en tête. */
+  .event.skin { background-image: none !important; border-width: calc(var(--u) * .1); padding-top: calc(var(--u) * .7); }
+  .event.skin img { display: block; width: calc(var(--u) * 1.7); height: calc(var(--u) * 1.7); margin: 0 auto calc(var(--u) * .2); }
   .fan { position: relative; height: calc(var(--u) * 2.2); margin: calc(var(--u) * .35) auto 0; }
   .fan i { position: absolute; left: 50%; bottom: calc(var(--u) * -.2); width: calc(var(--u) * 1.1); height: calc(var(--u) * 1.6);
     margin-left: calc(var(--u) * -.55); border-radius: calc(var(--u) * .16); background: #1e3a5f; transform-origin: 50% 130%;
@@ -827,6 +830,13 @@
       // Skull King : parchemin roulé et éventail des cartes de la manche suivante.
       const pirate = data.pattern === 'skullKing';
       el.classList.toggle('pirate', pirate);
+      // Autres jeux habillés : carte aux couleurs du jeu (papier, encre, bordure).
+      const skin = !pirate && data.skin && typeof data.skin.paper === 'string' ? data.skin : null;
+      el.classList.toggle('skin', !!skin);
+      el.style.color = skin ? skin.ink : '';
+      el.style.borderColor = skin ? skin.accent : '';
+      el.style.borderRadius = skin ? 'calc(var(--u) * ' + ((skin.radius || 16) / 16) + ')' : '';
+      if (skin) el.style.backgroundColor = skin.paper;
       let fan = '';
       if (pirate && typeof e.cards === 'number') {
         const n = Math.max(1, Math.min(10, e.cards)), spread = Math.min(0.16 * (n - 1), 1.2);
@@ -836,8 +846,10 @@
         }
         fan = '<div class="fan">' + fan + '</div>';
       }
-      el.innerHTML = '<h2>' + esc(e.title) + '</h2>' + (e.best ? '<p>⭐ ' + esc(e.best) + '</p>' : '') + fan +
-        (e.next ? '<p class="next">' + esc(e.next) + '</p>' : '');
+      el.innerHTML = (skin && /^\w+$/.test(data.pattern || '') ? '<img src="icons/' + data.pattern + '.png" alt="">' : '') +
+        '<h2' + (skin ? ' style="color:' + skin.title + '"' : '') + '>' + esc(e.title) + '</h2>' +
+        (e.best ? '<p>⭐ ' + esc(e.best) + '</p>' : '') + fan +
+        (e.next ? '<p class="next"' + (skin ? ' style="color:' + skin.muted + '"' : '') + '>' + esc(e.next) + '</p>' : '');
       el.classList.add('show');
       clearTimeout(eventTimer);
       eventTimer = setTimeout(() => el.classList.remove('show'), 3200);
@@ -1268,18 +1280,21 @@
         colors[level] + ', ' + mix(colors[level], '#0e1726', 0.6) + ')">' + esc(p.rank || i + 1) + '</div></div>';
     };
     podium.innerHTML = step(1) + step(0) + step(2);
-    if (finaleFor !== data.id) { finaleFor = data.id; confetti(el.querySelector('#confetti'), data.pattern === 'skullKing'); }
+    if (finaleFor !== data.id) { finaleFor = data.id; confetti(el.querySelector('#confetti'), data.skin || (data.pattern === 'skullKing' ? { confetti: 'coins' } : null)); }
   }
 
   // Confettis qui tombent pendant six secondes.
-  // Skull King : des doublons d'or qui tournent sur eux-mêmes.
-  function confetti(canvas, coins) {
+  // Habillage du jeu ([skin]) : sa forme (doublons d'or du Skull King, couleurs des cartes, dés,
+  // tuiles hexagonales, lauriers…) et ses couleurs, comme dans l'appli.
+  function confetti(canvas, skin) {
+    const kind = skin && typeof skin.confetti === 'string' ? skin.confetti : null;
+    const coins = kind === 'coins';
     if (!canvas || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const ctx = canvas.getContext('2d');
     const w = canvas.width = canvas.clientWidth, h = canvas.height = canvas.clientHeight;
     const colors = ['#ffb534', '#ff6b6b', '#7ee2a8', '#6cb4ff', '#c18bff', '#ffffff'];
     const bits = Array.from({ length: 90 }, (_, k) => ({ x: Math.random() * w, delay: Math.random() * 0.35, speed: 0.8 + Math.random() * 0.7,
-      size: 5 + Math.random() * 6, color: colors[k % colors.length], k }));
+      size: 5 + Math.random() * 6, color: kind && skin.colors && skin.colors.length ? skin.colors[k % skin.colors.length] : colors[k % colors.length], k }));
     const start = performance.now();
     const frame = (now) => {
       const t = (now - start) / 6000;
@@ -1301,6 +1316,11 @@
           ctx.restore();
           continue;
         }
+        if (kind) {
+          drawBit(ctx, kind, b.size * 1.4 * 1.7, p * 12 + b.k, b.color, b.k);
+          ctx.restore();
+          continue;
+        }
         ctx.rotate(p * 12 + b.k);
         ctx.fillStyle = b.color;
         ctx.fillRect(-b.size / 2, -b.size * 0.22, b.size, b.size * 0.45);
@@ -1309,6 +1329,54 @@
       requestAnimationFrame(frame);
     };
     requestAnimationFrame(frame);
+  }
+
+  // Formes des confettis des habillages (mêmes dessins que paintSkinConfetti de l'appli), centrées
+  // sur l'origine, de taille [s].
+  function drawBit(ctx, kind, s, spin, color, k) {
+    ctx.rotate(spin * 0.6);
+    ctx.scale(Math.max(0.25, Math.abs(Math.cos(spin))), 1);
+    const path = (pts) => { ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath(); };
+    const heart = (r) => { ctx.beginPath(); ctx.moveTo(0, r * 0.9); ctx.bezierCurveTo(-r * 1.4, -r * 0.1, -r * 0.7, -r * 1.1, 0, -r * 0.45);
+      ctx.bezierCurveTo(r * 0.7, -r * 1.1, r * 1.4, -r * 0.1, 0, r * 0.9); ctx.fill(); };
+    const diamond = (r) => { path([[0, -r], [r * 0.7, 0], [0, r], [-r * 0.7, 0]]); ctx.fill(); };
+    const spade = (r) => { ctx.beginPath(); ctx.moveTo(0, -r); ctx.bezierCurveTo(r * 1.4, r * 0.05, r * 0.7, r * 0.95, r * 0.05, r * 0.4);
+      ctx.lineTo(r * 0.3, r); ctx.lineTo(-r * 0.3, r); ctx.lineTo(-r * 0.05, r * 0.4);
+      ctx.bezierCurveTo(-r * 0.7, r * 0.95, -r * 1.4, r * 0.05, 0, -r); ctx.fill(); };
+    const club = (r) => { [[0, -0.45], [-0.45, 0.1], [0.45, 0.1]].forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x * r, y * r, r * 0.4, 0, 7); ctx.fill(); });
+      path([[-r * 0.08, 0], [-r * 0.3, r], [r * 0.3, r], [r * 0.08, 0]]); ctx.fill(); };
+    const star = (r, n = 5, inner = 0.45) => { const pts = []; for (let i = 0; i < n * 2; i++) { const a = -Math.PI / 2 + i * Math.PI / n, rr = i % 2 ? r * inner : r;
+      pts.push([Math.cos(a) * rr, Math.sin(a) * rr]); } path(pts); ctx.fill(); };
+    const leaf = (h) => { ctx.beginPath(); ctx.moveTo(0, -h / 2); ctx.quadraticCurveTo(h * 0.32, 0, 0, h / 2); ctx.quadraticCurveTo(-h * 0.32, 0, 0, -h / 2); ctx.fill(); };
+    const rrect = (w, h, r) => { ctx.beginPath(); ctx.moveTo(-w / 2 + r, -h / 2); ctx.arcTo(w / 2, -h / 2, w / 2, h / 2, r); ctx.arcTo(w / 2, h / 2, -w / 2, h / 2, r);
+      ctx.arcTo(-w / 2, h / 2, -w / 2, -h / 2, r); ctx.arcTo(-w / 2, -h / 2, w / 2, -h / 2, r); ctx.closePath(); };
+    const coin = (r) => { ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fillStyle = '#c98a0a'; ctx.fill();
+      ctx.beginPath(); ctx.arc(0, 0, r * 0.82, 0, 7); ctx.fillStyle = '#f2b01e'; ctx.fill(); };
+    const crown = (w) => { const h = w * 0.62, pts = [[-w * 0.42, h / 2]];
+      for (let i = 0; i < 5; i++) { const x = -w * 0.42 + i * w * 0.21; pts.push([x, -h / 2 + h * 0.15 + (i % 2 ? h * 0.2 : 0)], [x + w * 0.105, h * 0.05]); }
+      pts.push([w * 0.42, -h * 0.35], [w * 0.42, h / 2]); path(pts); ctx.fillStyle = '#ffaa0a'; ctx.fill(); };
+    ctx.fillStyle = color;
+    switch (kind) {
+      case 'suits': ctx.fillStyle = k % 4 < 2 ? '#c62828' : '#1a1a1a'; [heart, diamond, spade, club][k % 4](s * 0.5); break;
+      case 'cards': rrect(s * 0.66, s, s * 0.12); ctx.fill(); rrect(s * 0.5, s * 0.84, s * 0.08); ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = s * 0.06; ctx.stroke(); break;
+      case 'dice': { const d = s * 0.8; rrect(d, d, d * 0.2); ctx.fillStyle = '#fff'; ctx.fill(); ctx.fillStyle = color;
+        const n = k % 6 + 1, q = d * 0.26, spots = { 1: [[0, 0]], 2: [[-1, -1], [1, 1]], 3: [[-1, -1], [0, 0], [1, 1]], 4: [[-1, -1], [1, -1], [-1, 1], [1, 1]],
+          5: [[-1, -1], [1, -1], [0, 0], [-1, 1], [1, 1]], 6: [[-1, -1], [1, -1], [-1, 0], [1, 0], [-1, 1], [1, 1]] }[n];
+        spots.forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x * q, y * q, d * 0.09, 0, 7); ctx.fill(); }); break; }
+      case 'hexes': { const pts = []; for (let i = 0; i < 6; i++) { const a = -Math.PI / 2 + i * Math.PI / 3; pts.push([Math.cos(a) * s * 0.5, Math.sin(a) * s * 0.5]); } path(pts); ctx.fill(); break; }
+      case 'leaves': if (k % 3 === 0) coin(s * 0.38); else leaf(s); break;
+      case 'tiles': rrect(s * 0.9, s * 0.9, s * 0.13); ctx.fillStyle = '#f3dfb3'; ctx.fill(); ctx.fillStyle = '#2a2116';
+        ctx.font = '900 ' + (s * 0.56) + 'px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String.fromCharCode(65 + k * 7 % 26), 0, s * 0.03); break;
+      case 'petals': if (k % 3 === 0) { ctx.fillRect(-s * 0.44, -s * 0.55, s * 0.88, s * 0.9); } else { ctx.fillStyle = k % 2 ? '#facc15' : '#f97316'; leaf(s * 0.8); } break;
+      case 'bulls': ctx.beginPath(); ctx.ellipse(0, s * 0.08, s * 0.26, s * 0.32, 0, 0, 7); ctx.fill();
+        ctx.lineWidth = s * 0.12; ctx.strokeStyle = color; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-s * 0.2, -s * 0.16);
+        ctx.quadraticCurveTo(-s * 0.5, -s * 0.2, -s * 0.46, -s * 0.48); ctx.moveTo(s * 0.2, -s * 0.16); ctx.quadraticCurveTo(s * 0.5, -s * 0.2, s * 0.46, -s * 0.48); ctx.stroke(); break;
+      case 'pins': rrect(s * 0.46, s, s * 0.08); ctx.fillStyle = '#d9b27c'; ctx.fill(); ctx.strokeStyle = '#8b5a2b'; ctx.lineWidth = s * 0.04; ctx.stroke(); break;
+      case 'flights': path([[0, -s * 0.55], [s * 0.32, 0], [0, s * 0.55], [-s * 0.32, 0]]); ctx.fill(); break;
+      case 'stars': star(s * 0.5); break;
+      case 'crowns': if (k % 2 === 0) crown(s); else { [star, heart, club, diamond][(k >> 1) % 4](s * 0.5); } break;
+      default: ctx.fillRect(-s / 4, -s / 8, s / 2, s / 4);
+    }
   }
 
   // Les scores défilent jusqu'à leur nouvelle valeur, comme dans l'appli.
