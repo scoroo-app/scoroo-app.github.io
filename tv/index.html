@@ -20,7 +20,31 @@
   .screen { position: absolute; inset: 0; padding: calc(var(--u) * .8) calc(var(--u) * 1.4); display: flex; flex-direction: column; }
   .hidden { display: none !important; }
   /* Fond discret du jeu (backdrops/<jeu>.png, générés par tool/store_assets/tv_backdrops_test.dart). */
-  #game { background: var(--bg) center / cover no-repeat; }
+  #game { background: var(--bg) center / cover no-repeat; z-index: 0; }
+  /* Skull King : la mer ondule lentement en bas de l'écran (transformations seules : légères pour
+     les Chromecast anciens). */
+  .waves { position: absolute; left: 0; right: 0; bottom: 0; height: 22%; overflow: hidden; z-index: -1; pointer-events: none; }
+  .waves div { position: absolute; left: 0; bottom: 0; width: 200%; background-repeat: repeat-x; background-size: 50% 100%;
+    animation: sail 16s linear infinite; will-change: transform; }
+  .waves .w1 { height: 100%; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50 Q100 15 200 50 T400 50 T600 50 T800 50 V100 H0Z' fill='%236cb4ff' fill-opacity='0.045'/%3E%3C/svg%3E"); }
+  .waves .w2 { height: 72%; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50 Q100 15 200 50 T400 50 T600 50 T800 50 V100 H0Z' fill='%236cb4ff' fill-opacity='0.06'/%3E%3C/svg%3E"); animation-duration: 22s; animation-direction: reverse; }
+  .waves .w3 { height: 45%; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50 Q100 15 200 50 T400 50 T600 50 T800 50 V100 H0Z' fill='%236cb4ff' fill-opacity='0.08'/%3E%3C/svg%3E"); animation-duration: 12s; }
+  @keyframes sail { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) { .waves div { animation: none; } }
+  /* Skull King : la manche annoncée sur un parchemin roulé, avec l'éventail des cartes. */
+  .event.pirate { background: linear-gradient(135deg, #fbf1d6, #f1dfb4) !important; color: #5a3a1e; border: none; border-radius: 0;
+    border-left: calc(var(--u) * .06) solid rgba(139,90,43,.35); border-right: calc(var(--u) * .06) solid rgba(139,90,43,.35);
+    min-width: calc(var(--u) * 13); }
+  .event.pirate::before, .event.pirate::after { content: ''; position: absolute; left: calc(var(--u) * -.6); right: calc(var(--u) * -.6);
+    height: calc(var(--u) * .9); border-radius: calc(var(--u) * .45); border: calc(var(--u) * .06) solid rgba(139,90,43,.6);
+    background: linear-gradient(#e9d3a0, #c9a66b, #e2c68c); }
+  .event.pirate::before { top: calc(var(--u) * -.9); }
+  .event.pirate::after { bottom: calc(var(--u) * -.9); }
+  .event.pirate p.next { color: rgba(90,58,30,.8); }
+  .fan { position: relative; height: calc(var(--u) * 2.2); margin: calc(var(--u) * .35) auto 0; }
+  .fan i { position: absolute; left: 50%; bottom: calc(var(--u) * -.2); width: calc(var(--u) * 1.1); height: calc(var(--u) * 1.6);
+    margin-left: calc(var(--u) * -.55); border-radius: calc(var(--u) * .16); background: #1e3a5f; transform-origin: 50% 130%;
+    box-shadow: inset 0 0 0 calc(var(--u) * .1) #1e3a5f, inset 0 0 0 calc(var(--u) * .16) #f2b01e; }
   /* Attente */
   .idle { align-items: center; justify-content: center; text-align: center; }
   .idle img { width: calc(var(--u) * 5); height: calc(var(--u) * 5); border-radius: 28%; }
@@ -334,6 +358,7 @@
   <p id="waiting"></p>
 </div>
 <div class="screen hidden" id="game">
+  <div class="waves hidden" id="waves"><div class="w1"></div><div class="w2"></div><div class="w3"></div></div>
   <header>
     <div class="badge" id="badge"></div>
     <div class="titles"><div class="title" id="title"></div><div class="subtitle" id="subtitle"></div></div>
@@ -491,6 +516,7 @@
     else badge.textContent = data.initial || '';
     badge.style.color = data.color || '#0b3a6e';
     $('game').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + data.pattern + '.png)' : 'none';
+    $('waves').classList.toggle('hidden', data.pattern !== 'skullKing');
     $('title').textContent = data.title || '';
     shrinkTitle($('title'));
     $('subtitle').textContent = data.subtitle || '';
@@ -798,7 +824,19 @@
       const base = luminance(data.color || '#0b3a6e') < 0.3 ? mix(data.color || '#0b3a6e', '#ffffff', 0.28) : data.color || '#0b3a6e';
       el.style.backgroundColor = mix(base, '#0e1726', 0.3);
       el.style.backgroundImage = 'linear-gradient(135deg, ' + mix(base, '#ffffff', 0.12) + ', ' + mix(base, '#0e1726', 0.45) + ')';
-      el.innerHTML = '<h2>' + esc(e.title) + '</h2>' + (e.best ? '<p>⭐ ' + esc(e.best) + '</p>' : '') +
+      // Skull King : parchemin roulé et éventail des cartes de la manche suivante.
+      const pirate = data.pattern === 'skullKing';
+      el.classList.toggle('pirate', pirate);
+      let fan = '';
+      if (pirate && typeof e.cards === 'number') {
+        const n = Math.max(1, Math.min(10, e.cards)), spread = Math.min(0.16 * (n - 1), 1.2);
+        for (let i = 0; i < n; i++) {
+          const a = n === 1 ? 0 : -spread / 2 + spread * i / (n - 1);
+          fan += '<i style="transform: rotate(' + a.toFixed(3) + 'rad)"></i>';
+        }
+        fan = '<div class="fan">' + fan + '</div>';
+      }
+      el.innerHTML = '<h2>' + esc(e.title) + '</h2>' + (e.best ? '<p>⭐ ' + esc(e.best) + '</p>' : '') + fan +
         (e.next ? '<p class="next">' + esc(e.next) + '</p>' : '');
       el.classList.add('show');
       clearTimeout(eventTimer);
@@ -1230,11 +1268,12 @@
         colors[level] + ', ' + mix(colors[level], '#0e1726', 0.6) + ')">' + esc(p.rank || i + 1) + '</div></div>';
     };
     podium.innerHTML = step(1) + step(0) + step(2);
-    if (finaleFor !== data.id) { finaleFor = data.id; confetti(el.querySelector('#confetti')); }
+    if (finaleFor !== data.id) { finaleFor = data.id; confetti(el.querySelector('#confetti'), data.pattern === 'skullKing'); }
   }
 
   // Confettis qui tombent pendant six secondes.
-  function confetti(canvas) {
+  // Skull King : des doublons d'or qui tournent sur eux-mêmes.
+  function confetti(canvas, coins) {
     if (!canvas || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const ctx = canvas.getContext('2d');
     const w = canvas.width = canvas.clientWidth, h = canvas.height = canvas.clientHeight;
@@ -1252,8 +1291,17 @@
         if (p <= 0) continue;
         ctx.save();
         ctx.translate(b.x + Math.sin(p * 9 + b.k) * 18, -20 + p * (h + 40));
-        ctx.rotate(p * 12 + b.k);
         ctx.globalAlpha = fade;
+        if (coins) {
+          const r = b.size * 1.1;
+          ctx.scale(Math.max(0.15, Math.abs(Math.cos(p * 12 + b.k))), 1);
+          ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fillStyle = '#c98a0a'; ctx.fill();
+          ctx.beginPath(); ctx.arc(0, 0, r * 0.82, 0, 7); ctx.fillStyle = '#f2b01e'; ctx.fill();
+          ctx.beginPath(); ctx.arc(0, 0, r * 0.5, 0, 7); ctx.lineWidth = r * 0.14; ctx.strokeStyle = '#c98a0a'; ctx.stroke();
+          ctx.restore();
+          continue;
+        }
+        ctx.rotate(p * 12 + b.k);
         ctx.fillStyle = b.color;
         ctx.fillRect(-b.size / 2, -b.size * 0.22, b.size, b.size * 0.45);
         ctx.restore();
