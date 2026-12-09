@@ -61,6 +61,9 @@
   .titles { min-width: 0; }
   .title { font-size: calc(var(--u) * 1); font-weight: 900; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .subtitle { font-size: calc(var(--u) * .6); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .subtitle:empty { display: none; }
+  /* Insigne du meneur propre au jeu (badges/<jeu>.png), à la place de la couronne. */
+  .crown img { display: block; height: 1.2em; width: auto; }
   .main { flex: 1; display: flex; gap: calc(var(--u) * .8); margin: calc(var(--u) * .5) 0 calc(var(--u) * .4); min-height: 0; }
   .rows { position: relative; flex: 3; min-width: 0; }
   /* Repères (objectif, donneur, cartes) et historique des manches. */
@@ -519,6 +522,13 @@
     else badge.textContent = data.initial || '';
     badge.style.color = data.color || '#0b3a6e';
     $('game').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + data.pattern + '.png)' : 'none';
+    // Habillage du jeu : fond de nuit à sa couleur (sous l'image), lignes teintées de sa couleur claire.
+    const night = data.skin && /^#[0-9a-f]{6}$/i.test(data.skin.night || '') ? data.skin.night : '';
+    const glow = data.skin && /^#[0-9a-f]{6}$/i.test(data.skin.glow || '') ? data.skin.glow : '';
+    $('game').style.backgroundColor = night;
+    $('game').style.setProperty('--row', glow ? glow + '14' : '');
+    const skinBadge = data.skin && data.skin.badge === true && /^\w+$/.test(data.pattern || '')
+      ? '<img src="badges/' + data.pattern + '.png" alt="">' : '';
     $('waves').classList.toggle('hidden', data.pattern !== 'skullKing');
     $('title').textContent = data.title || '';
     shrinkTitle($('title'));
@@ -668,6 +678,7 @@
       Object.assign(co.style, { fontSize: h * 0.2 + 'px', padding: h * 0.05 + 'px ' + h * 0.16 + 'px', marginRight: h * 0.2 + 'px' });
       if (co.firstChild) co.firstChild.style.fontSize = h * 0.13 + 'px';
       Object.assign(crown.style, { fontSize: h * 0.38 + 'px', margin: '0 ' + h * 0.15 + 'px' });
+      if (crown.dataset.badge !== skinBadge) { crown.dataset.badge = skinBadge; crown.innerHTML = skinBadge || '♛'; }
       // Killer : pas de place gardée pour la couronne en cours de partie (le nom en profite).
       crown.style.display = Array.isArray(p.lives) && !p.leader ? 'none' : '';
       delta.textContent = p.delta || '';
