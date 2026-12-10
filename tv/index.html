@@ -13,14 +13,32 @@
 -->
 <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
 <style>
-  :root { --bg: #0e1726; --row: rgba(255,255,255,.06); --muted: rgba(255,255,255,.6); --gold: #ffb534; --u: min(5vh, 2.8vw); }
+  :root { --bg: #0e1726; --row: rgba(33,42,56,.95); --rowturn: rgba(60,68,80,.95); --panel: rgba(33,42,56,.95); --muted: rgba(255,255,255,.6); --gold: #ffb534; --u: min(5vh, 2.8vw); }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: var(--bg); color: #fff; overflow: hidden;
     font-family: "Roboto", "Segoe UI", system-ui, sans-serif; }
   .screen { position: absolute; inset: 0; padding: calc(var(--u) * .8) calc(var(--u) * 1.4); display: flex; flex-direction: column; }
   .hidden { display: none !important; }
   /* Fond discret du jeu (backdrops/<jeu>.png, générés par tool/store_assets/tv_backdrops_test.dart). */
-  #game { background: var(--bg) center / cover no-repeat; z-index: 0; }
+  #game { background: var(--bg); z-index: 0; overflow: hidden; }
+  /* Fond du jeu sur son propre calque : il dérive et respire très lentement (transformations
+     seules, légères pour les Chromecast anciens ; immobile si les animations sont réduites). */
+  .bgl { position: absolute; inset: -3%; z-index: -2; pointer-events: none; background: center / cover no-repeat;
+    animation: drift 70s ease-in-out infinite alternate; will-change: transform; }
+  @keyframes drift { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.04) translate(-1.2%, -.8%); } }
+  /* Lignes qui arrivent (première partie affichée, joueur ajouté). */
+  .row.enter { animation: rowin .55s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes rowin { from { opacity: 0; transform: translateX(calc(var(--u) * -.8)); } to { opacity: 1; transform: none; } }
+  /* Halo qui pulse doucement dans la ligne de celui qui joue (blanc), sinon du meneur (doré) :
+     une ombre intérieure fixe dont seule l'opacité varie. */
+  .row::before { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; }
+  .row.turn::before { box-shadow: inset 0 0 calc(var(--u) * .9) rgba(255,255,255,.45); animation: pulse 2.4s ease-in-out infinite alternate; }
+  .row.lead::before { box-shadow: inset 0 0 calc(var(--u) * .9) rgba(255,181,52,.42); animation: pulse 2.4s ease-in-out infinite alternate; }
+  @keyframes pulse { from { opacity: .25; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    .bgl, .row.enter { animation: none; }
+    .row.turn::before, .row.lead::before { animation: none; opacity: .6; }
+  }
   /* Skull King : la mer ondule lentement en bas de l'écran (transformations seules : légères pour
      les Chromecast anciens). */
   .waves { position: absolute; left: 0; right: 0; bottom: 0; height: 22%; overflow: hidden; z-index: -1; pointer-events: none; }
@@ -63,7 +81,9 @@
   .subtitle { font-size: calc(var(--u) * .6); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .subtitle:empty { display: none; }
   /* Insigne du meneur propre au jeu (badges/<jeu>.png), à la place de la couronne. */
-  .crown img { display: block; height: 1.2em; width: auto; }
+  /* Boîte de taille fixe : l’image arrive après l’ajustement des noms (sinon, une fois chargée, elle
+     poussait le nom, rogné sans « … » : « Joueur 2 » devenait « Joueur » au Scrabble). */
+  .crown img { display: block; height: 1.2em; width: 1.8em; object-fit: contain; }
   .main { flex: 1; display: flex; gap: calc(var(--u) * .8); margin: calc(var(--u) * .5) 0 calc(var(--u) * .4); min-height: 0; }
   .rows { position: relative; flex: 3; min-width: 0; }
   /* Repères (objectif, donneur, cartes) et historique des manches. */
@@ -72,7 +92,7 @@
   .pill { display: flex; align-items: center; gap: calc(var(--u) * .3); background: rgba(255,255,255,.1); border-radius: 999px;
     padding: calc(var(--u) * .2) calc(var(--u) * .55); font-weight: 700; font-size: calc(var(--u) * .7); }
   .pill i { font-style: normal; }
-  .history { flex: 2; min-width: 0; background: rgba(255,255,255,.06); border-radius: calc(var(--u) * .8);
+  .history { flex: 2; min-width: 0; background: var(--panel); border-radius: calc(var(--u) * .8);
     padding: calc(var(--u) * .6); display: flex; flex-direction: column; overflow: hidden; }
   .history h3 { margin: 0 0 calc(var(--u) * .3); color: var(--gold); font-size: calc(var(--u) * .75); }
   .hrow { display: flex; align-items: center; height: calc(var(--u) * 1.15); border-radius: calc(var(--u) * .3); flex: none; }
@@ -88,9 +108,10 @@
   /* Le premier garde le même fond gris que les autres : la couronne le distingue. */
   /* Tour par tour : la ligne de celui qui joue, cerclée de blanc, avec « À jouer ». */
   .row.turn { box-shadow: inset 0 0 0 3px #fff, 0 0 24px rgba(255,255,255,.25); }
-  .row.turn { background: rgba(255,255,255,.14); }
+  .row.turn { background: var(--rowturn); }
   /* Joueur éliminé : ligne estompée et grise, avatar en noir et blanc, nom barré, « Éliminé » à la place du score. */
-  .row.out { opacity: .6; }
+  /* Contenu estompé, fond opaque (le décor ne passe pas au travers). */
+  .row.out > * { opacity: .6; }
   .row.out .avatar { filter: grayscale(1); }
   .row.out .name > span { text-decoration: line-through; text-decoration-thickness: .08em; text-decoration-color: rgba(255,255,255,.7); }
   .outtag { display: inline-flex; align-items: center; gap: .25em; color: #ff6b6b; border: solid #ff6b6b; font-weight: 900; letter-spacing: .06em; white-space: nowrap; }
@@ -262,7 +283,7 @@
   .side.wide { flex: 3.3; }
   .side.wider { flex: 5.4; }
   .side > div.bare { background: none; padding: 0; }
-  .side > div { position: absolute; inset: 0; background: rgba(255,255,255,.06); border-radius: calc(var(--u) * .8);
+  .side > div { position: absolute; inset: 0; background: var(--panel); border-radius: calc(var(--u) * .8);
     padding: calc(var(--u) * .6); display: flex; flex-direction: column; overflow: hidden; transition: opacity .6s; }
   .side h3 { margin: 0 0 calc(var(--u) * .3); color: var(--gold); font-size: calc(var(--u) * .75); }
   .chart { flex: 1; min-height: 0; }
@@ -285,7 +306,7 @@
   .side .pair { flex: 1; min-height: 0; display: flex; gap: calc(var(--u) * .5); }
   .side .pair .bw { flex: 12; min-width: 0; display: flex; flex-direction: column; }
   .side .sub { flex: 9; min-width: 0; min-height: 0; display: flex; flex-direction: column;
-    background: rgba(255,255,255,.06); border-radius: calc(var(--u) * .8); padding: calc(var(--u) * .6); }
+    background: var(--panel); border-radius: calc(var(--u) * .8); padding: calc(var(--u) * .6); }
   .name .misses svg { display: block; }
   /* Pari du Skull King, en pastille dorée sur la ligne du joueur. */
   .kn { flex: none; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 900; line-height: 1;
@@ -364,6 +385,7 @@
   <p id="waiting"></p>
 </div>
 <div class="screen hidden" id="game">
+  <div class="bgl" id="bgl"></div>
   <div class="waves hidden" id="waves"><div class="w1"></div><div class="w2"></div><div class="w3"></div></div>
   <header>
     <div class="badge" id="badge"></div>
@@ -521,12 +543,17 @@
     if (/^\w+$/.test(data.icon || '')) badge.innerHTML = '<img src="icons/' + data.icon + '.png" alt="">';
     else badge.textContent = data.initial || '';
     badge.style.color = data.color || '#0b3a6e';
-    $('game').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + data.pattern + '.png)' : 'none';
+    $('bgl').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + data.pattern + '.png)' : 'none';
     // Habillage du jeu : fond de nuit à sa couleur (sous l'image), lignes teintées de sa couleur claire.
     const night = data.skin && /^#[0-9a-f]{6}$/i.test(data.skin.night || '') ? data.skin.night : '';
     const glow = data.skin && /^#[0-9a-f]{6}$/i.test(data.skin.glow || '') ? data.skin.glow : '';
     $('game').style.backgroundColor = night;
-    $('game').style.setProperty('--row', glow ? glow + '14' : '');
+    // Lignes et panneaux presque opaques (le décor ne se voit pas au travers) : la couleur de nuit
+    // du jeu éclaircie d'un peu de sa couleur claire, sinon un bleu nuit (comme `_fill` de TvBoard).
+    const fill = (lift) => rgba(night && glow ? mix(night, glow, 0.14 + lift) : mix('#0e1726', '#ffffff', 0.08 + lift), 0.95);
+    $('game').style.setProperty('--row', fill(0));
+    $('game').style.setProperty('--rowturn', fill(0.12));
+    $('game').style.setProperty('--panel', fill(0));
     const skinBadge = data.skin && data.skin.badge === true && /^\w+$/.test(data.pattern || '')
       ? '<img src="badges/' + data.pattern + '.png" alt="">' : '';
     $('waves').classList.toggle('hidden', data.pattern !== 'skullKing');
@@ -594,16 +621,18 @@
     const distinct = new Set(known).size >= 2;
     const dBest = distinct ? (data.low ? Math.min(...known) : Math.max(...known)) : null;
     const dWorst = distinct ? (data.low ? Math.max(...known) : Math.min(...known)) : null;
+    const anyTurn = players.some((p) => p.turn);
     players.forEach((p, pos) => {
       seen.add(p.i);
       let row = rows.get(p.i);
       if (!row) {
         const el = document.createElement('div');
-        el.className = 'row';
+        el.className = 'row enter';
+        el.addEventListener('animationend', (e) => { if (e.animationName === 'rowin') el.classList.remove('enter'); });
         // Pari du Skull King juste après l'avatar, de largeur fixe : les paris restent alignés.
         el.innerHTML = '<div class="rank"></div><div class="avatar"></div><div class="kn"></div><div class="bid"></div>' +
           '<div class="name"><span></span><i class="misses"></i><small></small><i class="bar hidden"><i></i></i></div>' +
-          '<div class="co"></div><div class="crown">♛</div><div class="delta"></div><div class="score">0</div>';
+          '<div class="co"></div><div class="crown"><img src="badges/trophy.png" alt=""></div><div class="delta"></div><div class="score">0</div>';
         el.style.top = (pos % perColumn) * rowH + 'px';
         rowsEl.appendChild(el);
         row = { el, score: 0 };
@@ -617,12 +646,14 @@
       });
       el.classList.toggle('leader', !!p.leader);
       el.classList.toggle('turn', !!p.turn);
+      // Halo du meneur, seulement s'il n'y a pas de « tour » (sinon c'est celui qui joue).
+      el.classList.toggle('lead', !anyTurn && !!p.leader && !p.out);
       el.classList.toggle('out', !!p.out);
       const [rank, avatar, kn, bid, name, co, crown, delta, score] = el.children;
       // Killer : son numéro, en blanc sur sa couleur (la même que sur la cible).
       const hasNumber = typeof p.killerNumber === 'number';
       // La carte prend la couleur du joueur, celle de son numéro sur la cible.
-      el.style.background = p.out ? 'rgba(255,255,255,.04)' : p.killerColor ? mix(p.killerColor, '#0e1726', p.turn ? 0.45 : 0.6) : '';
+      el.style.background = p.out ? '' : p.killerColor ? mix(p.killerColor, '#0e1726', p.turn ? 0.45 : 0.6) : '';
       const shield = p.shield === true;
       if (hasNumber && shield) {
         const sh = h * 0.58, sw = sh * (p.killerNumber >= 10 ? 1.08 : 0.86), cc = sw * 0.18;
@@ -679,7 +710,7 @@
       Object.assign(co.style, { fontSize: h * 0.2 + 'px', padding: h * 0.05 + 'px ' + h * 0.16 + 'px', marginRight: h * 0.2 + 'px' });
       if (co.firstChild) co.firstChild.style.fontSize = h * 0.13 + 'px';
       Object.assign(crown.style, { fontSize: h * 0.38 + 'px', margin: '0 ' + h * 0.15 + 'px' });
-      if (crown.dataset.badge !== skinBadge) { crown.dataset.badge = skinBadge; crown.innerHTML = skinBadge || '♛'; }
+      if (crown.dataset.badge !== skinBadge) { crown.dataset.badge = skinBadge; crown.innerHTML = skinBadge || '<img src="badges/trophy.png" alt="">'; }
       // Killer : pas de place gardée pour la couronne en cours de partie (le nom en profite).
       crown.style.display = Array.isArray(p.lives) && !p.leader ? 'none' : '';
       delta.textContent = p.delta || '';
@@ -809,9 +840,12 @@
       return out;
     }
     if (members.length > 1) return members;
+    // Jamais un morceau de moins de 3 lettres ni un nombre seul : « Joueur 2 » reste entier.
+    const keep = (part) => part.trim().length >= 3 && !/^\d+$/.test(part.trim());
     let cut = -1;
     for (let k = 1; k < name.length - 1; k++) {
-      if ((name[k] === ' ' || name[k] === '-') && (cut < 0 || Math.abs(k - name.length / 2) < Math.abs(cut - name.length / 2))) cut = k;
+      if ((name[k] === ' ' || name[k] === '-') && keep(name.slice(0, k)) && keep(name.slice(k + 1)) &&
+        (cut < 0 || Math.abs(k - name.length / 2) < Math.abs(cut - name.length / 2))) cut = k;
     }
     if (cut < 0) return [name];
     return name[cut] === '-' ? [name.slice(0, cut + 1), name.slice(cut + 1)] : [name.slice(0, cut), name.slice(cut + 1)];
@@ -824,6 +858,12 @@
     const x = hex(a), y = hex(b);
     if (!x || !y) return a;
     return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join('');
+  }
+
+  // « #rrggbb » avec une opacité : « rgba(…) ».
+  function rgba(c, a) {
+    if (!/^#[0-9a-f]{6}$/i.test(c)) return c;
+    return 'rgba(' + [1, 3, 5].map((i) => parseInt(c.substr(i, 2), 16)).join(',') + ',' + a + ')';
   }
 
   // Clarté d'une couleur « #rrggbb », de 0 (noir) à 1 (blanc).
@@ -923,11 +963,32 @@
       const best = h.low ? Math.min(...known) : Math.max(...known), worst = h.low ? Math.max(...known) : Math.min(...known);
       return (s) => num(s) === best ? 'up' : num(s) === worst ? 'down' : '';
     };
+    // Time's Up : le nom de chaque manche à la place de son numéro (colonne plus large), la manche
+    // en cours mise en avant (sinon la dernière), des lignes plus hautes.
+    const labels = h.labels === true;
+    const all = h.rows || [];
+    const current = typeof h.current === 'number' ? h.current : all.length - 1;
     el.innerHTML = '<h3>' + esc(h.title) + '</h3>' +
       '<div class="hrow hhead"><span></span>' + players.map((p) => '<span>' + avatarHtml(p, u * 1.1) + '</span>').join('') + '</div>' +
-      (h.rows || []).map((r, k, all) => '<div class="hrow' + (k === all.length - 1 ? ' last' : '') + '"><span>' + esc(r.n) + '</span>' +
+      all.map((r, k) => '<div class="hrow' + (k === current ? ' last' : '') + '"><span>' + esc(r.n) + '</span>' +
         (r.scores || []).map((s, k, all) => '<span class="' + tint(all)(s) + '">' + esc(s) + '</span>').join('') + '</div>').join('');
     el.querySelectorAll('.hhead > span > *').forEach((a) => { a.style.margin = '0 auto'; });
+    if (labels) {
+      const head = el.querySelector('h3').offsetHeight + el.querySelector('.hhead').offsetHeight;
+      const free = el.clientHeight - parseFloat(getComputedStyle(el).paddingTop) * 2 - head - u * 0.5;
+      const rowH = Math.max(u * 1.15, Math.min(u * 2.2, free / Math.max(1, all.length)));
+      el.querySelectorAll('.hrow').forEach((r) => {
+        const first = r.firstChild;
+        Object.assign(first.style, { width: u * 4.4 + 'px', textAlign: 'left', padding: '0 ' + u * 0.3 + 'px' });
+        if (r.classList.contains('hhead')) return;
+        r.style.height = rowH + 'px';
+        [...r.children].forEach((c) => { c.style.fontSize = rowH * 0.54 + 'px'; });
+        Object.assign(first.style, { fontSize: rowH * 0.46 + 'px', fontWeight: 800, color: r.classList.contains('last') ? '#fff' : 'rgba(255,255,255,.7)' });
+        // Nom de manche trop long : il rétrécit au lieu d'être coupé.
+        let fs = rowH * 0.46;
+        for (let g = 0; g < 20 && first.scrollWidth > first.clientWidth + 1; g++) { fs *= 0.93; first.style.fontSize = fs + 'px'; }
+      });
+    }
     // Ce qui dépasse : on retire les manches les plus anciennes.
     const data = el.querySelectorAll('.hrow:not(.hhead)');
     for (let k = 0; el.scrollHeight > el.clientHeight + 1 && k < data.length - 1; k++) data[k].remove();
@@ -944,16 +1005,18 @@
     const grid = el.querySelector('.sheet');
     const style = getComputedStyle(el);
     const inner = el.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom) - el.querySelector('h3').offsetHeight - u * 0.3;
-    const rowH = Math.max(0, Math.min(u * 1.35, inner / (rows.length + 2.2)));
-    const f = rowH * 0.5;
+    // Toute la hauteur du panneau, lignes réparties dessus, catégories et chiffres aussi grands que
+    // possible (lus de loin).
+    const rowH = Math.max(0, Math.min(u * 2.6, inner / (rows.length + 2.05)));
+    const f = rowH * 0.6;
     const labelW = players.length <= 2 ? 40 : players.length <= 4 ? 32 : 26;
     const num = (s) => { const n = parseInt(String(s).replace('−', '-'), 10); return isNaN(n) ? null : n; };
     grid.style.gridTemplateColumns = labelW + '% repeat(' + players.length + ', minmax(0, 1fr))';
-    grid.style.gridTemplateRows = rowH * 1.2 + 'px repeat(' + (rows.length + 1) + ', ' + rowH + 'px)';
+    grid.style.gridTemplateRows = rowH * 1.05 + 'px repeat(' + (rows.length + 1) + ', ' + rowH + 'px)';
     grid.style.fontSize = f + 'px';
     const label = (text, color, cls) => '<span class="lab' + (cls || '') + '"><i style="background:' + (color || 'rgba(255,255,255,.24)') +
       '"></i><b>' + esc(text) + '</b></span>';
-    grid.innerHTML = '<span></span>' + players.map((p) => '<span class="hd">' + avatarHtml(p, rowH * 0.95) + '</span>').join('') +
+    grid.innerHTML = '<span></span>' + players.map((p) => '<span class="hd">' + avatarHtml(p, Math.min(rowH * 0.95, u * 1.9)) + '</span>').join('') +
       rows.map((r, j) => {
         const cells = r.cells || [];
         const details = r.details || [];
@@ -1714,7 +1777,7 @@
   if (/[?&]demo=molkky\b/.test(location.search)) {
     show({
       kind: 'game', title: 'Mölkky au parc', subtitle: 'Mölkky · Tour 4', color: '#16a34a', initial: 'M', pattern: 'molkky',
-      footer: 'Compté avec Scoroo', dealerLabel: 'Donne', banner: null,
+      footer: 'Rangez le stylo, sortez Scoroo', dealerLabel: 'Donne', banner: null,
       info: [{ icon: 'turn', text: 'Au tour de Sam' }, { icon: 'target', text: 'Objectif 50 pts' }],
       players: [
         { i: 1, name: 'Léa', initial: 'L', color: '#e11d48', score: 38, rank: '1er', leader: true, misses: 0, delta: '+9' },
@@ -1728,7 +1791,7 @@
   if (/[?&]demo\b/.test(location.search) || !window.cast || !cast.framework) {
     show({
       kind: 'game', title: 'Soirée tarot', subtitle: 'Tarot · Manche 6', color: '#7c3aed', initial: 'T', pattern: 'tarot',
-      footer: 'Compté avec Scoroo', dealerLabel: 'Donne', banner: null,
+      footer: 'Rangez le stylo, sortez Scoroo', dealerLabel: 'Donne', banner: null,
       info: [{ icon: 'dealer', text: 'Arthur distribue' }],
       history: {
         title: 'Donnes',
