@@ -1374,7 +1374,7 @@
     const ctx = canvas.getContext('2d');
     const w = canvas.width = canvas.clientWidth, h = canvas.height = canvas.clientHeight;
     const colors = ['#ffb534', '#ff6b6b', '#7ee2a8', '#6cb4ff', '#c18bff', '#ffffff'];
-    const bits = Array.from({ length: 90 }, (_, k) => ({ x: Math.random() * w, delay: Math.random() * 0.35, speed: 0.8 + Math.random() * 0.7,
+    const bits = Array.from({ length: kind === 'tiles' ? 55 : 90 }, (_, k) => ({ x: Math.random() * w, delay: Math.random() * 0.35, speed: 0.8 + Math.random() * 0.7,
       size: 5 + Math.random() * 6, color: kind && skin.colors && skin.colors.length ? skin.colors[k % skin.colors.length] : colors[k % colors.length], k }));
     const start = performance.now();
     const frame = (now) => {
@@ -1412,6 +1412,22 @@
     requestAnimationFrame(frame);
   }
 
+  const tileSprites = {};
+  function tileSprite(letter, s) {
+    const size = Math.ceil(s * 2);
+    const key = letter + size;
+    if (tileSprites[key]) return tileSprites[key];
+    const c = document.createElement('canvas');
+    c.width = c.height = size;
+    const g = c.getContext('2d');
+    const r = size * 0.13, a = size * 0.05, b = size * 0.95;
+    g.beginPath(); g.moveTo(a + r, a); g.arcTo(b, a, b, b, r); g.arcTo(b, b, a, b, r); g.arcTo(a, b, a, a, r); g.arcTo(a, a, b, a, r); g.closePath();
+    g.fillStyle = '#f3dfb3'; g.fill(); g.lineWidth = size * 0.04; g.strokeStyle = '#c9a66b'; g.stroke();
+    g.fillStyle = '#2a2116'; g.font = '900 ' + (size * 0.56) + 'px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText(letter, size / 2, size * 0.53);
+    return tileSprites[key] = c;
+  }
+
   // Formes des confettis des habillages (mêmes dessins que paintSkinConfetti de l'appli), centrées
   // sur l'origine, de taille [s].
   function drawBit(ctx, kind, s, spin, color, k) {
@@ -1446,8 +1462,9 @@
         spots.forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x * q, y * q, d * 0.09, 0, 7); ctx.fill(); }); break; }
       case 'hexes': { const pts = []; for (let i = 0; i < 6; i++) { const a = -Math.PI / 2 + i * Math.PI / 3; pts.push([Math.cos(a) * s * 0.5, Math.sin(a) * s * 0.5]); } path(pts); ctx.fill(); break; }
       case 'leaves': if (k % 3 === 0) coin(s * 0.38); else leaf(s); break;
-      case 'tiles': rrect(s * 0.9, s * 0.9, s * 0.13); ctx.fillStyle = '#f3dfb3'; ctx.fill(); ctx.fillStyle = '#2a2116';
-        ctx.font = '900 ' + (s * 0.56) + 'px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String.fromCharCode(65 + k * 7 % 26), 0, s * 0.03); break;
+      // Lettre en bois dessinée une fois sur une petite image, puis recopiée : écrire du texte à
+      // chaque image saccadait les Chromecast.
+      case 'tiles': { const img = tileSprite(String.fromCharCode(65 + k * 7 % 26), s); ctx.drawImage(img, -s / 2, -s / 2, s, s); break; }
       case 'petals': if (k % 3 === 0) { ctx.fillRect(-s * 0.44, -s * 0.55, s * 0.88, s * 0.9); } else { ctx.fillStyle = k % 2 ? '#facc15' : '#f97316'; leaf(s * 0.8); } break;
       case 'bulls': ctx.beginPath(); ctx.ellipse(0, s * 0.08, s * 0.26, s * 0.32, 0, 0, 7); ctx.fill();
         ctx.lineWidth = s * 0.12; ctx.strokeStyle = color; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-s * 0.2, -s * 0.16);
