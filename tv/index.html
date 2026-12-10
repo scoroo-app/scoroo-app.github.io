@@ -531,12 +531,13 @@
       ? '<img src="badges/' + data.pattern + '.png" alt="">' : '';
     $('waves').classList.toggle('hidden', data.pattern !== 'skullKing');
     $('title').textContent = data.title || '';
-    shrinkTitle($('title'));
     $('subtitle').textContent = data.subtitle || '';
     $('footer').textContent = data.footer || '';
     // Le podium affiche déjà le vainqueur en grand.
     $('banner').textContent = data.podium ? '' : data.banner || '';
     renderHeader(data);
+    // Après l'en-tête (minuteur, chrono, QR code), qui prend sa place.
+    shrinkTitle($('title'));
     renderInfo(data.podium ? [] : data.info || []);
     renderEvent(data);
     const finale = $('finale');
@@ -784,11 +785,17 @@
       esc(i.text) + '</span>').join('');
   }
 
-  // Titre trop long pour l'en-tête : il rétrécit (jusqu'à 65 %) avant d'être coupé.
+  // Titre trop long pour l'en-tête : il rétrécit tant qu'il reste lisible de loin (2,2 % de la
+  // hauteur de l'écran au plus petit), puis seulement il est coupé par « … ».
   function shrinkTitle(el) {
     el.style.fontSize = '';
     const size = parseFloat(getComputedStyle(el).fontSize);
-    for (let k = 1; k > 0.65 && el.scrollWidth > el.clientWidth + 1; ) { k -= 0.05; el.style.fontSize = size * k + 'px'; }
+    const min = Math.min(size, window.innerHeight * 0.022);
+    let px = size;
+    while (px > min && el.scrollWidth > el.clientWidth + 1) {
+      px = Math.max(min, px * 0.95);
+      el.style.fontSize = px + 'px';
+    }
   }
 
   // Lignes possibles d'un nom trop long : un joueur par ligne pour une équipe (« A & B & C »,
@@ -1424,9 +1431,10 @@
   // Grand tournoi : une carte par table, puis les prochains matchs et le classement.
   function renderCup(data) {
     $('cup-title').textContent = data.title || '';
-    shrinkTitle($('cup-title'));
     $('cup-subtitle').textContent = data.subtitle || '';
     fillJoin($('cup-join'), data.join);
+    // Après le QR code, qui prend sa place dans l'en-tête.
+    shrinkTitle($('cup-title'));
     const banner = $('cup-banner');
     banner.textContent = data.banner ? '🏆 ' + data.banner : '';
     banner.classList.toggle('hidden', !data.banner);
