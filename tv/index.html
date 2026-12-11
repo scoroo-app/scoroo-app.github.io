@@ -537,7 +537,24 @@
 
   // Une partie secondaire de l'écran qui plante (en-tête, pastilles, carte de la manche, panneau)
   // ne doit jamais empêcher les lignes des joueurs d'être mises à jour.
-  function safe(f) { try { f(); } catch (e) { console.error(e); } }
+  function safe(f) { try { f(); } catch (e) { console.error(e); report(e); } }
+  // Diagnostic temporaire (11/12/2026) : sur un vrai Chromecast, la dernière erreur s'écrit en petit
+  // en bas de l'écran, avec le nombre de messages reçus (télé figée chez un utilisateur, pas reproduite).
+  let received = 0;
+  let lastError = '';
+  function report(e) {
+    if (!document.documentElement.classList.contains('lite')) return;
+    let el = document.getElementById('diag');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'diag';
+      el.style.cssText = 'position:fixed;left:8px;bottom:6px;z-index:99;font:14px sans-serif;color:#ff8a80;background:rgba(0,0,0,.6);padding:2px 6px;max-width:90vw';
+      document.body.appendChild(el);
+    }
+    if (e) lastError = String(e.message || e).slice(0, 120) + (e.stack ? ' @ ' + String(e.stack).split('\n')[1] : '');
+    el.textContent = 'v1 · ' + received + ' msg · ' + (lastError || 'ok');
+  }
+  window.addEventListener('error', (ev) => report(ev.error || { message: ev.message + ' (' + ev.lineno + ':' + ev.colno + ')' }));
 
   function render(data) {
     if (!data || typeof data !== 'object') return;
@@ -1782,7 +1799,8 @@
         render(last);
       }
     } else if (data && data.kind) {
-      show(data);
+      received++;
+      try { show(data); report(null); } catch (e) { report(e); throw e; }
     }
   };
   window.addEventListener('resize', () => render(last));
