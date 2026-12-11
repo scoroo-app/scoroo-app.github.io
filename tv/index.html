@@ -49,6 +49,11 @@
   .waves .w3 { height: 45%; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50 Q100 15 200 50 T400 50 T600 50 T800 50 V100 H0Z' fill='%236cb4ff' fill-opacity='0.08'/%3E%3C/svg%3E"); animation-duration: 12s; }
   @keyframes sail { from { transform: translateX(0); } to { transform: translateX(-50%); } }
   @media (prefers-reduced-motion: reduce) { .waves div { animation: none; } }
+  /* Sur un vrai Chromecast (classe lite) : aucune animation continue. Fond qui dérive, vagues et halos
+     qui pulsent gardaient de grands calques animés en permanence : sur les boîtiers peu puissants,
+     l'écran se figeait (scores et paris plus mis à jour) alors que les messages arrivaient. */
+  .lite .bgl, .lite .waves div { animation: none; will-change: auto; }
+  .lite .row.turn::before, .lite .row.lead::before { animation: none; opacity: .6; }
   /* Skull King : la manche annoncée sur un parchemin roulé, avec l'éventail des cartes. */
   .event.pirate { background: linear-gradient(135deg, #fbf1d6, #f1dfb4) !important; color: #5a3a1e; border: none; border-radius: 0;
     border-left: calc(var(--u) * .06) solid rgba(139,90,43,.35); border-right: calc(var(--u) * .06) solid rgba(139,90,43,.35);
@@ -530,6 +535,10 @@
   let eventTimer = null;
   let finaleFor = null;
 
+  // Une partie secondaire de l'écran qui plante (en-tête, pastilles, carte de la manche, panneau)
+  // ne doit jamais empêcher les lignes des joueurs d'être mises à jour.
+  function safe(f) { try { f(); } catch (e) { console.error(e); } }
+
   function render(data) {
     if (!data || typeof data !== 'object') return;
     const game = data.kind === 'game';
@@ -566,11 +575,11 @@
     $('footer').textContent = data.footer || '';
     // Le podium affiche déjà le vainqueur en grand.
     $('banner').textContent = data.podium ? '' : data.banner || '';
-    renderHeader(data);
+    safe(() => renderHeader(data));
     // Après l'en-tête (minuteur, chrono, QR code), qui prend sa place.
-    shrinkTitle($('title'));
-    renderInfo(data.podium ? [] : data.info || []);
-    renderEvent(data);
+    safe(() => shrinkTitle($('title')));
+    safe(() => renderInfo(data.podium ? [] : data.info || []));
+    safe(() => renderEvent(data));
     const finale = $('finale');
     finale.classList.toggle('hidden', !data.podium);
     rowsEl.classList.toggle('hidden', !!data.podium);
@@ -591,7 +600,7 @@
     // fléchettes, la cible reste : le classement n'affiche alors que 6 joueurs, qui défilent avec
     // celui qui lance.
     // Feuille : à côté jusqu'à 8 joueurs (au-delà, ses colonnes seraient illisibles de loin).
-    renderSide(everyone.length <= 6 || data.dartboard || (data.sheet && everyone.length <= 8) ? data : null);
+    safe(() => renderSide(everyone.length <= 6 || data.dartboard || (data.sheet && everyone.length <= 8) ? data : null));
     const sideOn = !$('side').classList.contains('hidden');
     const players = data.dartboard && sideOn && everyone.length > 6 ? windowPlayers(everyone, 6) : everyone;
 
@@ -1851,6 +1860,7 @@
     return;
   }
 
+  document.documentElement.classList.add('lite');
   const context = cast.framework.CastReceiverContext.getInstance();
   context.addCustomMessageListener(NS, (event) => receive(event.data));
   // Chaque téléphone qui se relie (et le premier, dès que la page est prête) reçoit « hello » :
