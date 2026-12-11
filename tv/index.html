@@ -20,10 +20,13 @@
 <style>
   html, body { margin: 0; height: 100%; background: #0e1726; overflow: hidden; }
   iframe { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0; }
+  #diag { position: fixed; right: 8px; bottom: 6px; z-index: 9; font: 14px sans-serif; color: #9be7ff;
+    background: rgba(0,0,0,.6); padding: 2px 6px; }
 </style>
 </head>
 <body>
 <iframe id="frame" title="Scoroo TV"></iframe>
+<div id="diag" hidden></div>
 <script>
 (function () {
   const NS = 'urn:x-cast:com.scoroo.tv';
@@ -36,6 +39,18 @@
   let current = null;
   let ready = false;
   let last = null;
+  // Compteurs du diagnostic : depuis le chargement de cette page.
+  const started = Date.now();
+  const stats = { boards: 0, photos: 0, loads: 0, senders: 0, version: '-', at: 0 };
+  if (DIAG) {
+    const el = document.getElementById('diag');
+    el.hidden = false;
+    setInterval(() => {
+      const ago = stats.at ? Math.round((Date.now() - stats.at) / 1000) + ' s' : '-';
+      el.textContent = 'tv · ' + Math.round((Date.now() - started) / 1000) + ' s · ' + stats.boards + ' tableaux · ' + stats.photos +
+        ' photos · ' + stats.loads + ' chargements · ' + stats.senders + ' tél. · v ' + stats.version + ' → ' + current + ' · dernier ' + ago;
+    }, 1000);
+  }
 
   const dirFor = (v) => (!v ? 'v/' + LEGACY + '/' : FROZEN.indexOf(v) >= 0 ? 'v/' + v + '/' : 'app/');
   const post = (message) => { if (ready && frame.contentWindow) frame.contentWindow.postMessage(message, '*'); };
@@ -43,6 +58,7 @@
     if (dir === current) return;
     current = dir;
     ready = false;
+    stats.loads++;
     frame.src = dir + 'index.html' + (DIAG ? '?diag' : '');
   }
   // La page de dessin prévient quand elle est prête : photos puis dernier tableau.
@@ -55,12 +71,16 @@
   function receive(data) {
     if (!data || typeof data !== 'object') return;
     if (data.type === 'photo') {
+      stats.photos++;
       if (typeof data.key === 'string') photos[data.key] = data;
       post(data);
       return;
     }
     if (!data.kind) return;
     last = data;
+    stats.boards++;
+    stats.at = Date.now();
+    stats.version = typeof data.v === 'string' ? data.v : 'aucune';
     const dir = dirFor(typeof data.v === 'string' ? data.v : '');
     if (dir !== current) load(dir); // le tableau partira quand la page sera prête
     else post(data);
@@ -75,7 +95,9 @@
   context.addCustomMessageListener(NS, (event) => receive(event.data));
   // Chaque téléphone qui se relie (et le premier, dès que la page est prête) reçoit « hello » :
   // il renvoie alors le tableau des scores, même si ses premiers envois sont arrivés trop tôt.
+  context.addEventListener(cast.framework.system.EventType.SENDER_DISCONNECTED, () => { stats.senders--; });
   context.addEventListener(cast.framework.system.EventType.SENDER_CONNECTED, (event) => {
+    stats.senders++;
     try { context.sendCustomMessage(NS, event.senderId, { type: 'hello' }); } catch (e) { /* téléphone déjà parti */ }
   });
   const options = new cast.framework.CastReceiverOptions();
