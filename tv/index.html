@@ -8,9 +8,10 @@
   Page réceptrice du Chromecast (mode TV de Scoroo), enregistrée dans la Google Cast Developer
   Console comme « Custom Receiver » (https://scoroo.app/tv/). Elle ne dessine rien elle-même : elle
   reçoit les messages de l'appli sur le canal urn:x-cast:com.scoroo.tv et les passe, dans un cadre, à
-  la page de dessin de la version de l'appli qui les envoie (champ « v » de chaque message) :
+  la page de dessin de la version de l'appli qui les envoie (champ « app » de chaque tableau ; « v »
+  est la version du format) :
     - tv/v/<version>/ si cette version a sa page figée (FROZEN) ;
-    - tv/v/<LEGACY>/ sans « v » (1.3.0 et avant) ;
+    - tv/v/<LEGACY>/ sans « app » (1.3.x et avant) ;
     - tv/app/ sinon (la plus récente, celle qu'on modifie).
   À chaque version publiée : copier tv/app/ en tv/v/<version>/ (balise base « ../../ ») et l'ajouter à FROZEN.
   Cette page doit rester minimale et ne changer que pour ça : toutes les versions passent par elle.
@@ -80,8 +81,9 @@
     last = data;
     stats.boards++;
     stats.at = Date.now();
-    stats.version = typeof data.v === 'string' ? data.v : 'aucune';
-    const dir = dirFor(typeof data.v === 'string' ? data.v : '');
+    const app = typeof data.app === 'string' ? data.app : '';
+    stats.version = app || 'aucune';
+    const dir = dirFor(app);
     if (dir !== current) load(dir); // le tableau partira quand la page sera prête
     else post(data);
   }
