@@ -234,6 +234,17 @@
   /* Fin du tournoi : podium et classement général. */
   .cup-final { flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: calc(var(--u) * .6); }
   .cup-final h2 { margin: 0; text-align: center; color: var(--gold); font-size: calc(var(--u) * 1.1); }
+  .cup-final.table h2 { white-space: nowrap; }
+  .ftab { flex: 1; min-height: 0; display: flex; overflow: hidden; }
+  .ftab > div { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .ftab .fl { display: grid; align-items: center; flex: none; }
+  .ftab .fl span { white-space: nowrap; overflow: hidden; }
+  .ftab .fl.h { color: rgba(255,255,255,.55); font-weight: 800; }
+  .ftab .r { text-align: right; }
+  .ftab .rk { font-weight: 900; }
+  .ftab .nm { font-weight: 700; }
+  .ftab .w { font-weight: 900; }
+  .ftab .st { color: rgba(255,255,255,.7); font-weight: 700; }
   .cup-final .step .who { white-space: normal; text-align: center; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
   .podium { flex: 3; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(var(--u) * .3);
     align-items: end; padding: 0 calc(var(--u) * 3); min-height: 0; }
@@ -1553,6 +1564,75 @@
   }
 
   // Grand tournoi : une carte par table, puis les prochains matchs et le classement.
+  // Fin du tournoi (11/12/2026) : le podium puis le classement de tout le monde en tableau (sur
+  // plusieurs pages s'il ne tient pas), en alternance toutes les `every` secondes (`final.board`) ;
+  // `final.view` fige une vue (revue : 0 le podium, 1 la première page…).
+  let finale = { id: null, tick: 0, timer: null };
+  function finaleRotate(data) {
+    const fin = data.final;
+    const board = fin && fin.board;
+    const stop = () => { if (finale.timer) clearInterval(finale.timer); finale = { id: null, tick: 0, timer: null }; };
+    if (!board || typeof fin.view === 'number') { stop(); return; }
+    if (finale.id === data.id && finale.timer) return;
+    stop();
+    finale.id = data.id;
+    finale.timer = setInterval(() => {
+      if (!last || last.kind !== 'cup' || !last.final || !last.final.board) { stop(); return; }
+      finale.tick++;
+      renderCup(last);
+    }, Math.max(3, board.every || 10) * 1000);
+  }
+
+  // Classement final en tableau : rang (médailles pour les trois premiers), équipe, tour atteint,
+  // victoires, départage ; une ou deux colonnes, lignes lisibles de loin, des pages plutôt que des
+  // lignes trop petites. Rend le nombre de pages.
+  function finaleTable(el, board, page) {
+    const u = Math.min(window.innerHeight * 0.05, window.innerWidth * 0.028);
+    const rows = board.rows || [];
+    const titleH = u * 1.7, headH = u * 1.0;
+    const width = el.clientWidth || window.innerWidth * 0.95;
+    const avail = Math.max(u, (el.clientHeight || window.innerHeight * 0.75) - titleH - headH);
+    const minH = u * 0.95, maxH = u * 1.6;
+    const n = Math.max(1, rows.length);
+    const columns = n * minH > avail && width > u * 24 ? 2 : 1;
+    const rowH = Math.max(minH, Math.min(maxH, avail / Math.ceil(n / columns)));
+    const perCol = Math.max(1, Math.floor(avail / rowH + 0.05));
+    const perPage = perCol * columns;
+    const pages = Math.max(1, Math.ceil(n / perPage));
+    const p = ((page % pages) + pages) % pages;
+    const shown = rows.slice(p * perPage, (p + 1) * perPage);
+    const f = rowH * 0.56;
+    const stage = board.stage;
+    const medals = ['#ffb534', '#c9d1db', '#e0a070'];
+    const grid = 'grid-template-columns:' + f * 2 + 'px minmax(0,1fr) ' + (stage ? f * 6.5 + 'px ' : '') + f * 1.8 + 'px ' + f * 2.8 + 'px;';
+    const names = (list, color) => list.map((m, k) => '<span' + (k % 2 ? ' style="color:' + mix(/^#[0-9a-f]{6}$/i.test(color || '') ? color : '#888888', '#ffffff', 0.5) + '"' : '') +
+      '>' + esc(m) + '</span>').join('');
+    const teamLine = (t) => '<span class="tline"><i style="background:' + ((t && t.color) || '#888') + '"></i>' +
+      names(t && t.name ? [t.name] : ((t && t.members) || [(t && t.label) || '']), t && t.color) + '</span>';
+    const head = '<div class="fl h" style="' + grid + 'height:' + headH + 'px;font-size:' + u * 0.55 + 'px"><span></span><span></span>' +
+      (stage ? '<span class="r">' + esc(stage) + '</span>' : '') + '<span class="r">' + esc(board.wins) + '</span><span class="r">' + esc(board.value) + '</span></div>';
+    const line = (r, k) => '<div class="fl" style="' + grid + 'height:' + rowH + 'px;font-size:' + f + 'px;padding:0 ' + f * 0.3 + 'px;border-radius:' + f * 0.3 +
+      'px;background:rgba(255,255,255,' + (k % 2 ? 0.03 : 0.07) + ')"><span class="rk" style="color:' + (r.rank >= 1 && r.rank <= 3 ? medals[r.rank - 1] : 'var(--gold)') + '">' +
+      esc(r.rank) + '</span><span class="nm"' + (r.rank <= 3 ? ' style="font-weight:800"' : '') + '>' + teamLine(r) + '</span>' +
+      (stage ? '<span class="r st" style="font-size:' + f * 0.8 + 'px">' + esc(r.stage) + '</span>' : '') +
+      '<span class="r w">' + esc(r.wins) + '</span><span class="r st" style="font-size:' + f * 0.9 + 'px">' + esc(r.value) + '</span></div>';
+    let html = '<h2 style="height:' + titleH + 'px;line-height:' + titleH + 'px;font-size:' + u + 'px">' + esc(board.title) +
+      (pages > 1 ? ' &nbsp;·&nbsp; ' + (p + 1) + ' / ' + pages : '') + '</h2><div class="ftab" style="gap:' + u * 0.9 + 'px">';
+    for (let c = 0; c < columns; c++) {
+      html += '<div>' + head + shown.slice(c * perCol, (c + 1) * perCol).map((r, k) => line(r, c * perCol + k)).join('') + '</div>';
+    }
+    el.innerHTML = html + '</div>';
+    // Noms trop longs : ils rétrécissent au lieu d'être coupés.
+    el.querySelectorAll('.nm, .st').forEach((cell) => {
+      let size = parseFloat(getComputedStyle(cell).fontSize);
+      for (let guard = 0; guard < 30 && size > 5 && cell.scrollWidth > cell.clientWidth + 1; guard++) {
+        size *= 0.92;
+        cell.style.fontSize = size + 'px';
+      }
+    });
+    return pages;
+  }
+
   function renderCup(data) {
     $('cup-title').textContent = data.title || '';
     $('cup-subtitle').textContent = data.subtitle || '';
@@ -1567,15 +1647,33 @@
     $('cup-body').classList.toggle('hidden', !!fin);
     if (fin) {
       banner.classList.add('hidden');
-      const rows = fin.rows || [];
+      finaleRotate(data);
+      const board = fin.board;
+      const finalEl = $('cup-final');
+      if (board) {
+        // Vue 0 : le podium seul ; ensuite une vue par page du tableau.
+        const tick = typeof fin.view === 'number' ? fin.view : finale.tick;
+        finalEl.classList.remove('table');
+        if (tick > 0) {
+          finalEl.classList.add('table');
+          const pages = finaleTable(finalEl, board, tick - 1);
+          if (tick - 1 < pages || typeof fin.view === 'number') return;
+          // Toutes les pages vues : retour au podium.
+          finale.tick = 0;
+          finalEl.classList.remove('table');
+        }
+      }
+      const rows = board ? (fin.rows || []).slice(0, 3) : fin.rows || [];
       const colors = ['#ffb534', '#a7b1be', '#cd8b5a'];
-      const heights = ['calc(var(--u) * 4.4)', 'calc(var(--u) * 3.2)', 'calc(var(--u) * 2.3)'];
+      // Podium seul (le tableau suit) : des marches plus hautes.
+      const heights = board ? ['calc(var(--u) * 6.6)', 'calc(var(--u) * 4.8)', 'calc(var(--u) * 3.4)'] :
+        ['calc(var(--u) * 4.4)', 'calc(var(--u) * 3.2)', 'calc(var(--u) * 2.3)'];
       const step = (i) => rows[i] ? '<div class="step"><div class="who">' + (i === 0 ? '🏆 ' : '') + esc(rows[i].name) + '</div>' +
         '<div class="what">' + esc(rows[i].detail) + '</div><div class="block" style="height:' + heights[i] +
         ';background:linear-gradient(' + colors[i] + ', #0e1726)">' + (i + 1) + '</div></div>' : '<div></div>';
       $('cup-final').innerHTML = '<h2>' + esc(fin.title) + '</h2><div class="podium">' + step(1) + step(0) + step(2) + '</div>' +
-        '<div class="others" style="grid-template-rows: repeat(' + Math.ceil(Math.max(rows.length - 3, 1) / 2) + ', auto)">' + rows.slice(3).map((r) => '<div><b>' + esc(r.rank) + '</b><span>' + esc(r.name) +
-        '</span><span>' + esc(r.detail) + '</span></div>').join('') + '</div>';
+        (board ? '' : '<div class="others" style="grid-template-rows: repeat(' + Math.ceil(Math.max(rows.length - 3, 1) / 2) + ', auto)">' + rows.slice(3).map((r) => '<div><b>' + esc(r.rank) + '</b><span>' + esc(r.name) +
+        '</span><span>' + esc(r.detail) + '</span></div>').join('') + '</div>');
       return;
     }
     const board = data.board;
