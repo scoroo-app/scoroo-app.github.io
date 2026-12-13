@@ -88,6 +88,10 @@
   /* Captures des stores (accroche et téléphone déjà dessinés) : en cartes arrondies. */
   .phone { position: absolute; width: 280px; border-radius: 28px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); }
   .phone img { border-radius: 28px; }
+  /* Écran brut de l'appli (img/games/) : dans un cadre de téléphone dessiné. */
+  .phone:has(img[data-gshot]) { background: #0d1626; padding: 9px; border-radius: 36px; }
+  .phone img[data-gshot] { border-radius: 28px; }
+  .gallery img[data-gshot] { background: #0d1626; padding: 7px; border-radius: 26px; }
   .phone.a { left: 10px; bottom: -80px; transform: rotate(-7deg); }
   .phone.b { right: 0; bottom: -40px; transform: rotate(5deg); z-index: 1; }
   @media (max-width: 860px) {
@@ -115,23 +119,38 @@
   .video video { width: 100%; height: 100%; object-fit: cover; }
 
   /* Jeux */
-  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin-top: 34px; }
-  /* Carte d'un jeu : liseré de sa couleur en haut, léger dégradé, pictogramme en relief. */
-  .game { background: linear-gradient(170deg, color-mix(in srgb, var(--c) 8%, var(--card)) 0%, var(--card) 60%);
-    border: 1px solid var(--line); border-radius: 22px; padding: 22px 18px 18px; position: relative; overflow: hidden;
-    transition: transform .15s, box-shadow .15s, border-color .15s; }
-  .game::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px;
-    background: linear-gradient(90deg, var(--c), color-mix(in srgb, var(--c) 40%, white)); }
-  .game:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--c) 35%, var(--line)); box-shadow: 0 18px 40px -24px var(--c); }
-  .game .ic { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; color: #fff; margin-bottom: 14px;
-    background: linear-gradient(145deg, color-mix(in srgb, var(--c) 75%, white), var(--c));
-    box-shadow: 0 8px 18px -8px var(--c); }
-  .game .ic .ms { font-size: 30px; }
+  .fams { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+  .fams button { font: inherit; font-weight: 700; font-size: 14.5px; padding: 8px 15px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--muted); transition: background .15s, color .15s, border-color .15s; }
+  .fams button:hover { color: var(--ink); border-color: color-mix(in srgb, var(--navy) 30%, var(--line)); }
+  .fams button.on { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .fams button b { font-weight: 600; opacity: .65; margin-left: 4px; }
+  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 18px; margin-top: 20px; }
+  /* Carte d'un jeu : l'écran de l'appli avec l'habillage du jeu en haut, son pictogramme à cheval. */
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column;
+    transition: transform .18s, box-shadow .18s, border-color .18s; }
+  .game:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--c) 40%, var(--line)); box-shadow: 0 22px 44px -26px var(--c); }
+  .game[hidden] { display: none; }
+  .game .gshot { display: block; height: 190px; overflow: hidden; position: relative;
+    background: color-mix(in srgb, var(--c) 16%, var(--card)); }
+  .game .gshot img { width: 100%; height: auto; transition: transform .5s ease; transform-origin: top center; }
+  .game:hover .gshot img { transform: scale(1.04); }
+  .game .gshot::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 70px;
+    background: linear-gradient(to bottom, transparent, var(--card)); }
+  .game .gbody { padding: 0 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .game .ghead { display: flex; align-items: center; gap: 12px; margin-top: -34px; position: relative; }
+  .game .gico { width: 56px; height: 56px; border-radius: 17px; flex: none; box-shadow: 0 10px 22px -10px var(--c), 0 0 0 4px var(--card); background: var(--card); }
+  .game .ghead > div { padding-top: 26px; min-width: 0; }
   .game h3 { font-size: 19px; }
-  .game p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+  .game h3 a { color: inherit; text-decoration: none; }
+  .game .gmeta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 3px; font-size: 13px; font-weight: 600; color: var(--muted); }
+  .game .gmeta span { display: inline-flex; align-items: center; gap: 4px; }
+  .game .gmeta .ms { font-size: 16px; color: var(--c); }
+  .game p { margin: 10px 0 0; color: var(--muted); font-size: 15px; }
   .game .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
   .game .tags span { font-size: 12.5px; font-weight: 600; background: color-mix(in srgb, var(--c) 10%, white); border-radius: 999px; padding: 3px 9px;
     color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+  .game .more { margin-top: auto; padding-top: 14px; }
 
   /* Blocs de fonction (texte + capture) */
   .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
@@ -287,12 +306,26 @@
   .ghero { background: radial-gradient(900px 420px at 90% -20%, color-mix(in srgb, var(--c) 70%, #2b5fa0) 0%, transparent 60%), linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
     color: #fff; padding: 40px 0 44px; position: relative; overflow: hidden; }
   .ghero::before { content: ''; position: absolute; inset: 0; opacity: .08; background-image: radial-gradient(circle at 1px 1px, #fff 1.4px, transparent 0); background-size: 26px 26px; }
-  .ghero .wrap, .article { max-width: 860px; position: relative; }
+  .ghero .wrap { max-width: 1060px; position: relative; display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+  .article { max-width: 860px; position: relative; }
+  .gphone { width: 250px; border-radius: 34px; padding: 9px; background: #0d1626; box-shadow: 0 40px 70px -30px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.08) inset;
+    transform: rotate(3deg); margin: 10px 8px 0 0; }
+  .gphone img { border-radius: 26px; width: 100%; height: auto; }
+  @media (max-width: 860px) { .ghero .wrap { grid-template-columns: 1fr; } .gphone { width: 220px; margin: 8px auto 0; transform: rotate(2deg); } }
+  .gpills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .gpills > span { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); }
+  .gpills .ms { font-size: 18px; color: color-mix(in srgb, var(--c) 45%, white); }
+  .gfeat { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: start; }
+  @media (max-width: 760px) { .gfeat { grid-template-columns: 1fr; gap: 10px; } }
+  .gfeat .lead { margin-top: 10px; color: var(--ink); }
+  .gfeat .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .gfeat .tags span { font-size: 14px; font-weight: 700; background: color-mix(in srgb, var(--c) 12%, white); border-radius: 999px; padding: 5px 12px;
+    color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+  .gfeat .points { margin-top: 4px; }
   .crumbs { font-size: 14px; color: rgba(255,255,255,.7); display: flex; flex-wrap: wrap; gap: 6px; }
   .crumbs a { color: inherit; }
-  .gic { width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; color: #fff; margin-top: 26px;
-    background: linear-gradient(145deg, color-mix(in srgb, var(--c) 75%, white), var(--c)); box-shadow: 0 10px 24px -10px var(--c); }
-  .gic .ms { font-size: 36px; }
+  .gic { width: 76px; height: 76px; border-radius: 22px; margin-top: 26px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.55); background: #fff; }
   .ghero h1 { font-size: clamp(32px, 5.4vw, 52px); font-weight: 800; letter-spacing: -0.03em; margin-top: 16px; }
   .ghero .lead { color: rgba(255,255,255,.84); }
   .ghero .stores { margin-bottom: 0; }
@@ -322,8 +355,9 @@
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-  .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
+  .others a { display: inline-flex; align-items: center; gap: 9px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
     text-decoration: none; color: var(--ink); font-weight: 600; }
+  .others img { width: 30px; height: 30px; border-radius: 9px; }
   .others a:hover { border-color: var(--c); }
   .others .ms { color: var(--c); font-size: 20px; }
 </style>
@@ -344,22 +378,27 @@
 </header>
 <main>
 <section class="ghero">
+  <div class="wrap" style="display: block; padding-bottom: 0"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Scoroo</a><span>›</span><a href="../../#jeux">Juegos</a><span>›</span><span>Skyjo</span></nav></div>
   <div class="wrap">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="../../">Scoroo</a><span>›</span><a href="../../#jeux">Juegos</a><span>›</span><span>Skyjo</span></nav>
-    <div class="gic"><span class="ms">grid_view</span></div>
+    <div>
+    <img class="gic" src="../../../tv/icons/skyjo.png" alt="" width="76" height="76">
     <h1>Skyjo: reglas y cómo contar los puntos</h1>
     <p class="lead">Gana la puntuación más baja. Estas son las reglas tal como las aplica Scoroo. Durante la partida, anota cada ronda: la app suma, aplica primas y penalizaciones y designa al ganador.</p>
+    <div class="gpills"><span><span class="ms">group</span>2 a 8 jugadores</span><span><span class="ms">schedule</span>30 a 45 min</span><span><span class="ms">cake</span>Desde 8 años</span></div>
     <div class="stores" data-stores><a class="store" href="https://play.google.com/store/apps/details?id=com.scoroo.app"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8 13.3 12l-9.7 10.2c-.3-.2-.5-.6-.5-1.1V2.9c0-.5.2-.9.5-1.1z"/><path fill="#00f076" d="M3.6 1.8c.3-.2.8-.2 1.3.1l11.7 6.8-3.3 3.3z"/><path fill="#ff3a44" d="M13.3 12l3.3 3.3-11.7 6.8c-.5.3-1 .3-1.3.1z"/><path fill="#ffd109" d="m16.6 8.7 3.4 2c.9.5.9 1.6 0 2.1l-3.4 2-3.3-2.8z"/></svg><span><small>Disponible en</small>Google Play</span></a><a class="store" href="https://apps.apple.com/app/id6826124200"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.2 3.09 3.79 3.04 1.52-.07 2.09-.99 3.93-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.63-3.32 1.66-3.41-.04-.02-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.15-3.68 1.09-4.61 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.81-3.53 1.82-.78.9-1.46 2.34-1.27 3.71 1.34.1 2.71-.69 3.56-1.7z"/></svg><span><small>Descárgalo en</small>App Store</span></a></div>
+    </div>
+    <div class="gphone"><img src="../../../img/games/es_skyjo.webp" alt="Captura de pantalla de Scoroo : Skyjo" width="540" height="1169"></div>
   </div>
 </section>
 <section style="padding-top: 56px">
   <div class="wrap article">
-    <div class="how">
+    <h2 style="margin-top: 0">Skyjo con Scoroo</h2>
+    <div class="gfeat">
       <div>
-        <h2>Contar los puntos con Scoroo</h2>
-        <ul class="points"><li><span class="ms">edit_note</span><div><b>Anota cada ronda</b><span>Unos toques en el móvil, sin papel ni cálculos.</span></div></li><li><span class="ms">calculate</span><div><b>Scoroo hace las cuentas</b><span>La puntuación de abajo se aplica sola.</span></div></li><li><span class="ms">emoji_events</span><div><b>Clasificación y estadísticas</b><span>El ganador, los récords y el historial de cada jugador.</span></div></li></ul>
+        <p class="lead">Toca las cartas de cada uno: Scoroo las suma, dobla al que cierra si no tiene la menor y termina en 100. Expansión opcional.</p>
+        <div class="tags"><span>Cartas táctiles</span><span>Gana el más bajo</span></div>
       </div>
-      
+      <ul class="points"><li><span class="ms">edit_note</span><div><b>Anota cada ronda</b><span>Unos toques en el móvil, sin papel ni cálculos.</span></div></li><li><span class="ms">calculate</span><div><b>Scoroo hace las cuentas</b><span>La puntuación de abajo se aplica sola.</span></div></li><li><span class="ms">emoji_events</span><div><b>Clasificación y estadísticas</b><span>El ganador, los récords y el historial de cada jugador.</span></div></li></ul>
     </div>
     <h2>Las reglas</h2>
     <div class="facts"><span><span class="ms">group</span>2 a 8 jugadores</span><span><span class="ms">schedule</span>30 a 45 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Fácil</span><span><span class="ms">cake</span>Desde 8 años</span><p><span class="ms">inventory_2</span>El juego Skyjo</p></div><div class="rule"><h3>Lo esencial</h3><p>El objetivo: tener los menos puntos posibles. La partida termina en cuanto alguien llega a 100 puntos, y gana el total más bajo.</p></div><div class="rule"><h3>Preparación</h3><figure><img src="../../../img/rules/f7477bd9f78.webp" alt="12 cartas, 2 de ellas volteadas" loading="lazy"><figcaption>12 cartas, 2 de ellas volteadas</figcaption></figure><p>Cada uno coloca delante 12 cartas boca abajo, en 3 filas de 4, y voltea 2. Empieza aquel cuyas dos cartas sumen más.</p></div><div class="rule"><h3>En tu turno</h3><figure><img src="../../../img/rules/b152fcf456e.webp" alt="Tres cartas iguales en una columna: desaparecen" loading="lazy"><figcaption>Tres cartas iguales en una columna: desaparecen</figcaption></figure><p>Coge la carta del descarte o la del mazo. Cámbiala por una de tus cartas, oculta o no, que va al descarte. Si viene del mazo, también puedes tirarla y voltear una de tus cartas ocultas.</p></div><div class="rule"><h3>Fin de la ronda</h3><p>En cuanto alguien ha volteado todas sus cartas, los demás juegan un turno más. Luego se voltea todo y cada uno suma su total.</p><p class="tip">💡 Ojo: a quien ha terminado primero se le dobla la puntuación si no tiene el total más bajo (y es positivo).</p></div>
@@ -377,7 +416,7 @@
 <section style="padding-top: 0">
   <div class="wrap">
     <h2 style="font-size: clamp(24px, 3.4vw, 32px)">Otros juegos de Scoroo</h2>
-    <div class="others"><a href="../belote/" style="--c:#e5486a"><span class="ms">playing_cards</span>Belote</a><a href="../tarot/" style="--c:#7b61ff"><span class="ms">crown</span>Tarot</a><a href="../rummy/" style="--c:#c026d3"><span class="ms">style</span>Rummy</a><a href="../yams/" style="--c:#f59e0b"><span class="ms">casino</span>Yams</a><a href="../flip-7/" style="--c:#db2777"><span class="ms">filter_7</span>Flip 7</a><a href="../skull-king/" style="--c:#1e3a5f"><span class="ms">skull</span>Skull King</a><a href="../papayoo/" style="--c:#059669"><span class="ms">donut_large</span>Papayoo</a><a href="../times-up/" style="--c:#4f46e5"><span class="ms">hourglass_bottom</span>Time's Up</a><a href="../7-wonders/" style="--c:#9a6b3f"><span class="ms">account_balance</span>7 Wonders</a><a href="../7-wonders-duel/" style="--c:#8a5a1e"><span class="ms">swords</span>7 Wonders Duel</a><a href="../akropolis/" style="--c:#c2410c"><span class="ms">hexagon</span>Akropolis</a><a href="../molkky/" style="--c:#65a30d"><span class="ms">forest</span>Mölkky</a><a href="../dardos/" style="--c:#b91c1c"><span class="ms">target</span>Dardos</a></div>
+    <div class="others"><a href="../belote/" style="--c:#e5486a"><img src="../../../tv/icons/belote.png" alt="" width="30" height="30" loading="lazy">Belote</a><a href="../tarot/" style="--c:#7b61ff"><img src="../../../tv/icons/tarot.png" alt="" width="30" height="30" loading="lazy">Tarot</a><a href="../rummy/" style="--c:#c026d3"><img src="../../../tv/icons/rami.png" alt="" width="30" height="30" loading="lazy">Rummy</a><a href="../flip-7/" style="--c:#db2777"><img src="../../../tv/icons/flip7.png" alt="" width="30" height="30" loading="lazy">Flip 7</a><a href="../skull-king/" style="--c:#1e3a5f"><img src="../../../tv/icons/skullKing.png" alt="" width="30" height="30" loading="lazy">Skull King</a><a href="../papayoo/" style="--c:#059669"><img src="../../../tv/icons/papayoo.png" alt="" width="30" height="30" loading="lazy">Papayoo</a><a href="../uno/" style="--c:#dc2626"><img src="../../../tv/icons/uno.png" alt="" width="30" height="30" loading="lazy">Uno</a><a href="../five-crowns/" style="--c:#92400e"><img src="../../../tv/icons/fiveCrowns.png" alt="" width="30" height="30" loading="lazy">Five Crowns</a><a href="../toma-6/" style="--c:#2347c5"><img src="../../../tv/icons/sixNimmt.png" alt="" width="30" height="30" loading="lazy">¡Toma 6!</a><a href="../trio/" style="--c:#ca8a04"><img src="../../../tv/icons/trio.png" alt="" width="30" height="30" loading="lazy">Trio</a><a href="../dnup/" style="--c:#7e22ce"><img src="../../../tv/icons/dnup.png" alt="" width="30" height="30" loading="lazy">Dnup</a><a href="../escoba/" style="--c:#0e7490"><img src="../../../tv/icons/scopa.png" alt="" width="30" height="30" loading="lazy">Escoba</a><a href="../yams/" style="--c:#f59e0b"><img src="../../../tv/icons/yams.png" alt="" width="30" height="30" loading="lazy">Yams</a><a href="../scrabble/" style="--c:#166534"><img src="../../../tv/icons/scrabble.png" alt="" width="30" height="30" loading="lazy">Scrabble</a><a href="../7-wonders/" style="--c:#9a6b3f"><img src="../../../tv/icons/sevenWonders.png" alt="" width="30" height="30" loading="lazy">7 Wonders</a><a href="../7-wonders-duel/" style="--c:#8a5a1e"><img src="../../../tv/icons/wondersDuel.png" alt="" width="30" height="30" loading="lazy">7 Wonders Duel</a><a href="../akropolis/" style="--c:#c2410c"><img src="../../../tv/icons/akropolis.png" alt="" width="30" height="30" loading="lazy">Akropolis</a><a href="../dardos/" style="--c:#b91c1c"><img src="../../../tv/icons/darts.png" alt="" width="30" height="30" loading="lazy">Dardos</a><a href="../molkky/" style="--c:#65a30d"><img src="../../../tv/icons/molkky.png" alt="" width="30" height="30" loading="lazy">Mölkky</a><a href="../times-up/" style="--c:#4f46e5"><img src="../../../tv/icons/timesUp.png" alt="" width="30" height="30" loading="lazy">Time's Up</a></div>
   </div>
 </section>
 </main>

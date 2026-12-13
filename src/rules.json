@@ -725,6 +725,22 @@
        "body": "Les cartes de l’âge sont posées en pyramide, certaines face cachée. À votre tour, prenez une carte libre (que rien ne recouvre) : construisez-la, défaussez-la pour des pièces, ou servez-vous-en pour construire une de vos merveilles."
       },
       {
+       "title": "Âge I",
+       "body": "20 cartes en pyramide, de 2 cartes en haut à 6 en bas. Les rangées de 2, 4 et 6 cartes sont face visible, les autres face cachée. Une carte cachée se retourne dès que plus rien ne la recouvre. Avec Pantheon, même pyramide. Avec Agora (ou les deux extensions), de 3 cartes en haut à 7 en bas. Étoiles de l’âge I : quand une carte étoilée se retourne, prenez les deux premières cartes de la pile des dieux de la couleur du jeton, gardez-en une et placez-la où vous voulez sur le plateau.",
+       "figure": "img/rules/76235b987dc.webp",
+       "caption": "On prend d’abord les cartes du bas."
+      },
+      {
+       "title": "Âge II",
+       "body": "20 cartes en pyramide inversée : 6 cartes en haut, 2 en bas. Mêmes rangées visibles et cachées qu’à l’âge I. Avec Agora (ou les deux extensions) : 7 cartes en haut, 3 en bas. Étoiles de l’âge II : ce sont des réductions pour payer les dieux.",
+       "figure": "img/rules/abcf24ee313.webp"
+      },
+      {
+       "title": "Âge III",
+       "body": "20 cartes : 17 cartes de l’âge III et 3 guildes tirées au hasard, mélangées. Rangées de 2, 3, 4, 2, 4, 3 et 2 cartes ; les deux cartes du milieu sont écartées, une de chaque côté. Avec Agora (ou les deux extensions) : rangées de 2, 3, 4, 5, 4, 3 et 2 cartes.",
+       "figure": "img/rules/dbee4799b4b.webp"
+      },
+      {
        "title": "Pièces et ressources",
        "body": "Défausser une carte rapporte 2 pièces, plus 1 par carte jaune que vous avez. Une ressource qui vous manque s’achète à la banque : 2 pièces, plus 1 pour chaque exemplaire que l’adversaire produit."
       },
@@ -940,6 +956,278 @@
     }
    ]
   },
+  "uno": {
+   "label": "Uno",
+   "tagline": "Le premier à 500 points",
+   "variants": [
+    {
+     "title": "Uno",
+     "facts": {
+      "players": "2 à 10 joueurs",
+      "duration": "30 à 60 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 7 ans",
+      "equipment": "Un jeu de Uno (108 cartes)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "De 2 à 10 joueurs, 7 cartes chacun. Posez une carte de la même couleur, du même chiffre ou du même symbole que celle du dessus. Le premier à poser sa dernière carte gagne la manche."
+      },
+      {
+       "title": "Les cartes spéciales",
+       "body": "",
+       "points": [
+        "+2 : le suivant pioche 2 cartes et passe son tour.",
+        "Inversion : le sens du jeu change.",
+        "Passe : le suivant ne joue pas.",
+        "Joker : vous choisissez la couleur. Joker +4 : en plus, le suivant pioche 4 cartes."
+       ],
+       "tip": "Il vous reste une carte ? Criez « Uno ! », sinon vous piochez 2 cartes."
+      },
+      {
+       "title": "Compter les points",
+       "body": "Le gagnant de la manche marque les points des cartes restées dans la main des autres. Le premier à 500 points gagne la partie.",
+       "points": [
+        "Cartes chiffres : leur valeur",
+        "+2, inversion et passe : 20 points",
+        "Joker et joker +4 : 50 points"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fiveCrowns": {
+   "label": "Les 5 Rois",
+   "tagline": "11 manches, un joker différent à chaque fois",
+   "variants": [
+    {
+     "title": "Les 5 Rois",
+     "facts": {
+      "players": "2 à 7 joueurs",
+      "duration": "45 à 60 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu Les 5 Rois (116 cartes)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "De 2 à 7 joueurs, en 11 manches. À la première, chacun reçoit 3 cartes ; une de plus à chaque manche, jusqu’à 13. Le plus petit total après la dernière manche gagne."
+      },
+      {
+       "title": "Le joker qui change",
+       "body": "À chaque manche, une carte devient joker en plus des jokers du jeu : les 3 quand on a 3 cartes, les 4 avec 4 cartes… puis les valets, les dames et les rois. Scoroo l’affiche au début de chaque manche."
+      },
+      {
+       "title": "À votre tour",
+       "body": "Piochez une carte (la pioche ou la défausse), puis défaussez-en une. Le but : ranger toutes vos cartes en brelans (3 cartes de même valeur) ou en suites (3 cartes qui se suivent dans la même couleur)."
+      },
+      {
+       "title": "Fin de la manche",
+       "body": "Dès qu’un joueur a tout rangé, chacun des autres joue un dernier tour. Puis on compte les cartes qui ne sont pas rangées : leur valeur, 20 pour un joker du jeu, 50 pour un joker de la manche… selon votre boîte. Celui qui a fini marque 0."
+      }
+     ]
+    }
+   ]
+  },
+  "sixNimmt": {
+   "label": "6 qui prend !",
+   "tagline": "Le moins de têtes de bœuf gagne",
+   "variants": [
+    {
+     "title": "6 qui prend !",
+     "facts": {
+      "players": "2 à 10 joueurs",
+      "duration": "30 à 45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu 6 qui prend ! (104 cartes)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "De 2 à 10 joueurs, 10 cartes chacun. Les cartes de 1 à 104 portent des têtes de bœuf : il faut en ramasser le moins possible. La partie s’arrête quand quelqu’un atteint 66 têtes, et le moins de têtes gagne."
+      },
+      {
+       "title": "À chaque tour",
+       "body": "Tout le monde choisit une carte en secret, puis on les révèle. De la plus petite à la plus grande, chacune va au bout de la rangée qui finit par la carte la plus proche en dessous d’elle."
+      },
+      {
+       "title": "Ramasser une rangée",
+       "body": "",
+       "points": [
+        "Votre carte serait la 6e de la rangée : vous ramassez les 5 premières, la vôtre commence la rangée.",
+        "Votre carte est plus petite que toutes les fins de rangée : vous ramassez la rangée de votre choix."
+       ],
+       "tip": "À la fin de la manche, chacun compte les têtes de ses cartes ramassées et les note dans Scoroo."
+      }
+     ]
+    }
+   ]
+  },
+  "trio": {
+   "label": "Trio",
+   "tagline": "Trois trios, ou le trio de 7",
+   "variants": [
+    {
+     "title": "Trio",
+     "facts": {
+      "players": "3 à 6 joueurs",
+      "duration": "15 à 20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 6 ans",
+      "equipment": "Le jeu Trio (36 cartes)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "De 3 à 6 joueurs. Des cartes de 1 à 12, en trois exemplaires : une partie de mémoire où il faut réunir des trios, trois cartes identiques. Le premier à réunir trois trios, ou le trio de 7, gagne la manche.",
+       "figure": "img/rules/b053ad5fa30.webp",
+       "caption": "Le trio de 7 fait gagner tout de suite"
+      },
+      {
+       "title": "À votre tour",
+       "body": "Retournez des cartes une à une : demandez à un joueur sa plus petite ou sa plus grande carte, ou retournez une carte du milieu. Tant qu’elles sont identiques, continuez ; à la troisième, vous gagnez le trio. Sinon, tout est remis en place et c’est au suivant."
+      },
+      {
+       "title": "La partie",
+       "body": "Dans Scoroo, notez qui gagne chaque manche : le premier à 3 manches gagnées remporte la partie."
+      }
+     ]
+    }
+   ]
+  },
+  "dnup": {
+   "label": "Dnup",
+   "tagline": "Le premier à 4 points",
+   "variants": [
+    {
+     "title": "Dnup",
+     "facts": {
+      "players": "2 à 5 joueurs",
+      "duration": "20 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu Dnup (40 cartes réversibles)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "De 2 à 5 joueurs. Chaque carte a deux faces, et on n’a pas le droit de retourner ses cartes, sauf quand le jeu le permet. Videz votre main avant les autres !"
+      },
+      {
+       "title": "À votre tour",
+       "body": "Défaussez votre série du tour précédent, s’il y en a une, puis faites une seule action :",
+       "points": [
+        "Poser une série : une ou plusieurs cartes de même valeur, plus forte qu’une série de même taille.",
+        "Ajouter une carte de même valeur à la série d’un adversaire.",
+        "Voler la série d’un adversaire : vous la retournez et la prenez en main.",
+        "Retourner toute votre main."
+       ]
+      },
+      {
+       "title": "Compter les points",
+       "body": "Le premier à vider sa main marque 2 points, le deuxième 1 point, et la manche s’arrête. Le premier à 4 points gagne. À deux joueurs, le premier à vider sa main gagne la manche, en 2 manches gagnantes."
+      }
+     ]
+    }
+   ]
+  },
+  "scopa": {
+   "label": "Scopa",
+   "tagline": "Le premier à 11, scopa après scopa",
+   "variants": [
+    {
+     "title": "Scopa",
+     "facts": {
+      "players": "2 à 6 joueurs",
+      "duration": "20 à 40 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Un jeu de 40 cartes italien (ou un jeu classique sans 8, 9 ni 10)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "Le grand classique italien, avec 40 cartes (sans 8, 9 ni 10 avec un jeu classique). De 2 à 6 joueurs ; à 4, on joue souvent deux contre deux, les partenaires face à face. Chacun reçoit 3 cartes et 4 sont posées face visible au milieu.",
+       "figure": "img/rules/1b40b5c61d6.webp"
+      },
+      {
+       "title": "À votre tour",
+       "body": "Jouez une carte. Si elle a la même valeur qu’une carte du milieu, vous la ramassez ; sinon, vous pouvez ramasser plusieurs cartes dont la somme fait sa valeur (valet 8, cavalier ou dame 9, roi 10). Une carte qui ne ramasse rien reste au milieu. Quand les mains sont vides, on redonne 3 cartes à chacun.",
+       "tip": "Une carte de même valeur passe toujours avant une somme : avec un 6 au milieu, un 6 joué prend le 6, pas le 4 et le 2."
+      },
+      {
+       "title": "La scopa",
+       "body": "Vous ramassez toutes les cartes du milieu d’un coup ? C’est une scopa : 1 point. Gardez une carte de côté, retournée, pour la compter. Le dernier coup de la donne ne compte pas comme une scopa."
+      },
+      {
+       "title": "Compter les points",
+       "body": "À la fin de la donne, le dernier à avoir ramassé prend les cartes restées au milieu. Puis 1 point pour chacun de ces quatre :",
+       "points": [
+        "Cartes : le plus de cartes ramassées.",
+        "Soleils : le plus de cartes soleil (les deniers, ou carreau avec un jeu classique).",
+        "Sept soleil (le sept de deniers, ou settebello).",
+        "Primiera : le plus souvent, celui qui a le plus de 7 (puis de 6 en cas d’égalité). Règle complète : la meilleure carte de chaque couleur, comptée 7 = 21, 6 = 18, as = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, figures = 10 ; le plus gros total l’emporte."
+       ],
+       "tip": "À égalité aux cartes, aux soleils ou à la primiera, personne ne marque ce point.",
+       "figure": "img/rules/22da4e449c6.webp",
+       "caption": "Le sept soleil vaut toujours 1 point"
+      },
+      {
+       "title": "Fin de la partie",
+       "body": "Le premier à 11 points gagne. Si plusieurs joueurs y arrivent ensemble avec le même total, on joue une donne de plus."
+      }
+     ]
+    }
+   ]
+  },
+  "scrabble": {
+   "label": "Scrabble",
+   "tagline": "Mot par mot, lettres restantes à la fin",
+   "variants": [
+    {
+     "title": "Scrabble",
+     "facts": {
+      "players": "2 à 4 joueurs",
+      "duration": "60 à 90 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Un Scrabble (plateau, 102 lettres, chevalets et sac)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "De 2 à 4 joueurs, 7 lettres chacun. Formez des mots sur la grille, croisés avec ceux déjà posés. Quand la partie est finie, le plus gros total gagne."
+      },
+      {
+       "title": "Compter un mot",
+       "body": "",
+       "points": [
+        "Chaque lettre vaut les points écrits dessus.",
+        "Case lettre compte double ou triple : seule cette lettre compte double ou triple.",
+        "Case mot compte double ou triple : tout le mot compte double ou triple.",
+        "Les 7 lettres posées d’un coup : un Scrabble, 50 points de bonus."
+       ],
+       "tip": "Dans Scoroo, une manche est un tour de table : chacun note les points de son mot. Le bouton « Calculer un mot » compte les lettres et les cases pour vous."
+      },
+      {
+       "title": "Fin de la partie",
+       "body": "Le sac est vide et un joueur a posé toutes ses lettres ? Chacun des autres retire la valeur de ses lettres restantes, et celui qui a fini ajoute tout ce total au sien. Dans Scoroo, touchez « Fin de partie » : saisissez les lettres restantes de chacun, le calcul est fait pour vous."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Étoiles × quartiers, et les pierres",
@@ -982,6 +1270,59 @@
         "Jardins : toujours."
        ],
        "tip": "En cas d’égalité, le plus de pierres l’emporte."
+      }
+     ]
+    }
+   ]
+  },
+  "qwixx": {
+   "label": "Qwixx",
+   "tagline": "Quatre couleurs, une feuille chacun",
+   "variants": [
+    {
+     "title": "Qwixx",
+     "facts": {
+      "players": "2 à 5 joueurs",
+      "duration": "15 à 20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 8 ans",
+      "equipment": "Le jeu Qwixx (6 dés et un bloc de feuilles)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "Chacun a sa feuille de quatre lignes de couleur. On coche des chiffres avec les dés, toujours de gauche à droite. Le plus de points à la fin gagne."
+      },
+      {
+       "title": "À votre tour",
+       "body": "Le joueur actif lance les six dés : deux blancs et un de chaque couleur.",
+       "points": [
+        "Tout le monde peut cocher la somme des deux dés blancs, dans la ligne de son choix.",
+        "Puis le joueur actif seul peut cocher un dé blanc plus un dé de couleur, dans la ligne de cette couleur.",
+        "Les cases sautées à gauche d’une croix sont perdues."
+       ],
+       "figure": "img/rules/41d5abb2a7c.webp",
+       "caption": "Deux dés blancs : 7, à cocher dans n’importe quelle ligne"
+      },
+      {
+       "title": "Coup manqué",
+       "body": "Le joueur actif qui ne coche rien à son tour coche un coup manqué : 5 points en moins."
+      },
+      {
+       "title": "Fermer une ligne",
+       "body": "Avec au moins 5 croix dans une ligne, vous pouvez cocher son dernier chiffre (12, ou 2 en vert et en bleu), puis le cadenas : il compte pour une croix de plus. Le dé de cette couleur sort du jeu pour tout le monde."
+      },
+      {
+       "title": "Fin de la partie",
+       "body": "La partie s’arrête dès qu’un joueur a 4 coups manqués, ou quand deux lignes ont été fermées."
+      },
+      {
+       "title": "Compter les points",
+       "body": "Chaque ligne rapporte selon son nombre de croix, cadenas compris. On retire 5 points par coup manqué.",
+       "tip": "Dans Scoroo, chacun saisit le nombre de croix de ses lignes, en même temps que les autres.",
+       "figure": "img/rules/3e6d8104a19.webp",
+       "caption": "1 croix = 1 point, 2 croix = 3, 3 croix = 6… 12 croix = 78"
       }
      ]
     }
@@ -1497,11 +1838,11 @@
    ]
   },
   "yams": {
-   "label": "Dice game",
+   "label": "Yahtzee",
    "tagline": "The complete score sheet",
    "variants": [
     {
-     "title": "Dice game",
+     "title": "Yahtzee",
      "facts": {
       "players": "2 to 8 players",
       "duration": "20 to 40 min",
@@ -1712,6 +2053,22 @@
       {
        "title": "One age",
        "body": "The age’s cards are laid out in a pyramid, some face down. On your turn, take a free card (one with nothing on top of it): build it, discard it for coins, or use it to build one of your wonders."
+      },
+      {
+       "title": "Age I",
+       "body": "20 cards in a pyramid, from 2 cards at the top to 6 at the bottom. The rows of 2, 4 and 6 cards are face up, the others face down. A face-down card is turned over as soon as nothing covers it. With Pantheon, same pyramid. With Agora (or both expansions), from 3 cards at the top to 7 at the bottom. Age I stars: when a starred card is revealed, take the top two cards of the god deck matching the token’s colour, keep one and place it anywhere you like on the board.",
+       "figure": "img/rules/b9335194f5.webp",
+       "caption": "Cards are taken from the bottom first."
+      },
+      {
+       "title": "Age II",
+       "body": "20 cards in an upside-down pyramid: 6 cards at the top, 2 at the bottom. Same face-up and face-down rows as in Age I. With Agora (or both expansions): 7 cards at the top, 3 at the bottom. Age II stars: they are discounts for paying for the gods.",
+       "figure": "img/rules/eb39092bc3b.webp"
+      },
+      {
+       "title": "Age III",
+       "body": "20 cards: 17 Age III cards and 3 random guilds, shuffled together. Rows of 2, 3, 4, 2, 4, 3 and 2 cards; the two middle cards are spread apart, one on each side. With Agora (or both expansions): rows of 2, 3, 4, 5, 4, 3 and 2 cards.",
+       "figure": "img/rules/d88fc23f437.webp"
       },
       {
        "title": "Coins and resources",
@@ -1929,6 +2286,278 @@
     }
    ]
   },
+  "uno": {
+   "label": "Uno",
+   "tagline": "First to 500 points",
+   "variants": [
+    {
+     "title": "Uno",
+     "facts": {
+      "players": "2 to 10 players",
+      "duration": "30 to 60 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 7+",
+      "equipment": "A Uno deck (108 cards)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "2 to 10 players, 7 cards each. Play a card of the same colour, number or symbol as the top card. The first to play their last card wins the round."
+      },
+      {
+       "title": "Action cards",
+       "body": "",
+       "points": [
+        "+2: the next player draws 2 cards and loses their turn.",
+        "Reverse: the direction of play changes.",
+        "Skip: the next player misses a turn.",
+        "Wild: you choose the colour. Wild +4: on top of that, the next player draws 4 cards."
+       ],
+       "tip": "Down to one card? Shout “Uno!”, or you draw 2 cards."
+      },
+      {
+       "title": "Scoring",
+       "body": "The round winner scores the cards left in the other players’ hands. The first to 500 points wins the game.",
+       "points": [
+        "Number cards: face value",
+        "+2, reverse and skip: 20 points",
+        "Wild and wild +4: 50 points"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fiveCrowns": {
+   "label": "Five Crowns",
+   "tagline": "11 rounds, a different wild card each time",
+   "variants": [
+    {
+     "title": "Five Crowns",
+     "facts": {
+      "players": "2 to 7 players",
+      "duration": "45 to 60 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "The Five Crowns game (116 cards)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "2 to 7 players, over 11 rounds. In the first, everyone gets 3 cards; one more each round, up to 13. The lowest total after the last round wins."
+      },
+      {
+       "title": "The changing wild card",
+       "body": "Each round, one card becomes wild on top of the deck’s jokers: 3s when you hold 3 cards, 4s with 4 cards… then jacks, queens and kings. Scoroo shows it at the start of each round."
+      },
+      {
+       "title": "On your turn",
+       "body": "Draw a card (from the deck or the discard pile), then discard one. The goal: arrange all your cards into books (3 of the same value) or runs (3 in a row in the same suit)."
+      },
+      {
+       "title": "End of round",
+       "body": "As soon as a player has arranged everything, each other player takes one last turn. Then count the cards that are not arranged: their value, 20 for a joker, 50 for the round’s wild card… depending on your box. The player who went out scores 0."
+      }
+     ]
+    }
+   ]
+  },
+  "sixNimmt": {
+   "label": "Take 6!",
+   "tagline": "Fewest bull heads wins",
+   "variants": [
+    {
+     "title": "Take 6!",
+     "facts": {
+      "players": "2 to 10 players",
+      "duration": "30 to 45 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "The Take 6! game (104 cards)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "2 to 10 players, 10 cards each. Cards 1 to 104 carry bull heads: collect as few as possible. The game ends when someone reaches 66 heads, and the fewest heads wins."
+      },
+      {
+       "title": "Each turn",
+       "body": "Everyone picks a card in secret, then they are revealed. From lowest to highest, each goes at the end of the row whose last card is the closest below it."
+      },
+      {
+       "title": "Taking a row",
+       "body": "",
+       "points": [
+        "Your card would be the 6th in the row: you take the first 5, and yours starts the row.",
+        "Your card is lower than every row’s last card: you take the row of your choice."
+       ],
+       "tip": "At the end of the round, everyone counts the heads on the cards they took and enters them in Scoroo."
+      }
+     ]
+    }
+   ]
+  },
+  "trio": {
+   "label": "Trio",
+   "tagline": "Three trios, or the trio of 7s",
+   "variants": [
+    {
+     "title": "Trio",
+     "facts": {
+      "players": "3 to 6 players",
+      "duration": "15 to 20 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 6+",
+      "equipment": "The Trio game (36 cards)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "3 to 6 players. Cards 1 to 12, three of each: a memory game where you collect trios, three identical cards. The first to collect three trios, or the trio of 7s, wins the round.",
+       "figure": "img/rules/b053ad5fa30.webp",
+       "caption": "The trio of 7s wins at once"
+      },
+      {
+       "title": "On your turn",
+       "body": "Reveal cards one by one: ask a player for their lowest or highest card, or flip a card in the middle. As long as they match, keep going; at the third, you win the trio. Otherwise, everything goes back and it’s the next player’s turn."
+      },
+      {
+       "title": "The game",
+       "body": "In Scoroo, enter who wins each round: the first to win 3 rounds wins the game."
+      }
+     ]
+    }
+   ]
+  },
+  "dnup": {
+   "label": "Dnup",
+   "tagline": "First to 4 points",
+   "variants": [
+    {
+     "title": "Dnup",
+     "facts": {
+      "players": "2 to 5 players",
+      "duration": "20 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 8+",
+      "equipment": "The Dnup game (40 double-sided cards)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "2 to 5 players. Every card has two sides, and you may not flip your cards unless the game allows it. Empty your hand before the others!"
+      },
+      {
+       "title": "On your turn",
+       "body": "Discard your set from the previous turn, if any, then take a single action:",
+       "points": [
+        "Play a set: one or more cards of the same value, higher than a set of the same size.",
+        "Add a card of the same value to an opponent’s set.",
+        "Steal an opponent’s set: flip it over and take it into your hand.",
+        "Flip your whole hand."
+       ]
+      },
+      {
+       "title": "Scoring",
+       "body": "The first to empty their hand scores 2 points, the second 1 point, and the round ends. The first to 4 points wins. With two players, the first to empty their hand wins the round; first to 2 rounds wins."
+      }
+     ]
+    }
+   ]
+  },
+  "scopa": {
+   "label": "Scopa",
+   "tagline": "First to 11, sweep after sweep",
+   "variants": [
+    {
+     "title": "Scopa",
+     "facts": {
+      "players": "2 to 6 players",
+      "duration": "20 to 40 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "An Italian 40-card deck (or a standard deck without 8s, 9s and 10s)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "The great Italian classic, played with 40 cards (no 8s, 9s or 10s with a standard deck). 2 to 6 players; with 4, people often play two against two, partners facing each other. Everyone gets 3 cards and 4 are laid face up in the middle.",
+       "figure": "img/rules/1b40b5c61d6.webp"
+      },
+      {
+       "title": "On your turn",
+       "body": "Play a card. If it matches the value of a card in the middle, you take it; otherwise you may take several cards that add up to its value (jack 8, knight or queen 9, king 10). A card that takes nothing stays in the middle. When hands are empty, everyone gets 3 new cards.",
+       "tip": "A matching card always comes before a sum: with a 6 in the middle, a played 6 takes the 6, not the 4 and the 2."
+      },
+      {
+       "title": "The sweep",
+       "body": "Take every card in the middle at once? That’s a sweep (scopa): 1 point. Keep one card aside, face up, to count it. The last play of the hand doesn’t count as a sweep."
+      },
+      {
+       "title": "Scoring",
+       "body": "At the end of the hand, the last player to take anything collects the cards left in the middle. Then 1 point for each of these four:",
+       "points": [
+        "Cards: the most cards taken.",
+        "Coins: the most coin cards (diamonds with a standard deck).",
+        "The seven of coins (the settebello).",
+        "Primiera: usually, whoever has the most 7s (then the most 6s if tied). Full rule: your best card in each suit, counted 7 = 21, 6 = 18, ace = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, face cards = 10; the highest total wins."
+       ],
+       "tip": "If cards, coins or primiera are tied, nobody scores that point.",
+       "figure": "img/rules/22da4e449c6.webp",
+       "caption": "The seven of coins is always worth 1 point"
+      },
+      {
+       "title": "End of the game",
+       "body": "First to 11 points wins. If several players get there together with the same total, play one more hand."
+      }
+     ]
+    }
+   ]
+  },
+  "scrabble": {
+   "label": "Scrabble",
+   "tagline": "Word by word, letters left at the end",
+   "variants": [
+    {
+     "title": "Scrabble",
+     "facts": {
+      "players": "2 to 4 players",
+      "duration": "60 to 90 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "A Scrabble set (board, 102 tiles, racks and bag)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "2 to 4 players, 7 tiles each. Form words on the board, crossing those already played. When the game is over, the highest total wins."
+      },
+      {
+       "title": "Scoring a word",
+       "body": "",
+       "points": [
+        "Each tile is worth the points written on it.",
+        "Double or triple letter square: only that tile counts double or triple.",
+        "Double or triple word square: the whole word counts double or triple.",
+        "All 7 tiles played at once: a bingo, 50 bonus points."
+       ],
+       "tip": "In Scoroo, a round is one turn around the table: everyone enters the points of their word. The “Count a word” button adds up the letters and squares for you."
+      },
+      {
+       "title": "End of the game",
+       "body": "The bag is empty and a player has played all their letters? Everyone else subtracts the value of their remaining letters, and the player who finished adds that whole total to theirs. In Scoroo, tap “End of game”: enter everyone’s remaining letters and the maths is done for you."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Stars × districts, plus stones",
@@ -1971,6 +2600,59 @@
         "Gardens: always."
        ],
        "tip": "In a tie, the most stones wins."
+      }
+     ]
+    }
+   ]
+  },
+  "qwixx": {
+   "label": "Qwixx",
+   "tagline": "Four colours, a sheet each",
+   "variants": [
+    {
+     "title": "Qwixx",
+     "facts": {
+      "players": "2 to 5 players",
+      "duration": "15 to 20 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 8+",
+      "equipment": "The Qwixx game (6 dice and a pad of score sheets)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "Everyone has a sheet with four coloured rows. You cross off numbers using the dice, always from left to right. The most points at the end wins."
+      },
+      {
+       "title": "On your turn",
+       "body": "The active player rolls the six dice: two white and one of each colour.",
+       "points": [
+        "Everyone may cross off the sum of the two white dice, in the row of their choice.",
+        "Then only the active player may cross off one white die plus one coloured die, in the row of that colour.",
+        "Boxes skipped to the left of a cross are lost."
+       ],
+       "figure": "img/rules/41d5abb2a7c.webp",
+       "caption": "Two white dice: 7, to cross off in any row"
+      },
+      {
+       "title": "Missed throw",
+       "body": "If the active player crosses off nothing on their turn, they mark a missed throw: 5 points off."
+      },
+      {
+       "title": "Locking a row",
+       "body": "With at least 5 crosses in a row, you may cross off its last number (12, or 2 for green and blue), then the lock: it counts as one more cross. That colour's die leaves the game for everyone."
+      },
+      {
+       "title": "End of the game",
+       "body": "The game ends as soon as a player has 4 missed throws, or when two rows have been locked."
+      },
+      {
+       "title": "Scoring",
+       "body": "Each row scores according to its number of crosses, lock included. Subtract 5 points per missed throw.",
+       "tip": "In Scoroo, everyone enters the number of crosses in their rows, at the same time as the others.",
+       "figure": "img/rules/3e6d8104a19.webp",
+       "caption": "1 cross = 1 point, 2 crosses = 3, 3 crosses = 6… 12 crosses = 78"
       }
      ]
     }
@@ -2703,6 +3385,22 @@
        "body": "Las cartas de la era se colocan en pirámide, algunas boca abajo. En tu turno, coge una carta libre (que no esté cubierta por nada): constrúyela, descártala por monedas o úsala para construir una de tus maravillas."
       },
       {
+       "title": "Era I",
+       "body": "20 cartas en pirámide, de 2 cartas arriba a 6 abajo. Las filas de 2, 4 y 6 cartas van boca arriba, las demás boca abajo. Una carta boca abajo se gira en cuanto nada la cubre. Con Pantheon, la misma pirámide. Con Agora (o las dos expansiones), de 3 cartas arriba a 7 abajo. Estrellas de la era I: cuando se revela una carta con estrella, toma las dos primeras cartas del mazo de dioses del color de la ficha, quédate una y colócala donde quieras en el tablero.",
+       "figure": "img/rules/70f668985fc.webp",
+       "caption": "Se toman primero las cartas de abajo."
+      },
+      {
+       "title": "Era II",
+       "body": "20 cartas en pirámide invertida: 6 cartas arriba, 2 abajo. Las mismas filas boca arriba y boca abajo que en la era I. Con Agora (o las dos expansiones): 7 cartas arriba, 3 abajo. Estrellas de la era II: son descuentos para pagar a los dioses.",
+       "figure": "img/rules/1e39f0e4115.webp"
+      },
+      {
+       "title": "Era III",
+       "body": "20 cartas: 17 cartas de la era III y 3 gremios al azar, mezclados. Filas de 2, 3, 4, 2, 4, 3 y 2 cartas; las dos cartas del medio van separadas, una a cada lado. Con Agora (o las dos expansiones): filas de 2, 3, 4, 5, 4, 3 y 2 cartas.",
+       "figure": "img/rules/5611b5c396e.webp"
+      },
+      {
        "title": "Monedas y recursos",
        "body": "Descartar una carta da 2 monedas, más 1 por cada carta amarilla que tengas. Un recurso que te falte se compra a la banca: 2 monedas, más 1 por cada unidad que produzca el rival."
       },
@@ -2918,6 +3616,278 @@
     }
    ]
   },
+  "uno": {
+   "label": "Uno",
+   "tagline": "El primero a 500 puntos",
+   "variants": [
+    {
+     "title": "Uno",
+     "facts": {
+      "players": "2 a 10 jugadores",
+      "duration": "30 a 60 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 7 años",
+      "equipment": "Una baraja de Uno (108 cartas)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "De 2 a 10 jugadores, 7 cartas cada uno. Juega una carta del mismo color, número o símbolo que la de arriba. El primero en jugar su última carta gana la ronda."
+      },
+      {
+       "title": "Las cartas especiales",
+       "body": "",
+       "points": [
+        "+2: el siguiente roba 2 cartas y pierde el turno.",
+        "Cambio de sentido: el sentido del juego cambia.",
+        "Salta: el siguiente no juega.",
+        "Comodín: eliges el color. Comodín +4: además, el siguiente roba 4 cartas."
+       ],
+       "tip": "¿Te queda una carta? Grita «¡Uno!», si no, robas 2 cartas."
+      },
+      {
+       "title": "Contar los puntos",
+       "body": "El ganador de la ronda suma los puntos de las cartas que quedan en la mano de los demás. El primero en llegar a 500 puntos gana la partida.",
+       "points": [
+        "Cartas numéricas: su valor",
+        "+2, cambio de sentido y salta: 20 puntos",
+        "Comodín y comodín +4: 50 puntos"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fiveCrowns": {
+   "label": "Five Crowns",
+   "tagline": "11 rondas, un comodín distinto cada vez",
+   "variants": [
+    {
+     "title": "Five Crowns",
+     "facts": {
+      "players": "2 a 7 jugadores",
+      "duration": "45 a 60 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "El juego Five Crowns (116 cartas)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "De 2 a 7 jugadores, en 11 rondas. En la primera, cada uno recibe 3 cartas; una más en cada ronda, hasta 13. Gana el total más bajo tras la última ronda."
+      },
+      {
+       "title": "El comodín que cambia",
+       "body": "En cada ronda, una carta se vuelve comodín además de los comodines del juego: los 3 cuando hay 3 cartas, los 4 con 4 cartas… y luego las jotas, las reinas y los reyes. Scoroo lo muestra al empezar cada ronda."
+      },
+      {
+       "title": "En tu turno",
+       "body": "Roba una carta (del mazo o del descarte) y luego descarta una. El objetivo: colocar todas tus cartas en tríos (3 cartas del mismo valor) o escaleras (3 cartas seguidas del mismo palo)."
+      },
+      {
+       "title": "Fin de la ronda",
+       "body": "En cuanto un jugador lo tiene todo colocado, cada uno de los demás juega un último turno. Luego se cuentan las cartas no colocadas: su valor, 20 por un comodín del juego, 50 por un comodín de la ronda… según tu caja. Quien terminó suma 0."
+      }
+     ]
+    }
+   ]
+  },
+  "sixNimmt": {
+   "label": "¡Toma 6!",
+   "tagline": "Gana quien tiene menos cabezas de toro",
+   "variants": [
+    {
+     "title": "¡Toma 6!",
+     "facts": {
+      "players": "2 a 10 jugadores",
+      "duration": "30 a 45 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "El juego Toma 6 (104 cartas)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "De 2 a 10 jugadores, 10 cartas cada uno. Las cartas del 1 al 104 llevan cabezas de toro: hay que recoger las menos posibles. La partida termina cuando alguien llega a 66 cabezas, y gana quien tiene menos."
+      },
+      {
+       "title": "En cada turno",
+       "body": "Todos eligen una carta en secreto y luego se revelan. De la más baja a la más alta, cada una va al final de la fila que termina con la carta más cercana por debajo."
+      },
+      {
+       "title": "Recoger una fila",
+       "body": "",
+       "points": [
+        "Tu carta sería la 6.ª de la fila: recoges las 5 primeras y la tuya empieza la fila.",
+        "Tu carta es más baja que todos los finales de fila: recoges la fila que quieras."
+       ],
+       "tip": "Al final de la ronda, cada uno cuenta las cabezas de sus cartas recogidas y las anota en Scoroo."
+      }
+     ]
+    }
+   ]
+  },
+  "trio": {
+   "label": "Trio",
+   "tagline": "Tres tríos, o el trío de 7",
+   "variants": [
+    {
+     "title": "Trio",
+     "facts": {
+      "players": "3 a 6 jugadores",
+      "duration": "15 a 20 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 6 años",
+      "equipment": "El juego Trio (36 cartas)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "De 3 a 6 jugadores. Cartas del 1 al 12, tres de cada: un juego de memoria donde hay que reunir tríos, tres cartas iguales. El primero en reunir tres tríos, o el trío de 7, gana la ronda.",
+       "figure": "img/rules/b053ad5fa30.webp",
+       "caption": "El trío de 7 gana al instante"
+      },
+      {
+       "title": "En tu turno",
+       "body": "Revela cartas una a una: pide a un jugador su carta más baja o más alta, o gira una carta del centro. Mientras sean iguales, sigue; a la tercera, ganas el trío. Si no, todo vuelve a su sitio y le toca al siguiente."
+      },
+      {
+       "title": "La partida",
+       "body": "En Scoroo, anota quién gana cada ronda: el primero en ganar 3 rondas gana la partida."
+      }
+     ]
+    }
+   ]
+  },
+  "dnup": {
+   "label": "Dnup",
+   "tagline": "El primero a 4 puntos",
+   "variants": [
+    {
+     "title": "Dnup",
+     "facts": {
+      "players": "2 a 5 jugadores",
+      "duration": "20 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 8 años",
+      "equipment": "El juego Dnup (40 cartas reversibles)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "De 2 a 5 jugadores. Cada carta tiene dos caras y no se pueden girar, salvo cuando el juego lo permite. ¡Vacía tu mano antes que los demás!"
+      },
+      {
+       "title": "En tu turno",
+       "body": "Descarta tu serie del turno anterior, si la hay, y haz una sola acción:",
+       "points": [
+        "Jugar una serie: una o varias cartas del mismo valor, más alta que una serie del mismo tamaño.",
+        "Añadir una carta del mismo valor a la serie de un rival.",
+        "Robar la serie de un rival: le das la vuelta y la tomas en la mano.",
+        "Girar toda tu mano."
+       ]
+      },
+      {
+       "title": "Contar los puntos",
+       "body": "El primero en vaciar su mano suma 2 puntos, el segundo 1 punto, y la ronda termina. El primero en llegar a 4 puntos gana. A dos jugadores, el primero en vaciar su mano gana la ronda; gana quien llegue a 2 rondas."
+      }
+     ]
+    }
+   ]
+  },
+  "scopa": {
+   "label": "Escoba",
+   "tagline": "El primero a 11, escoba tras escoba",
+   "variants": [
+    {
+     "title": "Escoba",
+     "facts": {
+      "players": "2 a 6 jugadores",
+      "duration": "20 a 40 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "Una baraja italiana de 40 cartas (o una baraja clásica sin 8, 9 ni 10)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "El gran clásico italiano, con 40 cartas (sin 8, 9 ni 10 con una baraja clásica). De 2 a 6 jugadores; a 4, se suele jugar dos contra dos, los compañeros frente a frente. Cada uno recibe 3 cartas y se ponen 4 boca arriba en el centro.",
+       "figure": "img/rules/1b40b5c61d6.webp"
+      },
+      {
+       "title": "En tu turno",
+       "body": "Juega una carta. Si tiene el mismo valor que una carta del centro, la recoges; si no, puedes recoger varias cartas cuya suma dé su valor (sota 8, caballo o reina 9, rey 10). Una carta que no recoge nada se queda en el centro. Cuando las manos se vacían, se reparten 3 cartas más a cada uno.",
+       "tip": "Una carta del mismo valor siempre va antes que una suma: con un 6 en el centro, un 6 jugado se lleva el 6, no el 4 y el 2."
+      },
+      {
+       "title": "La escoba",
+       "body": "¿Recoges todas las cartas del centro de una vez? Es una escoba: 1 punto. Deja una carta aparte, boca arriba, para contarla. La última jugada de la mano no cuenta como escoba."
+      },
+      {
+       "title": "Contar los puntos",
+       "body": "Al final de la mano, el último que recogió se lleva las cartas que quedan en el centro. Luego 1 punto por cada uno de estos cuatro:",
+       "points": [
+        "Cartas: el que más cartas recoge.",
+        "Oros: quien tenga más cartas de oros (diamantes con una baraja francesa).",
+        "El siete de oros (el settebello).",
+        "Primiera: normalmente, quien tenga más sietes (y luego más seises si hay empate). Regla completa: la mejor carta de cada palo, contada 7 = 21, 6 = 18, as = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, figuras = 10; gana el total más alto."
+       ],
+       "tip": "Si hay empate en cartas, oros o primera, nadie se lleva ese punto.",
+       "figure": "img/rules/22da4e449c6.webp",
+       "caption": "El siete de oros siempre vale 1 punto"
+      },
+      {
+       "title": "Fin de la partida",
+       "body": "El primero en llegar a 11 puntos gana. Si varios llegan a la vez con el mismo total, se juega una mano más."
+      }
+     ]
+    }
+   ]
+  },
+  "scrabble": {
+   "label": "Scrabble",
+   "tagline": "Palabra a palabra, letras restantes al final",
+   "variants": [
+    {
+     "title": "Scrabble",
+     "facts": {
+      "players": "2 a 4 jugadores",
+      "duration": "60 a 90 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "Un Scrabble (tablero, 102 fichas, atriles y bolsa)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "De 2 a 4 jugadores, 7 fichas cada uno. Forma palabras en el tablero, cruzadas con las ya colocadas. Al terminar la partida, gana el total más alto."
+      },
+      {
+       "title": "Contar una palabra",
+       "body": "",
+       "points": [
+        "Cada letra vale los puntos que lleva escritos.",
+        "Casilla de letra doble o triple: solo esa letra cuenta doble o triple.",
+        "Casilla de palabra doble o triple: toda la palabra cuenta doble o triple.",
+        "Las 7 letras colocadas de una vez: un Scrabble, 50 puntos de bonificación."
+       ],
+       "tip": "En Scoroo, una ronda es una vuelta a la mesa: cada uno anota los puntos de su palabra. El botón «Calcular una palabra» suma las letras y las casillas por ti."
+      },
+      {
+       "title": "Fin de la partida",
+       "body": "¿La bolsa está vacía y un jugador ha colocado todas sus letras? Los demás restan el valor de sus letras restantes y quien terminó suma todo ese total al suyo. En Scoroo, toca «Fin de la partida»: introduce las letras restantes de cada uno y el cálculo se hace solo."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Estrellas × barrios, más las piedras",
@@ -2960,6 +3930,59 @@
         "Jardines: siempre."
        ],
        "tip": "En caso de empate, gana quien tenga más piedras."
+      }
+     ]
+    }
+   ]
+  },
+  "qwixx": {
+   "label": "Qwixx",
+   "tagline": "Cuatro colores, una hoja cada uno",
+   "variants": [
+    {
+     "title": "Qwixx",
+     "facts": {
+      "players": "2 a 5 jugadores",
+      "duration": "15 a 20 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 8 años",
+      "equipment": "El juego Qwixx (6 dados y un bloc de hojas)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "Cada uno tiene su hoja con cuatro filas de colores. Se tachan números con los dados, siempre de izquierda a derecha. Gana quien tenga más puntos al final."
+      },
+      {
+       "title": "En tu turno",
+       "body": "El jugador activo lanza los seis dados: dos blancos y uno de cada color.",
+       "points": [
+        "Todos pueden tachar la suma de los dos dados blancos, en la fila que quieran.",
+        "Después, solo el jugador activo puede tachar un dado blanco más uno de color, en la fila de ese color.",
+        "Las casillas que quedan a la izquierda de una cruz se pierden."
+       ],
+       "figure": "img/rules/41d5abb2a7c.webp",
+       "caption": "Dos dados blancos: 7, para tachar en cualquier fila"
+      },
+      {
+       "title": "Tirada fallida",
+       "body": "Si el jugador activo no tacha nada en su turno, marca una tirada fallida: 5 puntos menos."
+      },
+      {
+       "title": "Cerrar una fila",
+       "body": "Con al menos 5 cruces en una fila, puedes tachar su último número (12, o 2 en verde y azul) y después el candado: cuenta como una cruz más. El dado de ese color sale del juego para todos."
+      },
+      {
+       "title": "Fin de la partida",
+       "body": "La partida termina cuando un jugador tiene 4 tiradas fallidas, o cuando se han cerrado dos filas."
+      },
+      {
+       "title": "Contar los puntos",
+       "body": "Cada fila puntúa según su número de cruces, candado incluido. Se restan 5 puntos por tirada fallida.",
+       "tip": "En Scoroo, cada uno introduce el número de cruces de sus filas, al mismo tiempo que los demás.",
+       "figure": "img/rules/3e6d8104a19.webp",
+       "caption": "1 cruz = 1 punto, 2 cruces = 3, 3 cruces = 6… 12 cruces = 78"
       }
      ]
     }
@@ -3692,6 +4715,22 @@
        "body": "Die Karten des Zeitalters liegen als Pyramide aus, manche verdeckt. Wenn du dran bist, nimm eine freie Karte (die von nichts bedeckt ist): Bau sie, wirf sie für Münzen ab oder nutze sie, um eines deiner Weltwunder zu bauen."
       },
       {
+       "title": "Zeitalter I",
+       "body": "20 Karten als Pyramide, von 2 Karten oben bis 6 unten. Die Reihen mit 2, 4 und 6 Karten liegen offen, die anderen verdeckt. Eine verdeckte Karte wird umgedreht, sobald nichts mehr auf ihr liegt. Mit Pantheon dieselbe Pyramide. Mit Agora (oder beiden Erweiterungen) von 3 Karten oben bis 7 unten. Sterne im Zeitalter I: Wird eine Karte mit Stern aufgedeckt, nehmt die obersten zwei Karten des Götterstapels in der Farbe des Plättchens, behaltet eine und legt sie an eine beliebige Stelle auf dem Spielplan.",
+       "figure": "img/rules/b6ba0d59450.webp",
+       "caption": "Zuerst werden die unteren Karten genommen."
+      },
+      {
+       "title": "Zeitalter II",
+       "body": "20 Karten als umgedrehte Pyramide: 6 Karten oben, 2 unten. Dieselben offenen und verdeckten Reihen wie im Zeitalter I. Mit Agora (oder beiden Erweiterungen): 7 Karten oben, 3 unten. Sterne im Zeitalter II: Sie sind Rabatte, um die Götter zu bezahlen.",
+       "figure": "img/rules/8216e7a5f89.webp"
+      },
+      {
+       "title": "Zeitalter III",
+       "body": "20 Karten: 17 Karten des Zeitalters III und 3 zufällige Gilden, gemischt. Reihen mit 2, 3, 4, 2, 4, 3 und 2 Karten; die zwei mittleren Karten liegen auseinander, je eine an jeder Seite. Mit Agora (oder beiden Erweiterungen): Reihen mit 2, 3, 4, 5, 4, 3 und 2 Karten.",
+       "figure": "img/rules/408cdbe677f.webp"
+      },
+      {
        "title": "Münzen und Ressourcen",
        "body": "Eine Karte abwerfen bringt 2 Münzen, plus 1 pro gelber Karte, die du hast. Ein Rohstoff, der dir fehlt, wird bei der Bank gekauft: 2 Münzen, plus 1 für jedes Exemplar, das der Gegner produziert."
       },
@@ -3907,6 +4946,278 @@
     }
    ]
   },
+  "uno": {
+   "label": "Uno",
+   "tagline": "Wer zuerst 500 Punkte hat",
+   "variants": [
+    {
+     "title": "Uno",
+     "facts": {
+      "players": "2 bis 10 Spieler",
+      "duration": "30 bis 60 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 7 Jahren",
+      "equipment": "Ein Uno-Spiel (108 Karten)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "2 bis 10 Spieler, je 7 Karten. Lege eine Karte in derselben Farbe, mit derselben Zahl oder demselben Symbol wie die oberste. Wer zuerst seine letzte Karte ablegt, gewinnt die Runde."
+      },
+      {
+       "title": "Die Aktionskarten",
+       "body": "",
+       "points": [
+        "+2: der Nächste zieht 2 Karten und setzt aus.",
+        "Richtungswechsel: die Spielrichtung ändert sich.",
+        "Aussetzen: der Nächste spielt nicht.",
+        "Farbwahl: du wählst die Farbe. +4: zusätzlich zieht der Nächste 4 Karten."
+       ],
+       "tip": "Nur noch eine Karte? Ruf „Uno!“, sonst ziehst du 2 Karten."
+      },
+      {
+       "title": "Punkte zählen",
+       "body": "Der Rundensieger bekommt die Punkte der Karten, die die anderen noch auf der Hand haben. Wer zuerst 500 Punkte hat, gewinnt.",
+       "points": [
+        "Zahlenkarten: ihr Wert",
+        "+2, Richtungswechsel und Aussetzen: 20 Punkte",
+        "Farbwahl und +4: 50 Punkte"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fiveCrowns": {
+   "label": "Five Crowns",
+   "tagline": "11 Runden, jedes Mal ein anderer Joker",
+   "variants": [
+    {
+     "title": "Five Crowns",
+     "facts": {
+      "players": "2 bis 7 Spieler",
+      "duration": "45 bis 60 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel Five Crowns (116 Karten)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "2 bis 7 Spieler, 11 Runden. In der ersten bekommt jeder 3 Karten, in jeder Runde eine mehr, bis 13. Die niedrigste Summe nach der letzten Runde gewinnt."
+      },
+      {
+       "title": "Der wechselnde Joker",
+       "body": "In jeder Runde wird zusätzlich zu den Jokern eine Karte zum Joker: die 3er bei 3 Karten, die 4er bei 4 Karten … dann Buben, Damen und Könige. Scoroo zeigt sie zu Beginn jeder Runde an."
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Ziehe eine Karte (vom Stapel oder vom Ablagestapel) und lege eine ab. Ziel: alle Karten in Sätze (3 gleiche Werte) oder Folgen (3 aufeinanderfolgende derselben Farbe) bringen."
+      },
+      {
+       "title": "Rundenende",
+       "body": "Sobald ein Spieler alles ausgelegt hat, macht jeder andere noch einen letzten Zug. Dann zählen die nicht ausgelegten Karten: ihr Wert, 20 für einen Joker, 50 für den Joker der Runde … je nach Schachtel. Wer fertig ist, bekommt 0."
+      }
+     ]
+    }
+   ]
+  },
+  "sixNimmt": {
+   "label": "6 nimmt!",
+   "tagline": "Die wenigsten Hornochsen gewinnen",
+   "variants": [
+    {
+     "title": "6 nimmt!",
+     "facts": {
+      "players": "2 bis 10 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel 6 nimmt! (104 Karten)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "2 bis 10 Spieler, je 10 Karten. Die Karten 1 bis 104 tragen Hornochsen: sammle möglichst wenige. Das Spiel endet, wenn jemand 66 Hornochsen hat, und die wenigsten gewinnen."
+      },
+      {
+       "title": "In jedem Zug",
+       "body": "Alle wählen geheim eine Karte, dann werden sie aufgedeckt. Von der niedrigsten zur höchsten kommt jede ans Ende der Reihe, deren letzte Karte am nächsten darunter liegt."
+      },
+      {
+       "title": "Eine Reihe nehmen",
+       "body": "",
+       "points": [
+        "Deine Karte wäre die 6. der Reihe: du nimmst die ersten 5, deine beginnt die Reihe.",
+        "Deine Karte ist niedriger als alle Reihenenden: du nimmst eine Reihe deiner Wahl."
+       ],
+       "tip": "Am Ende der Runde zählt jeder die Hornochsen seiner genommenen Karten und trägt sie in Scoroo ein."
+      }
+     ]
+    }
+   ]
+  },
+  "trio": {
+   "label": "Trio",
+   "tagline": "Drei Trios oder das Siebener-Trio",
+   "variants": [
+    {
+     "title": "Trio",
+     "facts": {
+      "players": "3 bis 6 Spieler",
+      "duration": "15 bis 20 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 6 Jahren",
+      "equipment": "Das Spiel Trio (36 Karten)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "3 bis 6 Spieler. Karten von 1 bis 12, je dreimal: ein Gedächtnisspiel, bei dem man Trios sammelt, drei gleiche Karten. Wer zuerst drei Trios oder das Siebener-Trio hat, gewinnt die Runde.",
+       "figure": "img/rules/b053ad5fa30.webp",
+       "caption": "Das Siebener-Trio gewinnt sofort"
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Decke Karten nacheinander auf: frage einen Spieler nach seiner niedrigsten oder höchsten Karte oder drehe eine Karte in der Mitte um. Solange sie gleich sind, mach weiter; bei der dritten gewinnst du das Trio. Sonst kommt alles zurück und der Nächste ist dran."
+      },
+      {
+       "title": "Das Spiel",
+       "body": "Trage in Scoroo ein, wer jede Runde gewinnt: wer zuerst 3 Runden gewinnt, gewinnt das Spiel."
+      }
+     ]
+    }
+   ]
+  },
+  "dnup": {
+   "label": "Dnup",
+   "tagline": "Wer zuerst 4 Punkte hat",
+   "variants": [
+    {
+     "title": "Dnup",
+     "facts": {
+      "players": "2 bis 5 Spieler",
+      "duration": "20 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel Dnup (40 Wendekarten)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "2 bis 5 Spieler. Jede Karte hat zwei Seiten, und du darfst deine Karten nicht umdrehen, außer das Spiel erlaubt es. Werde deine Hand vor den anderen los!"
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Lege deine Serie aus der vorigen Runde ab, falls vorhanden, und führe dann genau eine Aktion aus:",
+       "points": [
+        "Eine Serie spielen: eine oder mehrere Karten gleichen Werts, höher als eine Serie derselben Größe.",
+        "Eine Karte gleichen Werts an die Serie eines Gegners anlegen.",
+        "Die Serie eines Gegners stehlen: umdrehen und auf die Hand nehmen.",
+        "Deine ganze Hand umdrehen."
+       ]
+      },
+      {
+       "title": "Punkte zählen",
+       "body": "Wer zuerst seine Hand leert, bekommt 2 Punkte, der Zweite 1 Punkt, und die Runde endet. Wer zuerst 4 Punkte hat, gewinnt. Zu zweit gewinnt die Runde, wer zuerst seine Hand leert; 2 gewonnene Runden reichen."
+      }
+     ]
+    }
+   ]
+  },
+  "scopa": {
+   "label": "Scopa",
+   "tagline": "Wer zuerst 11 hat, Scopa um Scopa",
+   "variants": [
+    {
+     "title": "Scopa",
+     "facts": {
+      "players": "2 bis 6 Spieler",
+      "duration": "20 bis 40 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Ein italienisches Blatt mit 40 Karten (oder ein normales Blatt ohne 8, 9 und 10)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "Der große italienische Klassiker mit 40 Karten (ohne 8, 9 und 10 bei einem normalen Blatt). 2 bis 6 Spieler; zu viert spielt man oft zwei gegen zwei, die Partner sitzen sich gegenüber. Jeder bekommt 3 Karten, 4 liegen offen in der Mitte.",
+       "figure": "img/rules/1b40b5c61d6.webp"
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Spiele eine Karte. Hat sie den gleichen Wert wie eine Karte in der Mitte, nimmst du diese; sonst darfst du mehrere Karten nehmen, deren Summe ihren Wert ergibt (Bube 8, Reiter oder Dame 9, König 10). Eine Karte, die nichts nimmt, bleibt in der Mitte. Sind alle Hände leer, bekommt jeder 3 neue Karten.",
+       "tip": "Eine gleiche Karte geht immer vor einer Summe: Liegt eine 6 in der Mitte, nimmt eine gespielte 6 die 6, nicht die 4 und die 2."
+      },
+      {
+       "title": "Die Scopa",
+       "body": "Du nimmst alle Karten der Mitte auf einmal? Das ist eine Scopa: 1 Punkt. Leg eine Karte offen beiseite, um sie zu zählen. Der letzte Zug der Runde zählt nicht als Scopa."
+      },
+      {
+       "title": "Punkte zählen",
+       "body": "Am Ende der Runde nimmt, wer zuletzt gestochen hat, die restlichen Karten der Mitte. Dann gibt es je 1 Punkt für diese vier:",
+       "points": [
+        "Karten: die meisten gesammelten Karten.",
+        "Münzen: die meisten Münzkarten (Karo bei einem normalen Kartenspiel).",
+        "Die Denari-Sieben (das Settebello).",
+        "Primiera: meist, wer die meisten Siebener hat (bei Gleichstand die meisten Sechser). Vollständige Regel: die beste Karte jeder Farbe, gezählt 7 = 21, 6 = 18, Ass = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, Bildkarten = 10; die höchste Summe gewinnt."
+       ],
+       "tip": "Bei Gleichstand bei Karten, Denari oder Primiera bekommt niemand diesen Punkt.",
+       "figure": "img/rules/22da4e449c6.webp",
+       "caption": "Die Denari-Sieben bringt immer 1 Punkt"
+      },
+      {
+       "title": "Spielende",
+       "body": "Wer zuerst 11 Punkte hat, gewinnt. Erreichen mehrere sie gleichzeitig mit gleicher Summe, wird eine Runde mehr gespielt."
+      }
+     ]
+    }
+   ]
+  },
+  "scrabble": {
+   "label": "Scrabble",
+   "tagline": "Wort für Wort, übrige Buchstaben am Ende",
+   "variants": [
+    {
+     "title": "Scrabble",
+     "facts": {
+      "players": "2 bis 4 Spieler",
+      "duration": "60 bis 90 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Ein Scrabble (Brett, 102 Steine, Bänkchen und Beutel)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "2 bis 4 Spieler, je 7 Buchstaben. Bilde Wörter auf dem Brett, die sich mit den gelegten kreuzen. Am Ende gewinnt die höchste Summe."
+      },
+      {
+       "title": "Ein Wort zählen",
+       "body": "",
+       "points": [
+        "Jeder Buchstabe zählt die aufgedruckten Punkte.",
+        "Doppelter oder dreifacher Buchstabenwert: nur dieser Buchstabe zählt doppelt oder dreifach.",
+        "Doppelter oder dreifacher Wortwert: das ganze Wort zählt doppelt oder dreifach.",
+        "Alle 7 Buchstaben auf einmal gelegt: ein Scrabble, 50 Bonuspunkte."
+       ],
+       "tip": "In Scoroo ist eine Runde ein Durchgang am Tisch: Jeder trägt die Punkte seines Wortes ein. Die Schaltfläche „Wort berechnen“ zählt Buchstaben und Felder für dich."
+      },
+      {
+       "title": "Spielende",
+       "body": "Der Beutel ist leer und jemand hat alle Buchstaben gelegt? Alle anderen ziehen den Wert ihrer restlichen Buchstaben ab, und wer fertig ist, bekommt diese Summe dazu. Tippe in Scoroo auf „Spielende“: Gib die restlichen Buchstaben jedes Spielers ein, der Rest wird berechnet."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Sterne × Viertel, plus Steine",
@@ -3949,6 +5260,59 @@
         "Gärten: immer."
        ],
        "tip": "Bei Gleichstand gewinnt, wer die meisten Steine hat."
+      }
+     ]
+    }
+   ]
+  },
+  "qwixx": {
+   "label": "Qwixx",
+   "tagline": "Vier Farben, für jeden ein Blatt",
+   "variants": [
+    {
+     "title": "Qwixx",
+     "facts": {
+      "players": "2 bis 5 Spieler",
+      "duration": "15 bis 20 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 8 Jahren",
+      "equipment": "Das Spiel Qwixx (6 Würfel und ein Block Wertungsblätter)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "Jeder hat ein Blatt mit vier farbigen Reihen. Mit den Würfeln kreuzt man Zahlen an, immer von links nach rechts. Wer am Ende die meisten Punkte hat, gewinnt."
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Der aktive Spieler wirft die sechs Würfel: zwei weiße und einen in jeder Farbe.",
+       "points": [
+        "Alle dürfen die Summe der beiden weißen Würfel in einer Reihe ihrer Wahl ankreuzen.",
+        "Danach darf nur der aktive Spieler einen weißen plus einen farbigen Würfel in der Reihe dieser Farbe ankreuzen.",
+        "Felder links von einem Kreuz, die übersprungen wurden, sind verloren."
+       ],
+       "figure": "img/rules/41d5abb2a7c.webp",
+       "caption": "Zwei weiße Würfel: 7, in einer beliebigen Reihe ankreuzen"
+      },
+      {
+       "title": "Fehlwurf",
+       "body": "Kreuzt der aktive Spieler in seinem Zug nichts an, notiert er einen Fehlwurf: 5 Punkte Abzug."
+      },
+      {
+       "title": "Eine Reihe abschließen",
+       "body": "Mit mindestens 5 Kreuzen in einer Reihe darfst du ihre letzte Zahl ankreuzen (12, bzw. 2 bei Grün und Blau) und dann das Schloss: Es zählt als ein Kreuz mehr. Der Würfel dieser Farbe ist für alle aus dem Spiel."
+      },
+      {
+       "title": "Spielende",
+       "body": "Das Spiel endet, sobald ein Spieler 4 Fehlwürfe hat oder zwei Reihen abgeschlossen wurden."
+      },
+      {
+       "title": "Punkte zählen",
+       "body": "Jede Reihe bringt Punkte nach Anzahl ihrer Kreuze, Schloss inklusive. Pro Fehlwurf werden 5 Punkte abgezogen.",
+       "tip": "In Scoroo trägt jeder die Anzahl Kreuze seiner Reihen ein, gleichzeitig mit den anderen.",
+       "figure": "img/rules/3e6d8104a19.webp",
+       "caption": "1 Kreuz = 1 Punkt, 2 Kreuze = 3, 3 Kreuze = 6 … 12 Kreuze = 78"
       }
      ]
     }
@@ -4681,6 +6045,22 @@
        "body": "Le carte dell’era si dispongono a piramide, alcune coperte. Al tuo turno, prendi una carta libera (non coperta da niente): costruiscila, scartala per avere monete, o usala per costruire una delle tue meraviglie."
       },
       {
+       "title": "Era I",
+       "body": "20 carte a piramide, da 2 carte in alto a 6 in basso. Le file da 2, 4 e 6 carte sono scoperte, le altre coperte. Una carta coperta si gira appena niente la copre più. Con Pantheon, la stessa piramide. Con Agora (o entrambe le espansioni), da 3 carte in alto a 7 in basso. Stelle dell’era I: quando una carta con la stella viene scoperta, prendete le prime due carte del mazzo degli dèi del colore del segnalino, tenetene una e piazzatela dove volete sul tabellone.",
+       "figure": "img/rules/575307635cb.webp",
+       "caption": "Si prendono prima le carte in basso."
+      },
+      {
+       "title": "Era II",
+       "body": "20 carte a piramide rovesciata: 6 carte in alto, 2 in basso. Stesse file scoperte e coperte dell’era I. Con Agora (o entrambe le espansioni): 7 carte in alto, 3 in basso. Stelle dell’era II: sono sconti per pagare gli dèi.",
+       "figure": "img/rules/9b3846f9dc.webp"
+      },
+      {
+       "title": "Era III",
+       "body": "20 carte: 17 carte dell’era III e 3 gilde a caso, mescolate. File da 2, 3, 4, 2, 4, 3 e 2 carte; le due carte centrali sono separate, una per lato. Con Agora (o entrambe le espansioni): file da 2, 3, 4, 5, 4, 3 e 2 carte.",
+       "figure": "img/rules/a70db8a9935.webp"
+      },
+      {
        "title": "Monete e risorse",
        "body": "Scartare una carta dà 2 monete, più 1 per ogni carta gialla che hai. Una risorsa che ti manca si compra dalla banca: 2 monete, più 1 per ogni copia che produce l’avversario."
       },
@@ -4896,6 +6276,278 @@
     }
    ]
   },
+  "uno": {
+   "label": "Uno",
+   "tagline": "Il primo a 500 punti",
+   "variants": [
+    {
+     "title": "Uno",
+     "facts": {
+      "players": "Da 2 a 10 giocatori",
+      "duration": "30-60 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 7 anni",
+      "equipment": "Un mazzo di Uno (108 carte)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Da 2 a 10 giocatori, 7 carte ciascuno. Gioca una carta dello stesso colore, numero o simbolo di quella in cima. Il primo a giocare l’ultima carta vince la mano."
+      },
+      {
+       "title": "Le carte speciali",
+       "body": "",
+       "points": [
+        "+2: il successivo pesca 2 carte e salta il turno.",
+        "Inverti: il senso di gioco cambia.",
+        "Salta: il successivo non gioca.",
+        "Jolly: scegli il colore. Jolly +4: in più, il successivo pesca 4 carte."
+       ],
+       "tip": "Ti resta una carta? Grida «Uno!», altrimenti peschi 2 carte."
+      },
+      {
+       "title": "Contare i punti",
+       "body": "Il vincitore della mano segna i punti delle carte rimaste in mano agli altri. Il primo a 500 punti vince la partita.",
+       "points": [
+        "Carte numerate: il loro valore",
+        "+2, inverti e salta: 20 punti",
+        "Jolly e jolly +4: 50 punti"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fiveCrowns": {
+   "label": "Five Crowns",
+   "tagline": "11 mani, un jolly diverso ogni volta",
+   "variants": [
+    {
+     "title": "Five Crowns",
+     "facts": {
+      "players": "Da 2 a 7 giocatori",
+      "duration": "45-60 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Five Crowns (116 carte)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Da 2 a 7 giocatori, in 11 mani. Alla prima, ognuno riceve 3 carte; una in più a ogni mano, fino a 13. Vince il totale più basso dopo l’ultima mano."
+      },
+      {
+       "title": "Il jolly che cambia",
+       "body": "A ogni mano, una carta diventa jolly oltre ai jolly del gioco: i 3 quando si hanno 3 carte, i 4 con 4 carte… poi i fanti, le regine e i re. Scoroo lo mostra all’inizio di ogni mano."
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Pesca una carta (dal mazzo o dagli scarti), poi scartane una. Lo scopo: sistemare tutte le carte in tris (3 carte dello stesso valore) o scale (3 carte in fila dello stesso seme)."
+      },
+      {
+       "title": "Fine della mano",
+       "body": "Appena un giocatore ha sistemato tutto, ognuno degli altri gioca un ultimo turno. Poi si contano le carte non sistemate: il loro valore, 20 per un jolly del gioco, 50 per il jolly della mano… secondo la tua scatola. Chi ha chiuso segna 0."
+      }
+     ]
+    }
+   ]
+  },
+  "sixNimmt": {
+   "label": "Prendi 6!",
+   "tagline": "Vince chi ha meno teste di toro",
+   "variants": [
+    {
+     "title": "Prendi 6!",
+     "facts": {
+      "players": "Da 2 a 10 giocatori",
+      "duration": "30-45 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Prendi 6! (104 carte)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Da 2 a 10 giocatori, 10 carte ciascuno. Le carte da 1 a 104 hanno teste di toro: bisogna prenderne il meno possibile. La partita finisce quando qualcuno arriva a 66 teste, e vince chi ne ha meno."
+      },
+      {
+       "title": "A ogni turno",
+       "body": "Tutti scelgono una carta in segreto, poi si rivelano. Dalla più bassa alla più alta, ognuna va in fondo alla fila che finisce con la carta più vicina sotto di lei."
+      },
+      {
+       "title": "Prendere una fila",
+       "body": "",
+       "points": [
+        "La tua carta sarebbe la 6ª della fila: prendi le prime 5, la tua inizia la fila.",
+        "La tua carta è più bassa di tutte le fine fila: prendi la fila che vuoi."
+       ],
+       "tip": "Alla fine della mano, ognuno conta le teste delle carte prese e le segna in Scoroo."
+      }
+     ]
+    }
+   ]
+  },
+  "trio": {
+   "label": "Trio",
+   "tagline": "Tre tris, o il tris di 7",
+   "variants": [
+    {
+     "title": "Trio",
+     "facts": {
+      "players": "Da 3 a 6 giocatori",
+      "duration": "15-20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 6 anni",
+      "equipment": "Il gioco Trio (36 carte)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Da 3 a 6 giocatori. Carte da 1 a 12, tre per tipo: un gioco di memoria in cui bisogna riunire tris, tre carte uguali. Il primo a riunire tre tris, o il tris di 7, vince la mano.",
+       "figure": "img/rules/b053ad5fa30.webp",
+       "caption": "Il tris di 7 fa vincere subito"
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Rivela le carte una a una: chiedi a un giocatore la sua carta più bassa o più alta, o gira una carta al centro. Finché sono uguali, continua; alla terza vinci il tris. Altrimenti si rimette tutto a posto e tocca al successivo."
+      },
+      {
+       "title": "La partita",
+       "body": "In Scoroo, segna chi vince ogni mano: il primo a vincere 3 mani vince la partita."
+      }
+     ]
+    }
+   ]
+  },
+  "dnup": {
+   "label": "Dnup",
+   "tagline": "Il primo a 4 punti",
+   "variants": [
+    {
+     "title": "Dnup",
+     "facts": {
+      "players": "Da 2 a 5 giocatori",
+      "duration": "20 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Dnup (40 carte reversibili)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Da 2 a 5 giocatori. Ogni carta ha due facce e non si possono girare le proprie carte, salvo quando il gioco lo permette. Svuota la mano prima degli altri!"
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Scarta la tua serie del turno precedente, se c’è, poi fai una sola azione:",
+       "points": [
+        "Giocare una serie: una o più carte dello stesso valore, più alta di una serie della stessa dimensione.",
+        "Aggiungere una carta dello stesso valore alla serie di un avversario.",
+        "Rubare la serie di un avversario: la giri e la prendi in mano.",
+        "Girare tutta la mano."
+       ]
+      },
+      {
+       "title": "Contare i punti",
+       "body": "Il primo a svuotare la mano segna 2 punti, il secondo 1 punto, e la mano finisce. Il primo a 4 punti vince. In due, il primo a svuotare la mano vince la mano; vince chi arriva a 2 mani."
+      }
+     ]
+    }
+   ]
+  },
+  "scopa": {
+   "label": "Scopa",
+   "tagline": "Il primo a 11, scopa dopo scopa",
+   "variants": [
+    {
+     "title": "Scopa",
+     "facts": {
+      "players": "Da 2 a 6 giocatori",
+      "duration": "20-40 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Un mazzo italiano da 40 carte (o un mazzo francese senza 8, 9 e 10)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Il grande classico italiano, con 40 carte (senza 8, 9 e 10 con un mazzo francese). Da 2 a 6 giocatori; in 4 si gioca spesso due contro due, i compagni uno di fronte all’altro. Ognuno riceve 3 carte e 4 vanno scoperte al centro.",
+       "figure": "img/rules/1b40b5c61d6.webp"
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Gioca una carta. Se ha lo stesso valore di una carta al centro, la prendi; altrimenti puoi prendere più carte la cui somma fa il suo valore (fante 8, cavallo o donna 9, re 10). Una carta che non prende nulla resta al centro. Quando le mani sono vuote, si danno altre 3 carte a testa.",
+       "tip": "Una carta dello stesso valore viene sempre prima di una somma: con un 6 al centro, un 6 giocato prende il 6, non il 4 e il 2."
+      },
+      {
+       "title": "La scopa",
+       "body": "Prendi tutte le carte del centro in un colpo? È una scopa: 1 punto. Tieni una carta da parte, girata, per contarla. L’ultima presa della smazzata non conta come scopa."
+      },
+      {
+       "title": "Contare i punti",
+       "body": "A fine smazzata, l’ultimo che ha preso raccoglie le carte rimaste al centro. Poi 1 punto per ciascuno di questi quattro:",
+       "points": [
+        "Carte: chi ha preso più carte.",
+        "Denari: il maggior numero di carte di denari (quadri con un mazzo francese).",
+        "Il sette di denari (il settebello).",
+        "Primiera: di solito, chi ha più sette (poi più sei in caso di parità). Regola completa: la carta migliore di ogni seme, contata 7 = 21, 6 = 18, asso = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, figure = 10; vince il totale più alto."
+       ],
+       "tip": "In caso di parità a carte, denari o primiera, nessuno prende quel punto.",
+       "figure": "img/rules/22da4e449c6.webp",
+       "caption": "Il settebello vale sempre 1 punto"
+      },
+      {
+       "title": "Fine della partita",
+       "body": "Vince il primo a 11 punti. Se più giocatori ci arrivano insieme con lo stesso totale, si gioca un’altra smazzata."
+      }
+     ]
+    }
+   ]
+  },
+  "scrabble": {
+   "label": "Scrabble",
+   "tagline": "Parola per parola, lettere rimaste alla fine",
+   "variants": [
+    {
+     "title": "Scrabble",
+     "facts": {
+      "players": "Da 2 a 4 giocatori",
+      "duration": "60-90 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Uno Scrabble (tabellone, 102 tessere, leggii e sacchetto)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Da 2 a 4 giocatori, 7 lettere ciascuno. Forma parole sul tabellone, incrociate con quelle già posate. A fine partita vince il totale più alto."
+      },
+      {
+       "title": "Contare una parola",
+       "body": "",
+       "points": [
+        "Ogni lettera vale i punti scritti sopra.",
+        "Casella lettera doppia o tripla: solo quella lettera vale doppio o triplo.",
+        "Casella parola doppia o tripla: tutta la parola vale doppio o triplo.",
+        "Tutte e 7 le lettere in una volta: uno Scrabble, 50 punti di bonus."
+       ],
+       "tip": "In Scoroo, una manche è un giro del tavolo: ognuno segna i punti della sua parola. Il pulsante «Calcola una parola» somma lettere e caselle per te."
+      },
+      {
+       "title": "Fine della partita",
+       "body": "Il sacchetto è vuoto e un giocatore ha posato tutte le sue lettere? Gli altri tolgono il valore delle lettere rimaste e chi ha finito aggiunge tutto quel totale al suo. In Scoroo, tocca «Fine partita»: inserisci le lettere rimaste di ognuno, il calcolo è automatico."
+      }
+     ]
+    }
+   ]
+  },
   "akropolis": {
    "label": "Akropolis",
    "tagline": "Stelle × quartieri, più le pietre",
@@ -4938,6 +6590,59 @@
         "Giardini: sempre."
        ],
        "tip": "In caso di parità, vince chi ha più pietre."
+      }
+     ]
+    }
+   ]
+  },
+  "qwixx": {
+   "label": "Qwixx",
+   "tagline": "Quattro colori, un foglio a testa",
+   "variants": [
+    {
+     "title": "Qwixx",
+     "facts": {
+      "players": "Da 2 a 5 giocatori",
+      "duration": "15-20 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 8 anni",
+      "equipment": "Il gioco Qwixx (6 dadi e un blocco di fogli)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Ognuno ha il suo foglio con quattro righe colorate. Si barrano i numeri con i dadi, sempre da sinistra a destra. Vince chi ha più punti alla fine."
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Il giocatore attivo lancia i sei dadi: due bianchi e uno per colore.",
+       "points": [
+        "Tutti possono barrare la somma dei due dadi bianchi, nella riga che preferiscono.",
+        "Poi solo il giocatore attivo può barrare un dado bianco più un dado colorato, nella riga di quel colore.",
+        "Le caselle saltate a sinistra di una croce sono perse."
+       ],
+       "figure": "img/rules/41d5abb2a7c.webp",
+       "caption": "Due dadi bianchi: 7, da barrare in qualsiasi riga"
+      },
+      {
+       "title": "Tiro mancato",
+       "body": "Se il giocatore attivo non barra nulla nel suo turno, segna un tiro mancato: 5 punti in meno."
+      },
+      {
+       "title": "Chiudere una riga",
+       "body": "Con almeno 5 croci in una riga, puoi barrare il suo ultimo numero (12, o 2 per verde e blu) e poi il lucchetto: conta come una croce in più. Il dado di quel colore esce dal gioco per tutti."
+      },
+      {
+       "title": "Fine della partita",
+       "body": "La partita finisce appena un giocatore ha 4 tiri mancati, o quando sono state chiuse due righe."
+      },
+      {
+       "title": "Contare i punti",
+       "body": "Ogni riga vale in base al numero di croci, lucchetto compreso. Si tolgono 5 punti per tiro mancato.",
+       "tip": "In Scoroo ognuno inserisce il numero di croci delle sue righe, insieme agli altri.",
+       "figure": "img/rules/3e6d8104a19.webp",
+       "caption": "1 croce = 1 punto, 2 croci = 3, 3 croci = 6… 12 croci = 78"
       }
      ]
     }

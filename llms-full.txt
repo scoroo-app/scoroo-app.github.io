@@ -20,17 +20,24 @@ Each game has its real scoring rules and a dedicated way to enter points. Rules 
 - [Belote](https://scoroo.app/en/games/belote/) (also known as Coinche, Contrée): Classic or coinche, in teams. 4 players in 2 teams.
 - [French Tarot](https://scoroo.app/en/games/french-tarot/): 3 to 5 players, official rules.
 - [Rummy](https://scoroo.app/en/games/rummy/) (also known as Rami): Penalties, rummy in one go, elimination. 2 to 6 players.
-- [Dice game](https://scoroo.app/en/games/dice-game/) (also known as Yahtzee, Yams): The complete score sheet. 1 to 8 players.
 - [Skyjo](https://scoroo.app/en/games/skyjo/): Lowest score wins. 2 to 8 players.
 - [Flip 7](https://scoroo.app/en/games/flip-7/): Seven different numbers: +15. 2 to 18 players.
 - [Skull King](https://scoroo.app/en/games/skull-king/): Bids, tricks and pirate bonuses. 2 to 8 players (9 with the expansion).
 - [Papayoo](https://scoroo.app/en/games/papayoo/): Dodge the Payoo and the Papayoo. 3 to 8 players.
-- [Time's Up](https://scoroo.app/en/games/times-up/): Describe, one word, mime. 4 to 20 players in teams.
+- [Uno](https://scoroo.app/en/games/uno/): First to 500 points.
+- [Five Crowns](https://scoroo.app/en/games/five-crowns/): 11 rounds, a different wild card each time.
+- [Take 6!](https://scoroo.app/en/games/take-6/): Fewest bull heads wins.
+- [Trio](https://scoroo.app/en/games/trio/): Three trios, or the trio of 7s.
+- [Dnup](https://scoroo.app/en/games/dnup/): First to 4 points.
+- [Scopa](https://scoroo.app/en/games/scopa/): First to 11, sweep after sweep.
+- [Yahtzee](https://scoroo.app/en/games/yahtzee/) (also known as Yahtzee, Yams): The complete score sheet. 1 to 8 players.
+- [Scrabble](https://scoroo.app/en/games/scrabble/): Word by word, letters left at the end.
 - [7 Wonders](https://scoroo.app/en/games/7-wonders/): All expansions included. 2 to 8 players.
 - [7 Wonders Duel](https://scoroo.app/en/games/7-wonders-duel/): For two, with Pantheon and Agora. 2 players.
 - [Akropolis](https://scoroo.app/en/games/akropolis/): Stars × districts, plus stones. 2 to 4 players.
-- [Mölkky](https://scoroo.app/en/games/molkky/) (also known as Molkky): Exactly 50, throw by throw. 2 to 20 players or teams.
 - [Darts](https://scoroo.app/en/games/darts/): 501, Cricket, Killer and more. 1 to 12 players.
+- [Mölkky](https://scoroo.app/en/games/molkky/) (also known as Molkky): Exactly 50, throw by throw. 2 to 20 players or teams.
+- [Time's Up](https://scoroo.app/en/games/times-up/): Describe, one word, mime. 4 to 20 players in teams.
 - Custom: any other game, 1 to 25 players, by rounds, as a + / − counter or on a score sheet (also over several rounds), with teams. Ready-made templates such as pétanque, Scopa, Dutch and Rummikub.
 - Your own games: create a game with its name, logo, colour, players (up to 25), scoring rules, score sheet categories and rules text; share it with a QR code or a link. Friends play shared games for free.
 
@@ -65,7 +72,7 @@ Full version (€7.99, one time, for life): Full history and detailed statistics
 
 ## Pages
 
-- [Home page (English)](https://scoroo.app/en/): Free score keeper app: Tarot, Belote, Papayoo, Skyjo, Yahtzee, Skull King, darts (501, Cricket, Killer)… Score tennis, padel and pétanque on your watch.
+- [Home page (English)](https://scoroo.app/en/): Free score keeper app: Tarot, Belote, Uno, Scrabble, Skyjo, Papayoo, Yahtzee, darts (501, Cricket, Killer)… Score tennis, padel, pétanque and cornhole on your watch.
 - Home page in other languages: [Français](https://scoroo.app/), [Español](https://scoroo.app/es/), [Deutsch](https://scoroo.app/de/), [Italiano](https://scoroo.app/it/)
 - [Download](https://scoroo.app/download/)
 - [Privacy policy and terms of use](https://scoroo.app/privacy.html)
@@ -126,15 +133,6 @@ Penalties, rummy in one go, elimination
 - **Rummy in one go**: Laying down all your cards in one go earns -100 points.
 - **End of the game**: Stop whenever you like: the lowest total wins.
 
-### Dice game
-
-The complete score sheet
-
-- **The basics**: With 5 dice, fill in the 13 boxes on your sheet. When everyone’s done, the highest total wins.
-- **On your turn**: Roll the 5 dice. You can reroll any of them, up to twice. Then write the result in an empty box. Nothing works? Scratch a box: it’s worth 0.
-- **The upper section**: From Aces to Sixes, only count the dice for that box: three 5s in the Fives box is 15. If the upper section reaches 63 points, you get a 35-point bonus.
-- **The lower section**: Three and four of a kind: the sum of all 5 dice Full house (three of a kind and a pair): 25 Small straight (4 dice in a row): 30 Large straight (5 dice in a row): 40 Five of a kind (5 matching dice): 50 Chance: the sum of all 5 dice
-
 ### Skyjo
 
 Lowest score wins
@@ -173,14 +171,73 @@ Dodge the Payoo and the Papayoo
 - **The tricks**: The leader picks a suit, and the others must follow it if they can. If not, it’s time to get rid of a Payoo! The highest card of the suit led takes the trick.
 - **Scoring**: Everyone counts the Payoo in their tricks (their numbers), plus 40 if they took the Papayoo. A round always hands out 250 points in all.
 
-### Time's Up
+### Uno
 
-Describe, one word, mime
+First to 500 points
 
-- **The basics**: In teams of two or more. The same cards come back every round, with fewer and fewer clues. Each card guessed is worth 1 point to the team; after the last round, the highest total wins.
-- **A turn**: One player gets their teammates to guess the cards for 30 seconds. When time runs out, the next team takes over, with another player giving the clues. Tap “Got it!” for each card guessed: Scoroo counts and hands over by itself.
-- **The rounds**: Once all the cards have been guessed, shuffle them and the next round begins: Describe : Anything goes to get it guessed, except saying the name or a word on the card. One word : Just one word to get it guessed. No passing cards. Mime : Gestures only, not a sound.
-- **Time left over**: If the last card is guessed mid-turn, the team keeps its remaining time and starts the next round with it.
+- **The basics**: 2 to 10 players, 7 cards each. Play a card of the same colour, number or symbol as the top card. The first to play their last card wins the round.
+- **Action cards**: +2: the next player draws 2 cards and loses their turn. Reverse: the direction of play changes. Skip: the next player misses a turn. Wild: you choose the colour. Wild +4: on top of that, the next player draws 4 cards. Down to one card? Shout “Uno!”, or you draw 2 cards.
+- **Scoring**: The round winner scores the cards left in the other players’ hands. The first to 500 points wins the game. Number cards: face value +2, reverse and skip: 20 points Wild and wild +4: 50 points
+
+### Five Crowns
+
+11 rounds, a different wild card each time
+
+- **The basics**: 2 to 7 players, over 11 rounds. In the first, everyone gets 3 cards; one more each round, up to 13. The lowest total after the last round wins.
+- **The changing wild card**: Each round, one card becomes wild on top of the deck’s jokers: 3s when you hold 3 cards, 4s with 4 cards… then jacks, queens and kings. Scoroo shows it at the start of each round.
+- **On your turn**: Draw a card (from the deck or the discard pile), then discard one. The goal: arrange all your cards into books (3 of the same value) or runs (3 in a row in the same suit).
+- **End of round**: As soon as a player has arranged everything, each other player takes one last turn. Then count the cards that are not arranged: their value, 20 for a joker, 50 for the round’s wild card… depending on your box. The player who went out scores 0.
+
+### Take 6!
+
+Fewest bull heads wins
+
+- **The basics**: 2 to 10 players, 10 cards each. Cards 1 to 104 carry bull heads: collect as few as possible. The game ends when someone reaches 66 heads, and the fewest heads wins.
+- **Each turn**: Everyone picks a card in secret, then they are revealed. From lowest to highest, each goes at the end of the row whose last card is the closest below it.
+- **Taking a row**: Your card would be the 6th in the row: you take the first 5, and yours starts the row. Your card is lower than every row’s last card: you take the row of your choice. At the end of the round, everyone counts the heads on the cards they took and enters them in Scoroo.
+
+### Trio
+
+Three trios, or the trio of 7s
+
+- **The basics**: 3 to 6 players. Cards 1 to 12, three of each: a memory game where you collect trios, three identical cards. The first to collect three trios, or the trio of 7s, wins the round.
+- **On your turn**: Reveal cards one by one: ask a player for their lowest or highest card, or flip a card in the middle. As long as they match, keep going; at the third, you win the trio. Otherwise, everything goes back and it’s the next player’s turn.
+- **The game**: In Scoroo, enter who wins each round: the first to win 3 rounds wins the game.
+
+### Dnup
+
+First to 4 points
+
+- **The basics**: 2 to 5 players. Every card has two sides, and you may not flip your cards unless the game allows it. Empty your hand before the others!
+- **On your turn**: Discard your set from the previous turn, if any, then take a single action: Play a set: one or more cards of the same value, higher than a set of the same size. Add a card of the same value to an opponent’s set. Steal an opponent’s set: flip it over and take it into your hand. Flip your whole hand.
+- **Scoring**: The first to empty their hand scores 2 points, the second 1 point, and the round ends. The first to 4 points wins. With two players, the first to empty their hand wins the round; first to 2 rounds wins.
+
+### Scopa
+
+First to 11, sweep after sweep
+
+- **The basics**: The great Italian classic, played with 40 cards (no 8s, 9s or 10s with a standard deck). 2 to 6 players; with 4, people often play two against two, partners facing each other. Everyone gets 3 cards and 4 are laid face up in the middle.
+- **On your turn**: Play a card. If it matches the value of a card in the middle, you take it; otherwise you may take several cards that add up to its value (jack 8, knight or queen 9, king 10). A card that takes nothing stays in the middle. When hands are empty, everyone gets 3 new cards. A matching card always comes before a sum: with a 6 in the middle, a played 6 takes the 6, not the 4 and the 2.
+- **The sweep**: Take every card in the middle at once? That’s a sweep (scopa): 1 point. Keep one card aside, face up, to count it. The last play of the hand doesn’t count as a sweep.
+- **Scoring**: At the end of the hand, the last player to take anything collects the cards left in the middle. Then 1 point for each of these four: Cards: the most cards taken. Coins: the most coin cards (diamonds with a standard deck). The seven of coins (the settebello). Primiera: usually, whoever has the most 7s (then the most 6s if tied). Full rule: your best card in each suit, counted 7 = 21, 6 = 18, ace = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12, face cards = 10; the highest total wins. If cards, coins or primiera are tied, nobody scores that point.
+- **End of the game**: First to 11 points wins. If several players get there together with the same total, play one more hand.
+
+### Yahtzee
+
+The complete score sheet
+
+- **The basics**: With 5 dice, fill in the 13 boxes on your sheet. When everyone’s done, the highest total wins.
+- **On your turn**: Roll the 5 dice. You can reroll any of them, up to twice. Then write the result in an empty box. Nothing works? Scratch a box: it’s worth 0.
+- **The upper section**: From Aces to Sixes, only count the dice for that box: three 5s in the Fives box is 15. If the upper section reaches 63 points, you get a 35-point bonus.
+- **The lower section**: Three and four of a kind: the sum of all 5 dice Full house (three of a kind and a pair): 25 Small straight (4 dice in a row): 30 Large straight (5 dice in a row): 40 Five of a kind (5 matching dice): 50 Chance: the sum of all 5 dice
+
+### Scrabble
+
+Word by word, letters left at the end
+
+- **The basics**: 2 to 4 players, 7 tiles each. Form words on the board, crossing those already played. When the game is over, the highest total wins.
+- **Scoring a word**: Each tile is worth the points written on it. Double or triple letter square: only that tile counts double or triple. Double or triple word square: the whole word counts double or triple. All 7 tiles played at once: a bingo, 50 bonus points. In Scoroo, a round is one turn around the table: everyone enters the points of their word. The “Count a word” button adds up the letters and squares for you.
+- **End of the game**: The bag is empty and a player has played all their letters? Everyone else subtracts the value of their remaining letters, and the player who finished adds that whole total to theirs. In Scoroo, tap “End of game”: enter everyone’s remaining letters and the maths is done for you.
 
 ### 7 Wonders
 
@@ -204,6 +261,9 @@ For two, with Pantheon and Agora
 
 - **The basics**: For two. Three ways to win: crush your opponent militarily, collect six different science symbols, or have the most points at the end of the third age.
 - **One age**: The age’s cards are laid out in a pyramid, some face down. On your turn, take a free card (one with nothing on top of it): build it, discard it for coins, or use it to build one of your wonders.
+- **Age I**: 20 cards in a pyramid, from 2 cards at the top to 6 at the bottom. The rows of 2, 4 and 6 cards are face up, the others face down. A face-down card is turned over as soon as nothing covers it. With Pantheon, same pyramid. With Agora (or both expansions), from 3 cards at the top to 7 at the bottom. Age I stars: when a starred card is revealed, take the top two cards of the god deck matching the token’s colour, keep one and place it anywhere you like on the board.
+- **Age II**: 20 cards in an upside-down pyramid: 6 cards at the top, 2 at the bottom. Same face-up and face-down rows as in Age I. With Agora (or both expansions): 7 cards at the top, 3 at the bottom. Age II stars: they are discounts for paying for the gods.
+- **Age III**: 20 cards: 17 Age III cards and 3 random guilds, shuffled together. Rows of 2, 3, 4, 2, 4, 3 and 2 cards; the two middle cards are spread apart, one on each side. With Agora (or both expansions): rows of 2, 3, 4, 5, 4, 3 and 2 cards.
 - **Coins and resources**: Discarding a card earns 2 coins, plus 1 per yellow card you have. A resource you’re missing can be bought from the bank: 2 coins, plus 1 for each one your opponent produces.
 - **War**: Each shield pushes the Conflict pawn towards your opponent’s capital. If it gets there, that’s military supremacy: instant victory. Otherwise, its position scores 0, 2, 5 or 10 points at the end.
 - **Science**: Two matching symbols give you a Progress token. Six different symbols: scientific supremacy, instant victory.
@@ -221,15 +281,6 @@ Stars × districts, plus stones
 - **On your turn**: Take a three-hexagon tile from the construction site. The first one is free; each tile further along costs one stone per tile skipped. Place it in your city, next to the others or on top, resting on at least two tiles. Covering a quarry earns a stone.
 - **Building up**: A district on the first level is worth 2, on the second 3, and so on: the higher, the better.
 - **Scoring**: For each colour, multiply the stars on your plazas by the value of the districts that score. Add 1 point per stone. Houses: only your largest group. Markets: with no other market next to them. Barracks: on the edge of the city. Temples: completely surrounded. Gardens: always. In a tie, the most stones wins.
-
-### Mölkky
-
-Exactly 50, throw by throw
-
-- **The basics**: Take turns knocking down pins with the mölkky. The first to reach exactly 50 points wins.
-- **Setup**: Pack the 12 pins in a triangle, 3 or 4 metres from the throwing line. The mölkky is thrown underhand. After each throw, the pins are stood up where they fell: the game slowly spreads out.
-- **Scoring a throw**: One pin down: it’s worth its number. Several: how many fell. Knocking down the 12 alone scores 12, but the 12 and the 3 together only score 2.
-- **Too many points, or none at all**: Go over 50 and you drop back to 25. Miss three throws in a row and you’re out (or back to 0, depending on the option).
 
 ### Darts
 
@@ -286,6 +337,24 @@ Exactly 50, throw by throw
 - **The bull**: The bull has 2 lives at most: the 25 is worth 1, the centre (50) is worth 2. It is taken and attacked like a territory. Whoever holds it can aim at any number.
 - **Winning**: The last player standing wins. With a time limit, the highest score wins: the lives of all your territories added up (on a tie, the most territories).
 
+### Mölkky
+
+Exactly 50, throw by throw
+
+- **The basics**: Take turns knocking down pins with the mölkky. The first to reach exactly 50 points wins.
+- **Setup**: Pack the 12 pins in a triangle, 3 or 4 metres from the throwing line. The mölkky is thrown underhand. After each throw, the pins are stood up where they fell: the game slowly spreads out.
+- **Scoring a throw**: One pin down: it’s worth its number. Several: how many fell. Knocking down the 12 alone scores 12, but the 12 and the 3 together only score 2.
+- **Too many points, or none at all**: Go over 50 and you drop back to 25. Miss three throws in a row and you’re out (or back to 0, depending on the option).
+
+### Time's Up
+
+Describe, one word, mime
+
+- **The basics**: In teams of two or more. The same cards come back every round, with fewer and fewer clues. Each card guessed is worth 1 point to the team; after the last round, the highest total wins.
+- **A turn**: One player gets their teammates to guess the cards for 30 seconds. When time runs out, the next team takes over, with another player giving the clues. Tap “Got it!” for each card guessed: Scoroo counts and hands over by itself.
+- **The rounds**: Once all the cards have been guessed, shuffle them and the next round begins: Describe : Anything goes to get it guessed, except saying the name or a word on the card. One word : Just one word to get it guessed. No passing cards. Mime : Gestures only, not a sound.
+- **Time left over**: If the last card is guessed mid-turn, the team keeps its remaining time and starts the next round with it.
+
 ## Frequently asked questions
 
 ### Is Scoroo free?
@@ -334,6 +403,6 @@ Yes. Write to us: we create your “official” game in Scoroo, with a QR code t
 
 ## Résumé en français
 
-Appli gratuite pour compter les points : tarot, belote, Papayoo, Skyjo, Yams, fléchettes (501, Cricket, Killer)… Tennis, padel et pétanque sur votre montre. Le compteur de points de tous vos jeux de cartes, de dés et de société. Scoroo applique les règles, additionne, désigne le gagnant, et vous laisse jouer. Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque). Gratuit ; version complète à 7,99 € en achat unique, à vie. Site : https://scoroo.app/, téléchargement : https://scoroo.app/download/.
+Appli gratuite pour compter les points : tarot, belote, Uno, Scrabble, Skyjo, Papayoo, Yams, fléchettes (501, Cricket, Killer)… Tennis, padel, pétanque et cornhole sur votre montre. Le compteur de points de tous vos jeux de cartes, de dés et de société. Scoroo applique les règles, additionne, désigne le gagnant, et vous laisse jouer. Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque). Gratuit ; version complète à 7,99 € en achat unique, à vie. Site : https://scoroo.app/, téléchargement : https://scoroo.app/download/.
 
-Jeux : Belote et contrée, Tarot, Rami, Yams, Skyjo, Flip 7, Skull King, Papayoo, Time's Up, 7 Wonders, 7 Wonders Duel, Akropolis, Mölkky, Fléchettes, Personnalisé.
+Jeux : Belote et contrée, Tarot, Rami, Skyjo, Flip 7, Skull King, Papayoo, Uno, Les 5 Rois, 6 qui prend !, Trio, Dnup, Scopa, Yams, Scrabble, 7 Wonders, 7 Wonders Duel, Akropolis, Fléchettes, Mölkky, Time's Up, Personnalisé.

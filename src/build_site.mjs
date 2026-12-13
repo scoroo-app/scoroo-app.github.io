@@ -26,20 +26,19 @@ const RULES = JSON.parse(fs.readFileSync(path.join(SRC, 'rules.json'), 'utf8'));
 
 // Données de la page (constantes entre « // <data> » et « // </data> » du modèle).
 const dataSrc = TEMPLATE.match(/\/\/ <data>[^\n]*\n([\s\S]*?)\/\/ <\/data>/)[1];
-const { PLAY, APPLE, LANGS, GAMES, I18N, APPLE_LOGO, PLAY_LOGO } = new Function(
-  `${dataSrc}\nreturn { PLAY, APPLE, LANGS, GAMES, I18N, APPLE_LOGO, PLAY_LOGO };`,
+const { PLAY, APPLE, LANGS, GAMES, FAMILIES, I18N, APPLE_LOGO, PLAY_LOGO, gameCard } = new Function(
+  `${dataSrc}\nreturn { PLAY, APPLE, LANGS, GAMES, FAMILIES, I18N, APPLE_LOGO, PLAY_LOGO, gameCard };`,
 )();
 
 const LOCALES = { fr: 'fr_FR', en: 'en_US', es: 'es_ES', de: 'de_DE', it: 'it_IT' };
 const LANG_NAMES = { fr: 'Français', en: 'English', es: 'Español', de: 'Deutsch', it: 'Italiano' };
 const GAMES_DIR = { fr: 'jeux', en: 'games', es: 'juegos', de: 'spiele', it: 'giochi' };
-// Captures de l'appli montrées sur la page d'un jeu, quand il y en a une.
-const GAME_SHOTS = { tarot: '2_tarot', darts: '4_flechettes', yams: '5_yams' };
 
 // Textes des pages des jeux.
 const S = {
   fr: {
     h1: '{game} : règles et comptage des points',
+    how2: '{game} avec Scoroo',
     meta: '{game} : règles et calcul des points expliqués simplement. {tagline}. Comptez vos parties gratuitement avec Scoroo.',
     intro: 'Voici les règles telles que Scoroo les applique. Pendant la partie, saisissez chaque manche : l’appli additionne, applique les primes et les pénalités, et désigne le gagnant.',
     how: 'Compter les points avec Scoroo',
@@ -55,6 +54,7 @@ const S = {
   },
   en: {
     h1: '{game}: rules and how to keep score',
+    how2: '{game} with Scoroo',
     meta: '{game} rules and scoring, explained simply. {tagline}. Keep score for free with Scoroo.',
     intro: 'Here are the rules as Scoroo applies them. During the game, enter each round: the app adds up, applies bonuses and penalties, and declares the winner.',
     how: 'Keeping score with Scoroo',
@@ -70,6 +70,7 @@ const S = {
   },
   es: {
     h1: '{game}: reglas y cómo contar los puntos',
+    how2: '{game} con Scoroo',
     meta: '{game}: reglas y puntuación explicadas de forma sencilla. {tagline}. Cuenta los puntos gratis con Scoroo.',
     intro: 'Estas son las reglas tal como las aplica Scoroo. Durante la partida, anota cada ronda: la app suma, aplica primas y penalizaciones y designa al ganador.',
     how: 'Contar los puntos con Scoroo',
@@ -85,6 +86,7 @@ const S = {
   },
   de: {
     h1: '{game}: Regeln und Punktezählung',
+    how2: '{game} mit Scoroo',
     meta: '{game}: Regeln und Punktezählung einfach erklärt. {tagline}. Punkte kostenlos zählen mit Scoroo.',
     intro: 'Hier sind die Regeln, so wie Scoroo sie anwendet. Während des Spiels gibst du jede Runde ein: Die App rechnet zusammen, wendet Boni und Strafen an und kürt den Sieger.',
     how: 'Punkte zählen mit Scoroo',
@@ -100,6 +102,7 @@ const S = {
   },
   it: {
     h1: '{game}: regole e come contare i punti',
+    how2: '{game} con Scoroo',
     meta: '{game}: regole e punteggio spiegati in modo semplice. {tagline}. Conta i punti gratis con Scoroo.',
     intro: 'Ecco le regole così come le applica Scoroo. Durante la partita, inserisci ogni mano: l’app somma, applica premi e penalità e proclama il vincitore.',
     how: 'Contare i punti con Scoroo',
@@ -134,6 +137,13 @@ function rel(from, to) {
   return '../'.repeat(a.length - i) + b.slice(i).map((x) => x + '/').join('') || './';
 }
 const abs = (p) => `${SITE_URL}/${p}`;
+/** Joueurs et durée de chaque jeu, tirés de sa fiche (première variante des règles). */
+function metaOf(lang) {
+  return Object.fromEntries(gamePages.map((g) => {
+    const f = RULES[lang][g.page].variants[0]?.facts;
+    return [g.page, f ? [f.players, f.duration] : null];
+  }));
+}
 
 function storesHtml(t) {
   const play = `<a class="store" href="${PLAY}">${PLAY_LOGO}<span><small>${esc(t.storeGet)}</small>Google Play</span></a>`;
@@ -246,22 +256,22 @@ function fillHome(html, lang, base) {
     `<div class="tile"><span class="ms">${icon}</span><h3>${esc(title)}</h3><p>${esc(text)}</p></div>`).join(''));
   fillTag('data-list', (k) => t.list[k].map((x) => `<li><span class="ms">check_circle</span><span>${esc(x)}</span></li>`).join(''));
   fillTag('data-faq', () => t.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join(''));
-  html = html.replace('<div class="games" id="games"></div>', '<div class="games" id="games">' + GAMES.map((g) => {
-    const [name, desc, tags] = t.g[g.id];
-    const url = pages[g.page];
-    return `<article class="game" style="--c:${g.c}"><div class="ic"><span class="ms">${g.icon}</span></div>` +
-      `<h3>${url ? `<a href="${url}">${esc(name)}</a>` : esc(name)}</h3><p>${esc(desc)}</p>` +
-      `<div class="tags">${tags.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` +
-      (url ? `<a class="more" href="${url}">${esc(t.rulesLink)}<span class="ms">arrow_forward</span></a>` : '') +
-      '</article>';
-  }).join('') + '</div>');
+  const meta = metaOf(lang);
+  html = html.replace('<div class="games" id="games"></div>', '<div class="games" id="games">' +
+    GAMES.map((g) => gameCard(g, t, lang, base, pages[g.page], meta[g.page])).join('') + '</div>');
+  const famLabel = { all: t.famAll, cards: t.famCards, board: t.famBoard, skill: t.famSkill, custom: t.famCustom };
+  html = html.replace('<div class="fams" id="fams" role="tablist"></div>', '<div class="fams" id="fams" role="tablist">' +
+    ['all', ...FAMILIES].map((f) => `<button type="button" role="tab" data-fam="${f}" aria-selected="${f === 'all'}"${f === 'all' ? ' class="on"' : ''}>${esc(famLabel[f])}<b>${GAMES.filter((g) => f === 'all' || g.fam === f).length}</b></button>`).join('') + '</div>');
   // Captures : adresse et texte de remplacement.
   html = html.replace(/<img data-shot="([^"]+)"([^>]*?) alt=""/g, (m, shot, rest) =>
     `<img src="${base}img/${lang}_${shot}.webp" data-shot="${shot}"${rest} alt="${esc(S[lang].shot)}"`);
+  html = html.replace(/<img data-gshot="([^"]+)"([^>]*?) alt=""/g, (m, page, rest) =>
+    `<img src="${base}img/games/${lang}_${page}.webp" data-gshot="${page}"${rest} alt="${esc(S[lang].shot)} : ${esc(RULES[lang][page]?.label || '')}"`);
   const vlang = lang === 'fr' ? 'fr' : 'en';
   html = html.replace('<video data-video', `<video data-video poster="${base}video/scoroo_${vlang}.webp" src="${base}video/scoroo_${vlang}.mp4"`);
   html = html.replace(`<option value="${lang}">`, `<option value="${lang}" selected>`);
   html = html.replace('const PAGES = /*PAGES*/{};', `const PAGES = ${JSON.stringify(pages)};`);
+  html = html.replace('const META = /*META*/{};', `const META = ${JSON.stringify(meta)};`);
   return html;
 }
 
@@ -284,12 +294,26 @@ const GAME_STYLE = `
   .ghero { background: radial-gradient(900px 420px at 90% -20%, color-mix(in srgb, var(--c) 70%, #2b5fa0) 0%, transparent 60%), linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
     color: #fff; padding: 40px 0 44px; position: relative; overflow: hidden; }
   .ghero::before { content: ''; position: absolute; inset: 0; opacity: .08; background-image: radial-gradient(circle at 1px 1px, #fff 1.4px, transparent 0); background-size: 26px 26px; }
-  .ghero .wrap, .article { max-width: 860px; position: relative; }
+  .ghero .wrap { max-width: 1060px; position: relative; display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+  .article { max-width: 860px; position: relative; }
+  .gphone { width: 250px; border-radius: 34px; padding: 9px; background: #0d1626; box-shadow: 0 40px 70px -30px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.08) inset;
+    transform: rotate(3deg); margin: 10px 8px 0 0; }
+  .gphone img { border-radius: 26px; width: 100%; height: auto; }
+  @media (max-width: 860px) { .ghero .wrap { grid-template-columns: 1fr; } .gphone { width: 220px; margin: 8px auto 0; transform: rotate(2deg); } }
+  .gpills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .gpills > span { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); }
+  .gpills .ms { font-size: 18px; color: color-mix(in srgb, var(--c) 45%, white); }
+  .gfeat { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: start; }
+  @media (max-width: 760px) { .gfeat { grid-template-columns: 1fr; gap: 10px; } }
+  .gfeat .lead { margin-top: 10px; color: var(--ink); }
+  .gfeat .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .gfeat .tags span { font-size: 14px; font-weight: 700; background: color-mix(in srgb, var(--c) 12%, white); border-radius: 999px; padding: 5px 12px;
+    color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+  .gfeat .points { margin-top: 4px; }
   .crumbs { font-size: 14px; color: rgba(255,255,255,.7); display: flex; flex-wrap: wrap; gap: 6px; }
   .crumbs a { color: inherit; }
-  .gic { width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; color: #fff; margin-top: 26px;
-    background: linear-gradient(145deg, color-mix(in srgb, var(--c) 75%, white), var(--c)); box-shadow: 0 10px 24px -10px var(--c); }
-  .gic .ms { font-size: 36px; }
+  .gic { width: 76px; height: 76px; border-radius: 22px; margin-top: 26px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.55); background: #fff; }
   .ghero h1 { font-size: clamp(32px, 5.4vw, 52px); font-weight: 800; letter-spacing: -0.03em; margin-top: 16px; }
   .ghero .lead { color: rgba(255,255,255,.84); }
   .ghero .stores { margin-bottom: 0; }
@@ -319,8 +343,9 @@ const GAME_STYLE = `
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-  .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
+  .others a { display: inline-flex; align-items: center; gap: 9px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
     text-decoration: none; color: var(--ink); font-weight: 600; }
+  .others img { width: 30px; height: 30px; border-radius: 9px; }
   .others a:hover { border-color: var(--c); }
   .others .ms { color: var(--c); font-size: 20px; }
 `;
@@ -335,7 +360,9 @@ function buildGame(lang, g) {
   const label = rules.label;
   const h1 = fmt(s.h1, { game: label });
   const description = fmt(s.meta, { game: label, tagline: rules.tagline.replace(/\.$/, '') });
-  const shot = GAME_SHOTS[g.page];
+  const card = t.g[g.id];
+  const f0 = rules.variants[0]?.facts;
+  const pills = f0 ? `<div class="gpills"><span><span class="ms">group</span>${esc(f0.players)}</span><span><span class="ms">schedule</span>${esc(f0.duration)}</span><span><span class="ms">cake</span>${esc(f0.age)}</span></div>` : '';
   const several = rules.variants.length > 1;
   const body = (text) => esc(text).replace(/\n/g, '<br>');
   // Fiche du jeu (joueurs, durée, difficulté, âge, matériel), en tête de chaque variante.
@@ -359,7 +386,7 @@ function buildGame(lang, g) {
       return `<div class="rule"><${h}>${esc(x.title)}</${h}>${figure}${text}${list}${tip}</div>`;
     }).join('')).join('');
   const others = gamePages.filter((o) => o.page !== g.page).map((o) =>
-    `<a href="${rel(current, gamePath(lang, o.page))}" style="--c:${o.c}"><span class="ms">${o.icon}</span>${esc(RULES[lang][o.page].label)}</a>`).join('');
+    `<a href="${rel(current, gamePath(lang, o.page))}" style="--c:${o.c}"><img src="${base}tv/icons/${o.page}.png" alt="" width="30" height="30" loading="lazy">${esc(RULES[lang][o.page].label)}</a>`).join('');
   const options = LANGS.map((l) => `<option value="${l}" data-href="${rel(current, gamePath(l, g.page))}"${l === lang ? ' selected' : ''}>${LANG_NAMES[l]}</option>`).join('');
   const crumbs = ld({
     '@context': 'https://schema.org',
@@ -399,22 +426,27 @@ ${FONTS}<style>${STYLE}${GAME_STYLE}</style>
 </header>
 <main>
 <section class="ghero">
+  <div class="wrap" style="display: block; padding-bottom: 0"><nav class="crumbs" aria-label="breadcrumb"><a href="${home}">Scoroo</a><span>›</span><a href="${home}#jeux">${esc(t.navGames)}</a><span>›</span><span>${esc(label)}</span></nav></div>
   <div class="wrap">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="${home}">Scoroo</a><span>›</span><a href="${home}#jeux">${esc(t.navGames)}</a><span>›</span><span>${esc(label)}</span></nav>
-    <div class="gic"><span class="ms">${g.icon}</span></div>
+    <div>
+    <img class="gic" src="${base}tv/icons/${g.page}.png" alt="" width="76" height="76">
     <h1>${esc(h1)}</h1>
     <p class="lead">${esc(rules.tagline.replace(/\.$/, ''))}. ${esc(s.intro)}</p>
+    ${pills}
     <div class="stores" data-stores>${storesHtml(t)}</div>
+    </div>
+    <div class="gphone"><img src="${base}img/games/${lang}_${g.page}.webp" alt="${esc(s.shot)} : ${esc(label)}" width="540" height="1169"></div>
   </div>
 </section>
 <section style="padding-top: 56px">
   <div class="wrap article">
-    <div class="how">
+    <h2 style="margin-top: 0">${esc(fmt(s.how2, { game: label }))}</h2>
+    <div class="gfeat">
       <div>
-        <h2>${esc(s.how)}</h2>
-        <ul class="points">${s.steps.map(([icon, title, text]) => `<li><span class="ms">${icon}</span><div><b>${esc(title)}</b><span>${esc(text)}</span></div></li>`).join('')}</ul>
+        <p class="lead">${esc(card[1])}</p>
+        <div class="tags">${card[2].map((x) => `<span>${esc(x)}</span>`).join('')}</div>
       </div>
-      ${shot ? `<div class="phone"><img src="${base}img/${lang}_${shot}.webp" alt="${esc(s.shot)} : ${esc(label)}" loading="lazy"></div>` : ''}
+      <ul class="points">${s.steps.map(([icon, title, text]) => `<li><span class="ms">${icon}</span><div><b>${esc(title)}</b><span>${esc(text)}</span></div></li>`).join('')}</ul>
     </div>
     <h2>${esc(s.rules)}</h2>
     ${sections}
@@ -474,6 +506,12 @@ for (const lang of LANGS) {
     write(gamePath(lang, g.page), buildGame(lang, g));
     urls.push({ loc: gamePath(lang, g.page), alts: (l) => gamePath(l, g.page), priority: '0.7' });
   }
+}
+// Anciennes adresses de pages de jeux (nom changé) : page qui renvoie vers la nouvelle.
+const MOVED = [['en', 'dice-game', 'yams']];
+for (const [lang, old, page] of MOVED) {
+  const to = abs(gamePath(lang, page));
+  write(`${homePath(lang)}${GAMES_DIR[lang]}/${old}/`, `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Scoroo</title><link rel="canonical" href="${to}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"></head><body><a href="${to}">${to}</a></body></html>\n`);
 }
 urls.push({ loc: 'download/', priority: '0.6' });
 urls.push({ loc: 'exemple/', priority: '0.3' });

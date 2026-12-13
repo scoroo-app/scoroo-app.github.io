@@ -45,17 +45,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/rummy/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/jeux/yams/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dice-game/"/>
-  </url>
-  <url>
     <loc>https://scoroo.app/jeux/skyjo/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -100,15 +89,92 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/jeux/times-up/</loc>
+    <loc>https://scoroo.app/jeux/uno/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/uno/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/uno/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/uno/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/uno/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/uno/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/uno/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/jeux/les-5-rois/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/les-5-rois/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/five-crowns/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/jeux/6-qui-prend/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/6-qui-prend/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/take-6/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/toma-6/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/6-nimmt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/prendi-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/take-6/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/jeux/trio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/trio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/trio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/trio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/trio/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/trio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/trio/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/jeux/dnup/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dnup/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/jeux/scopa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/escoba/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scopa/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/jeux/yams/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/yahtzee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/yahtzee/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/jeux/scrabble/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scrabble/"/>
   </url>
   <url>
     <loc>https://scoroo.app/jeux/7-wonders/</loc>
@@ -144,6 +210,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/akropolis/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/jeux/flechettes/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/jeux/molkky/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -155,15 +232,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/molkky/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/jeux/flechettes/</loc>
+    <loc>https://scoroo.app/jeux/times-up/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
   </url>
   <url>
     <loc>https://scoroo.app/en/</loc>
@@ -210,17 +287,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/rummy/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/en/games/dice-game/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dice-game/"/>
-  </url>
-  <url>
     <loc>https://scoroo.app/en/games/skyjo/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -265,15 +331,92 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/en/games/times-up/</loc>
+    <loc>https://scoroo.app/en/games/uno/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/uno/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/uno/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/uno/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/uno/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/uno/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/uno/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/games/five-crowns/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/les-5-rois/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/five-crowns/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/games/take-6/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/6-qui-prend/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/take-6/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/toma-6/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/6-nimmt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/prendi-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/take-6/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/games/trio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/trio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/trio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/trio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/trio/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/trio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/trio/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/games/dnup/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dnup/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/games/scopa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/escoba/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scopa/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/games/yahtzee/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/yahtzee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/yahtzee/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/games/scrabble/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scrabble/"/>
   </url>
   <url>
     <loc>https://scoroo.app/en/games/7-wonders/</loc>
@@ -309,6 +452,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/akropolis/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/en/games/darts/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/en/games/molkky/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -320,15 +474,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/molkky/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/en/games/darts/</loc>
+    <loc>https://scoroo.app/en/games/times-up/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
   </url>
   <url>
     <loc>https://scoroo.app/es/</loc>
@@ -375,17 +529,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/rummy/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/es/juegos/yams/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dice-game/"/>
-  </url>
-  <url>
     <loc>https://scoroo.app/es/juegos/skyjo/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -430,15 +573,92 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/es/juegos/times-up/</loc>
+    <loc>https://scoroo.app/es/juegos/uno/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/uno/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/uno/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/uno/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/uno/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/uno/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/uno/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/juegos/five-crowns/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/les-5-rois/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/five-crowns/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/juegos/toma-6/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/6-qui-prend/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/take-6/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/toma-6/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/6-nimmt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/prendi-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/take-6/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/juegos/trio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/trio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/trio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/trio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/trio/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/trio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/trio/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/juegos/dnup/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dnup/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/juegos/escoba/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/escoba/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scopa/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/juegos/yams/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/yahtzee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/yahtzee/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/juegos/scrabble/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scrabble/"/>
   </url>
   <url>
     <loc>https://scoroo.app/es/juegos/7-wonders/</loc>
@@ -474,6 +694,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/akropolis/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/es/juegos/dardos/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/es/juegos/molkky/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -485,15 +716,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/molkky/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/es/juegos/dardos/</loc>
+    <loc>https://scoroo.app/es/juegos/times-up/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
   </url>
   <url>
     <loc>https://scoroo.app/de/</loc>
@@ -540,17 +771,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/rummy/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/de/spiele/kniffel/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dice-game/"/>
-  </url>
-  <url>
     <loc>https://scoroo.app/de/spiele/skyjo/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -595,15 +815,92 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/de/spiele/times-up/</loc>
+    <loc>https://scoroo.app/de/spiele/uno/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/uno/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/uno/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/uno/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/uno/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/uno/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/uno/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/spiele/five-crowns/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/les-5-rois/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/five-crowns/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/spiele/6-nimmt/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/6-qui-prend/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/take-6/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/toma-6/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/6-nimmt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/prendi-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/take-6/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/spiele/trio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/trio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/trio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/trio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/trio/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/trio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/trio/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/spiele/dnup/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dnup/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/spiele/scopa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/escoba/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scopa/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/spiele/kniffel/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/yahtzee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/yahtzee/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/spiele/scrabble/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scrabble/"/>
   </url>
   <url>
     <loc>https://scoroo.app/de/spiele/7-wonders/</loc>
@@ -639,6 +936,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/akropolis/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/de/spiele/darts/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/de/spiele/molkky/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -650,15 +958,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/molkky/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/de/spiele/darts/</loc>
+    <loc>https://scoroo.app/de/spiele/times-up/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
   </url>
   <url>
     <loc>https://scoroo.app/it/</loc>
@@ -705,17 +1013,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/rummy/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/it/giochi/yams/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dice-game/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dice-game/"/>
-  </url>
-  <url>
     <loc>https://scoroo.app/it/giochi/skyjo/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -760,15 +1057,92 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/papayoo/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/it/giochi/times-up/</loc>
+    <loc>https://scoroo.app/it/giochi/uno/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/uno/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/uno/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/uno/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/uno/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/uno/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/uno/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/giochi/five-crowns/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/les-5-rois/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/five-crowns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/five-crowns/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/giochi/prendi-6/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/6-qui-prend/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/take-6/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/toma-6/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/6-nimmt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/prendi-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/take-6/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/giochi/trio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/trio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/trio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/trio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/trio/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/trio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/trio/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/giochi/dnup/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/dnup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/dnup/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/giochi/scopa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/escoba/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scopa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scopa/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/giochi/yams/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/yams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/yahtzee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/yams/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/kniffel/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/yams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/yahtzee/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/giochi/scrabble/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/scrabble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/scrabble/"/>
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/7-wonders/</loc>
@@ -804,6 +1178,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/akropolis/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/it/giochi/freccette/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/it/giochi/molkky/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -815,15 +1200,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/molkky/"/>
   </url>
   <url>
-    <loc>https://scoroo.app/it/giochi/freccette/</loc>
+    <loc>https://scoroo.app/it/giochi/times-up/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/flechettes/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/darts/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/dardos/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/darts/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/freccette/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/darts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/jeux/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/games/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/juegos/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/spiele/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/giochi/times-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/games/times-up/"/>
   </url>
   <url>
     <loc>https://scoroo.app/download/</loc>

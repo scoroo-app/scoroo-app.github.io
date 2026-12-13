@@ -88,6 +88,10 @@
   /* Captures des stores (accroche et téléphone déjà dessinés) : en cartes arrondies. */
   .phone { position: absolute; width: 280px; border-radius: 28px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); }
   .phone img { border-radius: 28px; }
+  /* Écran brut de l'appli (img/games/) : dans un cadre de téléphone dessiné. */
+  .phone:has(img[data-gshot]) { background: #0d1626; padding: 9px; border-radius: 36px; }
+  .phone img[data-gshot] { border-radius: 28px; }
+  .gallery img[data-gshot] { background: #0d1626; padding: 7px; border-radius: 26px; }
   .phone.a { left: 10px; bottom: -80px; transform: rotate(-7deg); }
   .phone.b { right: 0; bottom: -40px; transform: rotate(5deg); z-index: 1; }
   @media (max-width: 860px) {
@@ -115,23 +119,38 @@
   .video video { width: 100%; height: 100%; object-fit: cover; }
 
   /* Jeux */
-  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin-top: 34px; }
-  /* Carte d'un jeu : liseré de sa couleur en haut, léger dégradé, pictogramme en relief. */
-  .game { background: linear-gradient(170deg, color-mix(in srgb, var(--c) 8%, var(--card)) 0%, var(--card) 60%);
-    border: 1px solid var(--line); border-radius: 22px; padding: 22px 18px 18px; position: relative; overflow: hidden;
-    transition: transform .15s, box-shadow .15s, border-color .15s; }
-  .game::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px;
-    background: linear-gradient(90deg, var(--c), color-mix(in srgb, var(--c) 40%, white)); }
-  .game:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--c) 35%, var(--line)); box-shadow: 0 18px 40px -24px var(--c); }
-  .game .ic { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; color: #fff; margin-bottom: 14px;
-    background: linear-gradient(145deg, color-mix(in srgb, var(--c) 75%, white), var(--c));
-    box-shadow: 0 8px 18px -8px var(--c); }
-  .game .ic .ms { font-size: 30px; }
+  .fams { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+  .fams button { font: inherit; font-weight: 700; font-size: 14.5px; padding: 8px 15px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--muted); transition: background .15s, color .15s, border-color .15s; }
+  .fams button:hover { color: var(--ink); border-color: color-mix(in srgb, var(--navy) 30%, var(--line)); }
+  .fams button.on { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .fams button b { font-weight: 600; opacity: .65; margin-left: 4px; }
+  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 18px; margin-top: 20px; }
+  /* Carte d'un jeu : l'écran de l'appli avec l'habillage du jeu en haut, son pictogramme à cheval. */
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column;
+    transition: transform .18s, box-shadow .18s, border-color .18s; }
+  .game:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--c) 40%, var(--line)); box-shadow: 0 22px 44px -26px var(--c); }
+  .game[hidden] { display: none; }
+  .game .gshot { display: block; height: 190px; overflow: hidden; position: relative;
+    background: color-mix(in srgb, var(--c) 16%, var(--card)); }
+  .game .gshot img { width: 100%; height: auto; transition: transform .5s ease; transform-origin: top center; }
+  .game:hover .gshot img { transform: scale(1.04); }
+  .game .gshot::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 70px;
+    background: linear-gradient(to bottom, transparent, var(--card)); }
+  .game .gbody { padding: 0 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .game .ghead { display: flex; align-items: center; gap: 12px; margin-top: -34px; position: relative; }
+  .game .gico { width: 56px; height: 56px; border-radius: 17px; flex: none; box-shadow: 0 10px 22px -10px var(--c), 0 0 0 4px var(--card); background: var(--card); }
+  .game .ghead > div { padding-top: 26px; min-width: 0; }
   .game h3 { font-size: 19px; }
-  .game p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+  .game h3 a { color: inherit; text-decoration: none; }
+  .game .gmeta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 3px; font-size: 13px; font-weight: 600; color: var(--muted); }
+  .game .gmeta span { display: inline-flex; align-items: center; gap: 4px; }
+  .game .gmeta .ms { font-size: 16px; color: var(--c); }
+  .game p { margin: 10px 0 0; color: var(--muted); font-size: 15px; }
   .game .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
   .game .tags span { font-size: 12.5px; font-weight: 600; background: color-mix(in srgb, var(--c) 10%, white); border-radius: 999px; padding: 3px 9px;
     color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+  .game .more { margin-top: auto; padding-top: 14px; }
 
   /* Blocs de fonction (texte + capture) */
   .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
@@ -287,12 +306,26 @@
   .ghero { background: radial-gradient(900px 420px at 90% -20%, color-mix(in srgb, var(--c) 70%, #2b5fa0) 0%, transparent 60%), linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
     color: #fff; padding: 40px 0 44px; position: relative; overflow: hidden; }
   .ghero::before { content: ''; position: absolute; inset: 0; opacity: .08; background-image: radial-gradient(circle at 1px 1px, #fff 1.4px, transparent 0); background-size: 26px 26px; }
-  .ghero .wrap, .article { max-width: 860px; position: relative; }
+  .ghero .wrap { max-width: 1060px; position: relative; display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+  .article { max-width: 860px; position: relative; }
+  .gphone { width: 250px; border-radius: 34px; padding: 9px; background: #0d1626; box-shadow: 0 40px 70px -30px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.08) inset;
+    transform: rotate(3deg); margin: 10px 8px 0 0; }
+  .gphone img { border-radius: 26px; width: 100%; height: auto; }
+  @media (max-width: 860px) { .ghero .wrap { grid-template-columns: 1fr; } .gphone { width: 220px; margin: 8px auto 0; transform: rotate(2deg); } }
+  .gpills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .gpills > span { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); }
+  .gpills .ms { font-size: 18px; color: color-mix(in srgb, var(--c) 45%, white); }
+  .gfeat { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: start; }
+  @media (max-width: 760px) { .gfeat { grid-template-columns: 1fr; gap: 10px; } }
+  .gfeat .lead { margin-top: 10px; color: var(--ink); }
+  .gfeat .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .gfeat .tags span { font-size: 14px; font-weight: 700; background: color-mix(in srgb, var(--c) 12%, white); border-radius: 999px; padding: 5px 12px;
+    color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+  .gfeat .points { margin-top: 4px; }
   .crumbs { font-size: 14px; color: rgba(255,255,255,.7); display: flex; flex-wrap: wrap; gap: 6px; }
   .crumbs a { color: inherit; }
-  .gic { width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; color: #fff; margin-top: 26px;
-    background: linear-gradient(145deg, color-mix(in srgb, var(--c) 75%, white), var(--c)); box-shadow: 0 10px 24px -10px var(--c); }
-  .gic .ms { font-size: 36px; }
+  .gic { width: 76px; height: 76px; border-radius: 22px; margin-top: 26px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.55); background: #fff; }
   .ghero h1 { font-size: clamp(32px, 5.4vw, 52px); font-weight: 800; letter-spacing: -0.03em; margin-top: 16px; }
   .ghero .lead { color: rgba(255,255,255,.84); }
   .ghero .stores { margin-bottom: 0; }
@@ -322,8 +355,9 @@
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-  .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
+  .others a { display: inline-flex; align-items: center; gap: 9px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
     text-decoration: none; color: var(--ink); font-weight: 600; }
+  .others img { width: 30px; height: 30px; border-radius: 9px; }
   .others a:hover { border-color: var(--c); }
   .others .ms { color: var(--c); font-size: 20px; }
 </style>
@@ -344,22 +378,27 @@
 </header>
 <main>
 <section class="ghero">
+  <div class="wrap" style="display: block; padding-bottom: 0"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Scoroo</a><span>›</span><a href="../../#jeux">Les jeux</a><span>›</span><span>Fléchettes</span></nav></div>
   <div class="wrap">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="../../">Scoroo</a><span>›</span><a href="../../#jeux">Les jeux</a><span>›</span><span>Fléchettes</span></nav>
-    <div class="gic"><span class="ms">target</span></div>
+    <div>
+    <img class="gic" src="../../tv/icons/darts.png" alt="" width="76" height="76">
     <h1>Fléchettes : règles et comptage des points</h1>
     <p class="lead">501, Cricket, Killer et plus. Voici les règles telles que Scoroo les applique. Pendant la partie, saisissez chaque manche : l’appli additionne, applique les primes et les pénalités, et désigne le gagnant.</p>
+    <div class="gpills"><span><span class="ms">group</span>1 à 8 joueurs</span><span><span class="ms">schedule</span>15 à 30 min</span><span><span class="ms">cake</span>Dès 10 ans</span></div>
     <div class="stores" data-stores><a class="store" href="https://play.google.com/store/apps/details?id=com.scoroo.app"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8 13.3 12l-9.7 10.2c-.3-.2-.5-.6-.5-1.1V2.9c0-.5.2-.9.5-1.1z"/><path fill="#00f076" d="M3.6 1.8c.3-.2.8-.2 1.3.1l11.7 6.8-3.3 3.3z"/><path fill="#ff3a44" d="M13.3 12l3.3 3.3-11.7 6.8c-.5.3-1 .3-1.3.1z"/><path fill="#ffd109" d="m16.6 8.7 3.4 2c.9.5.9 1.6 0 2.1l-3.4 2-3.3-2.8z"/></svg><span><small>Disponible sur</small>Google Play</span></a><a class="store" href="https://apps.apple.com/app/id6826124200"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.2 3.09 3.79 3.04 1.52-.07 2.09-.99 3.93-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.63-3.32 1.66-3.41-.04-.02-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.15-3.68 1.09-4.61 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.81-3.53 1.82-.78.9-1.46 2.34-1.27 3.71 1.34.1 2.71-.69 3.56-1.7z"/></svg><span><small>Télécharger dans</small>App Store</span></a></div>
+    </div>
+    <div class="gphone"><img src="../../img/games/fr_darts.webp" alt="Capture d’écran de Scoroo : Fléchettes" width="540" height="1169"></div>
   </div>
 </section>
 <section style="padding-top: 56px">
   <div class="wrap article">
-    <div class="how">
+    <h2 style="margin-top: 0">Fléchettes avec Scoroo</h2>
+    <div class="gfeat">
       <div>
-        <h2>Compter les points avec Scoroo</h2>
-        <ul class="points"><li><span class="ms">edit_note</span><div><b>Saisissez chaque manche</b><span>Quelques appuis sur le téléphone, sans papier ni calcul.</span></div></li><li><span class="ms">calculate</span><div><b>Scoroo fait les calculs</b><span>Le barème ci-dessous est appliqué tout seul.</span></div></li><li><span class="ms">emoji_events</span><div><b>Classement et statistiques</b><span>Le gagnant, les records et l’historique de chaque joueur.</span></div></li></ul>
+        <p class="lead">Touchez la cible : 101 à 701, Cricket et Cut-Throat, Killer, Shanghai, Conquête, Tour de l’horloge, Halve-It, Golf, Score max.</p>
+        <div class="tags"><span>Jusqu’à 12 joueurs</span><span>Statistiques</span></div>
       </div>
-      <div class="phone"><img src="../../img/fr_4_flechettes.webp" alt="Capture d’écran de Scoroo : Fléchettes" loading="lazy"></div>
+      <ul class="points"><li><span class="ms">edit_note</span><div><b>Saisissez chaque manche</b><span>Quelques appuis sur le téléphone, sans papier ni calcul.</span></div></li><li><span class="ms">calculate</span><div><b>Scoroo fait les calculs</b><span>Le barème ci-dessous est appliqué tout seul.</span></div></li><li><span class="ms">emoji_events</span><div><b>Classement et statistiques</b><span>Le gagnant, les records et l’historique de chaque joueur.</span></div></li></ul>
     </div>
     <h2>Les règles</h2>
     <h3 class="variant">101 à 701</h3><div class="facts"><span><span class="ms">group</span>1 à 8 joueurs</span><span><span class="ms">schedule</span>15 à 30 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Moyen</span><span><span class="ms">cake</span>Dès 10 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Descendre à 0</h4><figure><img src="../../img/rules/400fa809592.webp" alt="Descendre à 0" loading="lazy"></figure><p>Chacun part de 501. Chaque fléchette retire ses points ; le premier à tomber pile à 0 gagne.</p></div><div class="rule"><h4>Doubles et triples</h4><figure><img src="../../img/rules/6b3e4fd780.webp" alt="Doubles et triples" loading="lazy"></figure><p>L'anneau extérieur compte double, celui du milieu triple. Au centre, le bull : 25, et 50 en plein cœur.</p></div><div class="rule"><h4>Finir la partie</h4><figure><img src="../../img/rules/50e1f0e390d.webp" alt="Finir la partie" loading="lazy"></figure><p>La dernière fléchette doit être un double (ou le bull). Il reste 40 ? Visez le double 20. Si vous passez sous 0 ou à 1, le tour est annulé : c'est le bust.</p></div><h3 class="variant">Cricket</h3><div class="facts"><span><span class="ms">group</span>2 à 4 joueurs</span><span><span class="ms">schedule</span>20 à 30 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Moyen</span><span><span class="ms">cake</span>Dès 10 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Les cibles</h4><figure><img src="../../img/rules/7d12ee45816.webp" alt="Les cibles" loading="lazy"></figure><p>Seuls le 15, 16, 17, 18, 19, 20 et le bull comptent.</p></div><div class="rule"><h4>Fermer un numéro</h4><figure><img src="../../img/rules/38b8fff36a.webp" alt="Fermer un numéro" loading="lazy"></figure><p>Il faut 3 marques pour fermer un numéro : un simple en donne 1, un double 2, un triple 3.</p></div><div class="rule"><h4>Marquer des points</h4><figure><img src="../../img/rules/32590a948cf.webp" alt="Marquer des points" loading="lazy"></figure><p>Une fois votre numéro fermé, chaque touche rapporte sa valeur tant qu'un adversaire ne l'a pas fermé. Pour gagner : tout fermer avec au moins autant de points que les autres.</p></div><h3 class="variant">Score max</h3><div class="facts"><span><span class="ms">group</span>1 à 8 joueurs</span><span><span class="ms">schedule</span>10 à 15 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dès 8 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Le plus gros total</h4><figure><img src="../../img/rules/ee0633e9840.webp" alt="Le plus gros total" loading="lazy"></figure><p>En 10 tours de 3 fléchettes, chaque fléchette rapporte sa valeur. Le plus gros total gagne.</p></div><div class="rule"><h4>Doubles et triples</h4><figure><img src="../../img/rules/6b3e4fd780.webp" alt="Doubles et triples" loading="lazy"></figure><p>L'anneau extérieur compte double, celui du milieu triple. Au centre, le bull : 25, et 50 en plein cœur.</p></div><h3 class="variant">Tour de l'horloge</h3><div class="facts"><span><span class="ms">group</span>1 à 8 joueurs</span><span><span class="ms">schedule</span>10 à 20 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dès 8 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Du 1 au 20</h4><figure><img src="../../img/rules/15452b4cf40.webp" alt="Du 1 au 20" loading="lazy"></figure><p>Touchez le 1, puis le 2, et ainsi de suite jusqu'au 20. Le premier à finir gagne.</p></div><div class="rule"><h4>Le bull pour finir</h4><figure><img src="../../img/rules/37d2d451e69.webp" alt="Le bull pour finir" loading="lazy"></figure><p>Après le 20, il faut toucher le bull pour terminer.</p></div><h3 class="variant">Killer</h3><div class="facts"><span><span class="ms">group</span>3 à 8 joueurs</span><span><span class="ms">schedule</span>15 à 30 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dès 10 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Votre numéro</h4><figure><img src="../../img/rules/a396a7882f7.webp" alt="Votre numéro" loading="lazy"></figure><p>Chaque joueur reçoit un numéro tiré au sort, affiché sur sa carte.</p></div><div class="rule"><h4>Se recharger</h4><figure><img src="../../img/rules/470fcbd1a45.webp" alt="Se recharger" loading="lazy"></figure><p>Touchez votre numéro 3 fois pour devenir killer : un simple compte 1, un double 2, un triple 3.</p></div><div class="rule"><h4>Attaquer</h4><figure><img src="../../img/rules/3fef91c7e65.webp" alt="Attaquer" loading="lazy"></figure><p>Killer, chaque touche sur le numéro d'un adversaire lui retire une vie, et toucher le vôtre vous en redonne une (sans dépasser votre nombre de départ). Le dernier en vie gagne.</p></div><h3 class="variant">Shanghai</h3><div class="facts"><span><span class="ms">group</span>2 à 8 joueurs</span><span><span class="ms">schedule</span>15 à 20 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dès 8 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Un numéro par manche</h4><figure><img src="../../img/rules/6d29eb236f6.webp" alt="Un numéro par manche" loading="lazy"></figure><p>À la manche 1, seul le 1 compte ; à la manche 2, le 2, etc. Simple, double ou triple : vous marquez sa valeur.</p></div><div class="rule"><h4>Shanghai !</h4><figure><img src="../../img/rules/4ef6f1102cd.webp" alt="Shanghai !" loading="lazy"></figure><p>Simple, double et triple du numéro de la manche dans le même tour : c'est un Shanghai, victoire immédiate. Sinon, le meilleur total à la fin gagne.</p></div><h3 class="variant">Halve-It</h3><div class="facts"><span><span class="ms">group</span>2 à 8 joueurs</span><span><span class="ms">schedule</span>15 à 20 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Moyen</span><span><span class="ms">cake</span>Dès 10 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Une cible par manche</h4><figure><img src="../../img/rules/14e2def68c8.webp" alt="Une cible par manche" loading="lazy"></figure><p>Chaque manche a sa cible : 20, 16, un double, 17, un triple, 18, 19 puis le bull. Seules les fléchettes qui la touchent rapportent leur valeur.</p></div><div class="rule"><h4>Ne pas rater</h4><figure><img src="../../img/rules/6dbd6897344.webp" alt="Ne pas rater" loading="lazy"></figure><p>Aucune fléchette sur la cible pendant votre tour ? Votre score est divisé par 2. Le plus gros total à la fin gagne.</p></div><h3 class="variant">Golf</h3><div class="facts"><span><span class="ms">group</span>2 à 8 joueurs</span><span><span class="ms">schedule</span>15 à 20 min</span><span><i class="lvl"><b class="on"></b><b></b><b></b></i>Facile</span><span><span class="ms">cake</span>Dès 8 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Un trou par manche</h4><figure><img src="../../img/rules/6008d3b4413.webp" alt="Un trou par manche" loading="lazy"></figure><p>Au trou 1, visez le 1 ; au trou 2, le 2, etc. Votre meilleure fléchette du tour donne votre score : triple 1 coup, double 2, simple 3, à côté 5.</p></div><div class="rule"><h4>Le moins de coups</h4><figure><img src="../../img/rules/bde4505d99f.webp" alt="Le moins de coups" loading="lazy"></figure><p>Un triple termine le trou tout de suite. Après 9 trous, le plus petit total gagne.</p></div><h3 class="variant">Conquête</h3><div class="facts"><span><span class="ms">group</span>3 à 8 joueurs</span><span><span class="ms">schedule</span>20 à 30 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Moyen</span><span><span class="ms">cake</span>Dès 10 ans</span><p><span class="ms">inventory_2</span>Une cible et 3 fléchettes par joueur</p></div><div class="rule"><h4>Votre territoire</h4><figure><img src="../../img/rules/c994ab4891b.webp" alt="Votre territoire" loading="lazy"></figure><p>Chacun part d’un numéro avec 3 vies, à sa couleur sur la cible. S’il tombe, vous êtes éliminé.</p></div><div class="rule"><h4>S’agrandir</h4><figure><img src="../../img/rules/061d040ba3f.webp" alt="S’agrandir" loading="lazy"></figure><p>Visez un numéro voisin de vos territoires, ici le 9 ou le 5 à côté du 12 : il devient à vous avec 1 vie au simple, 2 au double, 3 au triple. Toucher un de vos territoires lui redonne autant de vies (3 au plus).</p></div><div class="rule"><h4>Attaquer</h4><figure><img src="../../img/rules/cdd1aba35c7.webp" alt="Attaquer" loading="lazy"></figure><p>Un territoire adverse voisin des vôtres perd 1 vie par touche, 2 au double, 3 au triple. Vidé tout juste, il redevient libre ; avec des touches en trop, il est à vous avec ce surplus (à 1 vie : le simple le libère, le double le prend avec 1 vie, le triple avec 2). Si c’était son départ, l’adversaire est éliminé.</p></div><div class="rule"><h4>Le bull</h4><figure><img src="../../img/rules/0276628a26d.webp" alt="Le bull" loading="lazy"></figure><p>Le bull a 2 vies au plus : le 25 en vaut 1, le centre (50) en vaut 2. Il se prend et s’attaque comme un territoire. Celui qui le tient peut viser n’importe quel numéro.</p></div><div class="rule"><h4>La victoire</h4><figure><img src="../../img/rules/f541c6e45c7.webp" alt="La victoire" loading="lazy"></figure><p>Le dernier joueur en jeu gagne. Avec une durée limitée, le score l’emporte : les vies de tous vos territoires additionnées (à égalité, le plus de territoires).</p></div>
@@ -377,7 +416,7 @@
 <section style="padding-top: 0">
   <div class="wrap">
     <h2 style="font-size: clamp(24px, 3.4vw, 32px)">Les autres jeux de Scoroo</h2>
-    <div class="others"><a href="../belote/" style="--c:#e5486a"><span class="ms">playing_cards</span>Belote</a><a href="../tarot/" style="--c:#7b61ff"><span class="ms">crown</span>Tarot</a><a href="../rami/" style="--c:#c026d3"><span class="ms">style</span>Rami</a><a href="../yams/" style="--c:#f59e0b"><span class="ms">casino</span>Yams</a><a href="../skyjo/" style="--c:#2563eb"><span class="ms">grid_view</span>Skyjo</a><a href="../flip-7/" style="--c:#db2777"><span class="ms">filter_7</span>Flip 7</a><a href="../skull-king/" style="--c:#1e3a5f"><span class="ms">skull</span>Skull King</a><a href="../papayoo/" style="--c:#059669"><span class="ms">donut_large</span>Papayoo</a><a href="../times-up/" style="--c:#4f46e5"><span class="ms">hourglass_bottom</span>Time's Up</a><a href="../7-wonders/" style="--c:#9a6b3f"><span class="ms">account_balance</span>7 Wonders</a><a href="../7-wonders-duel/" style="--c:#8a5a1e"><span class="ms">swords</span>7 Wonders Duel</a><a href="../akropolis/" style="--c:#c2410c"><span class="ms">hexagon</span>Akropolis</a><a href="../molkky/" style="--c:#65a30d"><span class="ms">forest</span>Mölkky</a></div>
+    <div class="others"><a href="../belote/" style="--c:#e5486a"><img src="../../tv/icons/belote.png" alt="" width="30" height="30" loading="lazy">Belote</a><a href="../tarot/" style="--c:#7b61ff"><img src="../../tv/icons/tarot.png" alt="" width="30" height="30" loading="lazy">Tarot</a><a href="../rami/" style="--c:#c026d3"><img src="../../tv/icons/rami.png" alt="" width="30" height="30" loading="lazy">Rami</a><a href="../skyjo/" style="--c:#2563eb"><img src="../../tv/icons/skyjo.png" alt="" width="30" height="30" loading="lazy">Skyjo</a><a href="../flip-7/" style="--c:#db2777"><img src="../../tv/icons/flip7.png" alt="" width="30" height="30" loading="lazy">Flip 7</a><a href="../skull-king/" style="--c:#1e3a5f"><img src="../../tv/icons/skullKing.png" alt="" width="30" height="30" loading="lazy">Skull King</a><a href="../papayoo/" style="--c:#059669"><img src="../../tv/icons/papayoo.png" alt="" width="30" height="30" loading="lazy">Papayoo</a><a href="../uno/" style="--c:#dc2626"><img src="../../tv/icons/uno.png" alt="" width="30" height="30" loading="lazy">Uno</a><a href="../les-5-rois/" style="--c:#92400e"><img src="../../tv/icons/fiveCrowns.png" alt="" width="30" height="30" loading="lazy">Les 5 Rois</a><a href="../6-qui-prend/" style="--c:#2347c5"><img src="../../tv/icons/sixNimmt.png" alt="" width="30" height="30" loading="lazy">6 qui prend !</a><a href="../trio/" style="--c:#ca8a04"><img src="../../tv/icons/trio.png" alt="" width="30" height="30" loading="lazy">Trio</a><a href="../dnup/" style="--c:#7e22ce"><img src="../../tv/icons/dnup.png" alt="" width="30" height="30" loading="lazy">Dnup</a><a href="../scopa/" style="--c:#0e7490"><img src="../../tv/icons/scopa.png" alt="" width="30" height="30" loading="lazy">Scopa</a><a href="../yams/" style="--c:#f59e0b"><img src="../../tv/icons/yams.png" alt="" width="30" height="30" loading="lazy">Yams</a><a href="../scrabble/" style="--c:#166534"><img src="../../tv/icons/scrabble.png" alt="" width="30" height="30" loading="lazy">Scrabble</a><a href="../7-wonders/" style="--c:#9a6b3f"><img src="../../tv/icons/sevenWonders.png" alt="" width="30" height="30" loading="lazy">7 Wonders</a><a href="../7-wonders-duel/" style="--c:#8a5a1e"><img src="../../tv/icons/wondersDuel.png" alt="" width="30" height="30" loading="lazy">7 Wonders Duel</a><a href="../akropolis/" style="--c:#c2410c"><img src="../../tv/icons/akropolis.png" alt="" width="30" height="30" loading="lazy">Akropolis</a><a href="../molkky/" style="--c:#65a30d"><img src="../../tv/icons/molkky.png" alt="" width="30" height="30" loading="lazy">Mölkky</a><a href="../times-up/" style="--c:#4f46e5"><img src="../../tv/icons/timesUp.png" alt="" width="30" height="30" loading="lazy">Time's Up</a></div>
   </div>
 </section>
 </main>

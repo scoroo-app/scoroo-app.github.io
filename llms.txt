@@ -20,17 +20,24 @@ Each game has its real scoring rules and a dedicated way to enter points. Rules 
 - [Belote](https://scoroo.app/en/games/belote/) (also known as Coinche, Contrée): Classic or coinche, in teams. 4 players in 2 teams.
 - [French Tarot](https://scoroo.app/en/games/french-tarot/): 3 to 5 players, official rules.
 - [Rummy](https://scoroo.app/en/games/rummy/) (also known as Rami): Penalties, rummy in one go, elimination. 2 to 6 players.
-- [Dice game](https://scoroo.app/en/games/dice-game/) (also known as Yahtzee, Yams): The complete score sheet. 1 to 8 players.
 - [Skyjo](https://scoroo.app/en/games/skyjo/): Lowest score wins. 2 to 8 players.
 - [Flip 7](https://scoroo.app/en/games/flip-7/): Seven different numbers: +15. 2 to 18 players.
 - [Skull King](https://scoroo.app/en/games/skull-king/): Bids, tricks and pirate bonuses. 2 to 8 players (9 with the expansion).
 - [Papayoo](https://scoroo.app/en/games/papayoo/): Dodge the Payoo and the Papayoo. 3 to 8 players.
-- [Time's Up](https://scoroo.app/en/games/times-up/): Describe, one word, mime. 4 to 20 players in teams.
+- [Uno](https://scoroo.app/en/games/uno/): First to 500 points.
+- [Five Crowns](https://scoroo.app/en/games/five-crowns/): 11 rounds, a different wild card each time.
+- [Take 6!](https://scoroo.app/en/games/take-6/): Fewest bull heads wins.
+- [Trio](https://scoroo.app/en/games/trio/): Three trios, or the trio of 7s.
+- [Dnup](https://scoroo.app/en/games/dnup/): First to 4 points.
+- [Scopa](https://scoroo.app/en/games/scopa/): First to 11, sweep after sweep.
+- [Yahtzee](https://scoroo.app/en/games/yahtzee/) (also known as Yahtzee, Yams): The complete score sheet. 1 to 8 players.
+- [Scrabble](https://scoroo.app/en/games/scrabble/): Word by word, letters left at the end.
 - [7 Wonders](https://scoroo.app/en/games/7-wonders/): All expansions included. 2 to 8 players.
 - [7 Wonders Duel](https://scoroo.app/en/games/7-wonders-duel/): For two, with Pantheon and Agora. 2 players.
 - [Akropolis](https://scoroo.app/en/games/akropolis/): Stars × districts, plus stones. 2 to 4 players.
-- [Mölkky](https://scoroo.app/en/games/molkky/) (also known as Molkky): Exactly 50, throw by throw. 2 to 20 players or teams.
 - [Darts](https://scoroo.app/en/games/darts/): 501, Cricket, Killer and more. 1 to 12 players.
+- [Mölkky](https://scoroo.app/en/games/molkky/) (also known as Molkky): Exactly 50, throw by throw. 2 to 20 players or teams.
+- [Time's Up](https://scoroo.app/en/games/times-up/): Describe, one word, mime. 4 to 20 players in teams.
 - Custom: any other game, 1 to 25 players, by rounds, as a + / − counter or on a score sheet (also over several rounds), with teams. Ready-made templates such as pétanque, Scopa, Dutch and Rummikub.
 - Your own games: create a game with its name, logo, colour, players (up to 25), scoring rules, score sheet categories and rules text; share it with a QR code or a link. Friends play shared games for free.
 
@@ -65,7 +72,7 @@ Full version (€7.99, one time, for life): Full history and detailed statistics
 
 ## Pages
 
-- [Home page (English)](https://scoroo.app/en/): Free score keeper app: Tarot, Belote, Papayoo, Skyjo, Yahtzee, Skull King, darts (501, Cricket, Killer)… Score tennis, padel and pétanque on your watch.
+- [Home page (English)](https://scoroo.app/en/): Free score keeper app: Tarot, Belote, Uno, Scrabble, Skyjo, Papayoo, Yahtzee, darts (501, Cricket, Killer)… Score tennis, padel, pétanque and cornhole on your watch.
 - Home page in other languages: [Français](https://scoroo.app/), [Español](https://scoroo.app/es/), [Deutsch](https://scoroo.app/de/), [Italiano](https://scoroo.app/it/)
 - [Download](https://scoroo.app/download/)
 - [Privacy policy and terms of use](https://scoroo.app/privacy.html)

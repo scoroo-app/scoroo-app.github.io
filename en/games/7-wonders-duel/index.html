@@ -88,6 +88,10 @@
   /* Captures des stores (accroche et téléphone déjà dessinés) : en cartes arrondies. */
   .phone { position: absolute; width: 280px; border-radius: 28px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); }
   .phone img { border-radius: 28px; }
+  /* Écran brut de l'appli (img/games/) : dans un cadre de téléphone dessiné. */
+  .phone:has(img[data-gshot]) { background: #0d1626; padding: 9px; border-radius: 36px; }
+  .phone img[data-gshot] { border-radius: 28px; }
+  .gallery img[data-gshot] { background: #0d1626; padding: 7px; border-radius: 26px; }
   .phone.a { left: 10px; bottom: -80px; transform: rotate(-7deg); }
   .phone.b { right: 0; bottom: -40px; transform: rotate(5deg); z-index: 1; }
   @media (max-width: 860px) {
@@ -115,23 +119,38 @@
   .video video { width: 100%; height: 100%; object-fit: cover; }
 
   /* Jeux */
-  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin-top: 34px; }
-  /* Carte d'un jeu : liseré de sa couleur en haut, léger dégradé, pictogramme en relief. */
-  .game { background: linear-gradient(170deg, color-mix(in srgb, var(--c) 8%, var(--card)) 0%, var(--card) 60%);
-    border: 1px solid var(--line); border-radius: 22px; padding: 22px 18px 18px; position: relative; overflow: hidden;
-    transition: transform .15s, box-shadow .15s, border-color .15s; }
-  .game::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px;
-    background: linear-gradient(90deg, var(--c), color-mix(in srgb, var(--c) 40%, white)); }
-  .game:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--c) 35%, var(--line)); box-shadow: 0 18px 40px -24px var(--c); }
-  .game .ic { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; color: #fff; margin-bottom: 14px;
-    background: linear-gradient(145deg, color-mix(in srgb, var(--c) 75%, white), var(--c));
-    box-shadow: 0 8px 18px -8px var(--c); }
-  .game .ic .ms { font-size: 30px; }
+  .fams { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+  .fams button { font: inherit; font-weight: 700; font-size: 14.5px; padding: 8px 15px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--muted); transition: background .15s, color .15s, border-color .15s; }
+  .fams button:hover { color: var(--ink); border-color: color-mix(in srgb, var(--navy) 30%, var(--line)); }
+  .fams button.on { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .fams button b { font-weight: 600; opacity: .65; margin-left: 4px; }
+  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 18px; margin-top: 20px; }
+  /* Carte d'un jeu : l'écran de l'appli avec l'habillage du jeu en haut, son pictogramme à cheval. */
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column;
+    transition: transform .18s, box-shadow .18s, border-color .18s; }
+  .game:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--c) 40%, var(--line)); box-shadow: 0 22px 44px -26px var(--c); }
+  .game[hidden] { display: none; }
+  .game .gshot { display: block; height: 190px; overflow: hidden; position: relative;
+    background: color-mix(in srgb, var(--c) 16%, var(--card)); }
+  .game .gshot img { width: 100%; height: auto; transition: transform .5s ease; transform-origin: top center; }
+  .game:hover .gshot img { transform: scale(1.04); }
+  .game .gshot::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 70px;
+    background: linear-gradient(to bottom, transparent, var(--card)); }
+  .game .gbody { padding: 0 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .game .ghead { display: flex; align-items: center; gap: 12px; margin-top: -34px; position: relative; }
+  .game .gico { width: 56px; height: 56px; border-radius: 17px; flex: none; box-shadow: 0 10px 22px -10px var(--c), 0 0 0 4px var(--card); background: var(--card); }
+  .game .ghead > div { padding-top: 26px; min-width: 0; }
   .game h3 { font-size: 19px; }
-  .game p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+  .game h3 a { color: inherit; text-decoration: none; }
+  .game .gmeta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 3px; font-size: 13px; font-weight: 600; color: var(--muted); }
+  .game .gmeta span { display: inline-flex; align-items: center; gap: 4px; }
+  .game .gmeta .ms { font-size: 16px; color: var(--c); }
+  .game p { margin: 10px 0 0; color: var(--muted); font-size: 15px; }
   .game .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
   .game .tags span { font-size: 12.5px; font-weight: 600; background: color-mix(in srgb, var(--c) 10%, white); border-radius: 999px; padding: 3px 9px;
     color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+  .game .more { margin-top: auto; padding-top: 14px; }
 
   /* Blocs de fonction (texte + capture) */
   .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
@@ -287,12 +306,26 @@
   .ghero { background: radial-gradient(900px 420px at 90% -20%, color-mix(in srgb, var(--c) 70%, #2b5fa0) 0%, transparent 60%), linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
     color: #fff; padding: 40px 0 44px; position: relative; overflow: hidden; }
   .ghero::before { content: ''; position: absolute; inset: 0; opacity: .08; background-image: radial-gradient(circle at 1px 1px, #fff 1.4px, transparent 0); background-size: 26px 26px; }
-  .ghero .wrap, .article { max-width: 860px; position: relative; }
+  .ghero .wrap { max-width: 1060px; position: relative; display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+  .article { max-width: 860px; position: relative; }
+  .gphone { width: 250px; border-radius: 34px; padding: 9px; background: #0d1626; box-shadow: 0 40px 70px -30px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.08) inset;
+    transform: rotate(3deg); margin: 10px 8px 0 0; }
+  .gphone img { border-radius: 26px; width: 100%; height: auto; }
+  @media (max-width: 860px) { .ghero .wrap { grid-template-columns: 1fr; } .gphone { width: 220px; margin: 8px auto 0; transform: rotate(2deg); } }
+  .gpills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .gpills > span { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); }
+  .gpills .ms { font-size: 18px; color: color-mix(in srgb, var(--c) 45%, white); }
+  .gfeat { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: start; }
+  @media (max-width: 760px) { .gfeat { grid-template-columns: 1fr; gap: 10px; } }
+  .gfeat .lead { margin-top: 10px; color: var(--ink); }
+  .gfeat .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .gfeat .tags span { font-size: 14px; font-weight: 700; background: color-mix(in srgb, var(--c) 12%, white); border-radius: 999px; padding: 5px 12px;
+    color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+  .gfeat .points { margin-top: 4px; }
   .crumbs { font-size: 14px; color: rgba(255,255,255,.7); display: flex; flex-wrap: wrap; gap: 6px; }
   .crumbs a { color: inherit; }
-  .gic { width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; color: #fff; margin-top: 26px;
-    background: linear-gradient(145deg, color-mix(in srgb, var(--c) 75%, white), var(--c)); box-shadow: 0 10px 24px -10px var(--c); }
-  .gic .ms { font-size: 36px; }
+  .gic { width: 76px; height: 76px; border-radius: 22px; margin-top: 26px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.55); background: #fff; }
   .ghero h1 { font-size: clamp(32px, 5.4vw, 52px); font-weight: 800; letter-spacing: -0.03em; margin-top: 16px; }
   .ghero .lead { color: rgba(255,255,255,.84); }
   .ghero .stores { margin-bottom: 0; }
@@ -322,8 +355,9 @@
   .rule .tip { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #ffb534 14%, transparent); font-size: 15.5px; }
   .variant { font-size: 23px; margin: 34px 0 4px; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
   .others { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-  .others a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
+  .others a { display: inline-flex; align-items: center; gap: 9px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--card); border: 1px solid var(--line);
     text-decoration: none; color: var(--ink); font-weight: 600; }
+  .others img { width: 30px; height: 30px; border-radius: 9px; }
   .others a:hover { border-color: var(--c); }
   .others .ms { color: var(--c); font-size: 20px; }
 </style>
@@ -344,25 +378,30 @@
 </header>
 <main>
 <section class="ghero">
+  <div class="wrap" style="display: block; padding-bottom: 0"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Scoroo</a><span>›</span><a href="../../#jeux">Games</a><span>›</span><span>7 Wonders Duel</span></nav></div>
   <div class="wrap">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="../../">Scoroo</a><span>›</span><a href="../../#jeux">Games</a><span>›</span><span>7 Wonders Duel</span></nav>
-    <div class="gic"><span class="ms">swords</span></div>
+    <div>
+    <img class="gic" src="../../../tv/icons/wondersDuel.png" alt="" width="76" height="76">
     <h1>7 Wonders Duel: rules and how to keep score</h1>
     <p class="lead">For two, with Pantheon and Agora. Here are the rules as Scoroo applies them. During the game, enter each round: the app adds up, applies bonuses and penalties, and declares the winner.</p>
+    <div class="gpills"><span><span class="ms">group</span>2 players</span><span><span class="ms">schedule</span>30 min</span><span><span class="ms">cake</span>Ages 10+</span></div>
     <div class="stores" data-stores><a class="store" href="https://play.google.com/store/apps/details?id=com.scoroo.app"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8 13.3 12l-9.7 10.2c-.3-.2-.5-.6-.5-1.1V2.9c0-.5.2-.9.5-1.1z"/><path fill="#00f076" d="M3.6 1.8c.3-.2.8-.2 1.3.1l11.7 6.8-3.3 3.3z"/><path fill="#ff3a44" d="M13.3 12l3.3 3.3-11.7 6.8c-.5.3-1 .3-1.3.1z"/><path fill="#ffd109" d="m16.6 8.7 3.4 2c.9.5.9 1.6 0 2.1l-3.4 2-3.3-2.8z"/></svg><span><small>Get it on</small>Google Play</span></a><a class="store" href="https://apps.apple.com/app/id6826124200"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.2 3.09 3.79 3.04 1.52-.07 2.09-.99 3.93-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.63-3.32 1.66-3.41-.04-.02-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.15-3.68 1.09-4.61 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.81-3.53 1.82-.78.9-1.46 2.34-1.27 3.71 1.34.1 2.71-.69 3.56-1.7z"/></svg><span><small>Download on the</small>App Store</span></a></div>
+    </div>
+    <div class="gphone"><img src="../../../img/games/en_wondersDuel.webp" alt="Scoroo screenshot : 7 Wonders Duel" width="540" height="1169"></div>
   </div>
 </section>
 <section style="padding-top: 56px">
   <div class="wrap article">
-    <div class="how">
+    <h2 style="margin-top: 0">7 Wonders Duel with Scoroo</h2>
+    <div class="gfeat">
       <div>
-        <h2>Keeping score with Scoroo</h2>
-        <ul class="points"><li><span class="ms">edit_note</span><div><b>Enter each round</b><span>A few taps on your phone, no paper, no maths.</span></div></li><li><span class="ms">calculate</span><div><b>Scoroo does the maths</b><span>The scoring below is applied automatically.</span></div></li><li><span class="ms">emoji_events</span><div><b>Rankings and stats</b><span>The winner, records and every player’s history.</span></div></li></ul>
+        <p class="lead">Pantheon and Agora, immediate military, science and political victories.</p>
+        <div class="tags"><span>2 players</span></div>
       </div>
-      
+      <ul class="points"><li><span class="ms">edit_note</span><div><b>Enter each round</b><span>A few taps on your phone, no paper, no maths.</span></div></li><li><span class="ms">calculate</span><div><b>Scoroo does the maths</b><span>The scoring below is applied automatically.</span></div></li><li><span class="ms">emoji_events</span><div><b>Rankings and stats</b><span>The winner, records and every player’s history.</span></div></li></ul>
     </div>
     <h2>The rules</h2>
-    <div class="facts"><span><span class="ms">group</span>2 players</span><span><span class="ms">schedule</span>30 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Medium</span><span><span class="ms">cake</span>Ages 10+</span><p><span class="ms">inventory_2</span>The 7 Wonders Duel game</p></div><div class="rule"><h3>The basics</h3><p>For two. Three ways to win: crush your opponent militarily, collect six different science symbols, or have the most points at the end of the third age.</p></div><div class="rule"><h3>One age</h3><p>The age’s cards are laid out in a pyramid, some face down. On your turn, take a free card (one with nothing on top of it): build it, discard it for coins, or use it to build one of your wonders.</p></div><div class="rule"><h3>Coins and resources</h3><p>Discarding a card earns 2 coins, plus 1 per yellow card you have. A resource you’re missing can be bought from the bank: 2 coins, plus 1 for each one your opponent produces.</p></div><div class="rule"><h3>War</h3><p>Each shield pushes the Conflict pawn towards your opponent’s capital. If it gets there, that’s military supremacy: instant victory. Otherwise, its position scores 0, 2, 5 or 10 points at the end.</p></div><div class="rule"><h3>Science</h3><p>Two matching symbols give you a Progress token. Six different symbols: scientific supremacy, instant victory.</p></div><div class="rule"><h3>The wonders</h3><p>Each player picks 4, but only 7 will be built: as soon as the seventh is done, the last one left is removed.</p></div><div class="rule"><h3>Scoring</h3><p>Civilian buildings, science, commercial, guilds, wonders, Progress tokens, treasury (1 point per 3 coins) and military, plus the expansions. In a tie, the most civilian (blue) points wins.</p><p class="tip">💡 An instant victory? The lightning button at the top of the sheet records it and ends the game.</p></div><div class="rule"><h3>Pantheon</h3><p>Gods from five mythologies are invoked in the Pantheon for their powers. Their points, and those of the Grand Temples in Age III, go on the Gods row.</p></div><div class="rule"><h3>Agora</h3><p>Place your senators in the chambers of the Senate. Chambers you control at the end score points, along with decrees and conspiracies: Senate row. Control every chamber and that’s political supremacy: instant victory.</p></div>
+    <div class="facts"><span><span class="ms">group</span>2 players</span><span><span class="ms">schedule</span>30 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Medium</span><span><span class="ms">cake</span>Ages 10+</span><p><span class="ms">inventory_2</span>The 7 Wonders Duel game</p></div><div class="rule"><h3>The basics</h3><p>For two. Three ways to win: crush your opponent militarily, collect six different science symbols, or have the most points at the end of the third age.</p></div><div class="rule"><h3>One age</h3><p>The age’s cards are laid out in a pyramid, some face down. On your turn, take a free card (one with nothing on top of it): build it, discard it for coins, or use it to build one of your wonders.</p></div><div class="rule"><h3>Age I</h3><figure><img src="../../../img/rules/b9335194f5.webp" alt="Cards are taken from the bottom first." loading="lazy"><figcaption>Cards are taken from the bottom first.</figcaption></figure><p>20 cards in a pyramid, from 2 cards at the top to 6 at the bottom. The rows of 2, 4 and 6 cards are face up, the others face down. A face-down card is turned over as soon as nothing covers it. With Pantheon, same pyramid. With Agora (or both expansions), from 3 cards at the top to 7 at the bottom. Age I stars: when a starred card is revealed, take the top two cards of the god deck matching the token’s colour, keep one and place it anywhere you like on the board.</p></div><div class="rule"><h3>Age II</h3><figure><img src="../../../img/rules/eb39092bc3b.webp" alt="Age II" loading="lazy"></figure><p>20 cards in an upside-down pyramid: 6 cards at the top, 2 at the bottom. Same face-up and face-down rows as in Age I. With Agora (or both expansions): 7 cards at the top, 3 at the bottom. Age II stars: they are discounts for paying for the gods.</p></div><div class="rule"><h3>Age III</h3><figure><img src="../../../img/rules/d88fc23f437.webp" alt="Age III" loading="lazy"></figure><p>20 cards: 17 Age III cards and 3 random guilds, shuffled together. Rows of 2, 3, 4, 2, 4, 3 and 2 cards; the two middle cards are spread apart, one on each side. With Agora (or both expansions): rows of 2, 3, 4, 5, 4, 3 and 2 cards.</p></div><div class="rule"><h3>Coins and resources</h3><p>Discarding a card earns 2 coins, plus 1 per yellow card you have. A resource you’re missing can be bought from the bank: 2 coins, plus 1 for each one your opponent produces.</p></div><div class="rule"><h3>War</h3><p>Each shield pushes the Conflict pawn towards your opponent’s capital. If it gets there, that’s military supremacy: instant victory. Otherwise, its position scores 0, 2, 5 or 10 points at the end.</p></div><div class="rule"><h3>Science</h3><p>Two matching symbols give you a Progress token. Six different symbols: scientific supremacy, instant victory.</p></div><div class="rule"><h3>The wonders</h3><p>Each player picks 4, but only 7 will be built: as soon as the seventh is done, the last one left is removed.</p></div><div class="rule"><h3>Scoring</h3><p>Civilian buildings, science, commercial, guilds, wonders, Progress tokens, treasury (1 point per 3 coins) and military, plus the expansions. In a tie, the most civilian (blue) points wins.</p><p class="tip">💡 An instant victory? The lightning button at the top of the sheet records it and ends the game.</p></div><div class="rule"><h3>Pantheon</h3><p>Gods from five mythologies are invoked in the Pantheon for their powers. Their points, and those of the Grand Temples in Age III, go on the Gods row.</p></div><div class="rule"><h3>Agora</h3><p>Place your senators in the chambers of the Senate. Chambers you control at the end score points, along with decrees and conspiracies: Senate row. Control every chamber and that’s political supremacy: instant victory.</p></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -377,7 +416,7 @@
 <section style="padding-top: 0">
   <div class="wrap">
     <h2 style="font-size: clamp(24px, 3.4vw, 32px)">More games in Scoroo</h2>
-    <div class="others"><a href="../belote/" style="--c:#e5486a"><span class="ms">playing_cards</span>Belote</a><a href="../french-tarot/" style="--c:#7b61ff"><span class="ms">crown</span>French Tarot</a><a href="../rummy/" style="--c:#c026d3"><span class="ms">style</span>Rummy</a><a href="../dice-game/" style="--c:#f59e0b"><span class="ms">casino</span>Dice game</a><a href="../skyjo/" style="--c:#2563eb"><span class="ms">grid_view</span>Skyjo</a><a href="../flip-7/" style="--c:#db2777"><span class="ms">filter_7</span>Flip 7</a><a href="../skull-king/" style="--c:#1e3a5f"><span class="ms">skull</span>Skull King</a><a href="../papayoo/" style="--c:#059669"><span class="ms">donut_large</span>Papayoo</a><a href="../times-up/" style="--c:#4f46e5"><span class="ms">hourglass_bottom</span>Time's Up</a><a href="../7-wonders/" style="--c:#9a6b3f"><span class="ms">account_balance</span>7 Wonders</a><a href="../akropolis/" style="--c:#c2410c"><span class="ms">hexagon</span>Akropolis</a><a href="../molkky/" style="--c:#65a30d"><span class="ms">forest</span>Mölkky</a><a href="../darts/" style="--c:#b91c1c"><span class="ms">target</span>Darts</a></div>
+    <div class="others"><a href="../belote/" style="--c:#e5486a"><img src="../../../tv/icons/belote.png" alt="" width="30" height="30" loading="lazy">Belote</a><a href="../french-tarot/" style="--c:#7b61ff"><img src="../../../tv/icons/tarot.png" alt="" width="30" height="30" loading="lazy">French Tarot</a><a href="../rummy/" style="--c:#c026d3"><img src="../../../tv/icons/rami.png" alt="" width="30" height="30" loading="lazy">Rummy</a><a href="../skyjo/" style="--c:#2563eb"><img src="../../../tv/icons/skyjo.png" alt="" width="30" height="30" loading="lazy">Skyjo</a><a href="../flip-7/" style="--c:#db2777"><img src="../../../tv/icons/flip7.png" alt="" width="30" height="30" loading="lazy">Flip 7</a><a href="../skull-king/" style="--c:#1e3a5f"><img src="../../../tv/icons/skullKing.png" alt="" width="30" height="30" loading="lazy">Skull King</a><a href="../papayoo/" style="--c:#059669"><img src="../../../tv/icons/papayoo.png" alt="" width="30" height="30" loading="lazy">Papayoo</a><a href="../uno/" style="--c:#dc2626"><img src="../../../tv/icons/uno.png" alt="" width="30" height="30" loading="lazy">Uno</a><a href="../five-crowns/" style="--c:#92400e"><img src="../../../tv/icons/fiveCrowns.png" alt="" width="30" height="30" loading="lazy">Five Crowns</a><a href="../take-6/" style="--c:#2347c5"><img src="../../../tv/icons/sixNimmt.png" alt="" width="30" height="30" loading="lazy">Take 6!</a><a href="../trio/" style="--c:#ca8a04"><img src="../../../tv/icons/trio.png" alt="" width="30" height="30" loading="lazy">Trio</a><a href="../dnup/" style="--c:#7e22ce"><img src="../../../tv/icons/dnup.png" alt="" width="30" height="30" loading="lazy">Dnup</a><a href="../scopa/" style="--c:#0e7490"><img src="../../../tv/icons/scopa.png" alt="" width="30" height="30" loading="lazy">Scopa</a><a href="../yahtzee/" style="--c:#f59e0b"><img src="../../../tv/icons/yams.png" alt="" width="30" height="30" loading="lazy">Yahtzee</a><a href="../scrabble/" style="--c:#166534"><img src="../../../tv/icons/scrabble.png" alt="" width="30" height="30" loading="lazy">Scrabble</a><a href="../7-wonders/" style="--c:#9a6b3f"><img src="../../../tv/icons/sevenWonders.png" alt="" width="30" height="30" loading="lazy">7 Wonders</a><a href="../akropolis/" style="--c:#c2410c"><img src="../../../tv/icons/akropolis.png" alt="" width="30" height="30" loading="lazy">Akropolis</a><a href="../darts/" style="--c:#b91c1c"><img src="../../../tv/icons/darts.png" alt="" width="30" height="30" loading="lazy">Darts</a><a href="../molkky/" style="--c:#65a30d"><img src="../../../tv/icons/molkky.png" alt="" width="30" height="30" loading="lazy">Mölkky</a><a href="../times-up/" style="--c:#4f46e5"><img src="../../../tv/icons/timesUp.png" alt="" width="30" height="30" loading="lazy">Time's Up</a></div>
   </div>
 </section>
 </main>
