@@ -298,6 +298,25 @@
   .bar i { display: block; height: 100%; border-radius: 4px; }
   /* Panneau de droite : historique, courbe, Cricket (en fondu quand il change). */
   .side { flex: 2; min-width: 0; position: relative; }
+  /* Qwixx : les feuilles des joueurs sur tout l'écran. */
+  .qwixx { flex: 1; min-width: 0; display: grid; gap: calc(var(--u) * .6); }
+  .qwixx .qs { background: var(--panel); border-radius: calc(var(--u) * .6); padding: calc(var(--u) * .4);
+    display: flex; flex-direction: column; justify-content: center; min-height: 0; overflow: hidden; }
+  .qwixx .qs.lead { box-shadow: inset 0 0 0 calc(var(--u) * .08) #ffaa0a; }
+  .qwixx .qh { display: flex; align-items: center; gap: .3em; color: #fff; font-weight: 800; }
+  .qwixx .qh .qn { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; }
+  .qwixx .qh .qt { font-weight: 900; }
+  .qwixx .qh img { height: .9em; }
+  .qwixx .qb { display: flex; align-items: center; justify-content: space-between; border-radius: .22em; padding: 0 .06em; }
+  .qwixx .qc { display: flex; align-items: center; justify-content: center; border-radius: .18em;
+    font-weight: 900; }
+  .qwixx .qc.dim { opacity: .38; }
+  .qwixx .qc svg, .qwixx .ql svg { display: block; }
+  .qwixx .ql { display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+  .qwixx .qp { display: flex; align-items: center; color: rgba(255,255,255,.7); font-weight: 700; }
+  .qwixx .qp span { flex: 1; white-space: nowrap; overflow: hidden; }
+  .qwixx .qp i { display: inline-flex; align-items: center; justify-content: center; border-radius: .15em; background: rgba(255,255,255,.12); }
+  .qwixx .qp i.on { background: #e5484d; }
   /* Fléchettes : la cible, ronde, est bornée par la hauteur ; elle n'a que la largeur qu'elle
      occupe (plus au Cricket, grille à côté), le reste va aux joueurs. */
   .side.wide { flex: 3.3; }
@@ -418,6 +437,7 @@
   <div class="main">
     <div class="rows" id="rows"></div>
     <div class="side hidden" id="side"></div>
+    <div class="qwixx hidden" id="qwixx"></div>
     <div class="finale hidden" id="finale"></div>
     <div class="event" id="event"></div>
   </div>
@@ -615,6 +635,7 @@
     // alternance le réaffichait à côté, en grand), l'en-tête se fait petit et le pied disparaît.
     $('game').classList.toggle('ended', !!data.podium);
     if (data.podium) {
+      $('qwixx').classList.add('hidden');
       sideData = null;
       $('side').classList.add('hidden');
       $('side').innerHTML = '';
@@ -623,6 +644,19 @@
     }
     finaleFor = null;
     finaleKey = null;
+    // Qwixx : les feuilles des joueurs à la place du classement.
+    const qx = $('qwixx');
+    const showQwixx = !!(data.qwixx && (data.qwixx.sheets || []).length);
+    qx.classList.toggle('hidden', !showQwixx);
+    if (showQwixx) {
+      rowsEl.classList.add('hidden');
+      sideData = null;
+      $('side').classList.add('hidden');
+      $('side').innerHTML = '';
+      safe(() => fillQwixx(qx, data.qwixx, data.players || []));
+      return;
+    }
+    qx.innerHTML = '';
     const everyone = data.players || [];
     // Au-delà de 6 joueurs, le classement prend toute la largeur (sur deux colonnes). Aux
     // fléchettes, la cible reste : le classement n'affiche alors que 6 joueurs, qui défilent avec
@@ -1038,6 +1072,61 @@
   // Jeux à feuille : la feuille entière, une ligne par catégorie (pastille de sa couleur), une
   // colonne par joueur, le total en bas ; la meilleure case de chaque ligne en doré. Akropolis : le
   // calcul (étoiles × quartiers) sous les points.
+  // Qwixx : une feuille par joueur (cases en bits par ligne), comme _QwixxView de l'appli.
+  function fillQwixx(el, q, players) {
+    const sheets = q.sheets || [];
+    const rows = q.rows || [];
+    const byIndex = {};
+    players.forEach((p) => { byIndex[p.i] = p; });
+    const n = sheets.length;
+    const columns = n <= 2 ? n : n <= 4 ? 2 : 3;
+    const lines = Math.ceil(n / Math.max(1, columns));
+    el.style.gridTemplateColumns = 'repeat(' + columns + ', minmax(0, 1fr))';
+    el.style.gridTemplateRows = 'repeat(' + lines + ', minmax(0, 1fr))';
+    const W = el.clientWidth || window.innerWidth * 0.95;
+    const H = el.clientHeight || window.innerHeight * 0.7;
+    const u = parseFloat(getComputedStyle(el).gap) || 16;
+    const sw = (W - u * (columns - 1)) / columns - u * 0.8;
+    const sh = (H - u * (lines - 1)) / lines - u * 0.8;
+    const cell = Math.max(8, Math.min(sh / (1.25 + 4 * 1.12 + 0.95), sw / (12 * 1.08 + 0.3)));
+    const cross = (s) => '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19" stroke="#1F2430" stroke-width="3.2" stroke-linecap="round"/></svg>';
+    const lock = (s, closed, color) => '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24"><path d="' +
+      (closed ? 'M7 10V7a5 5 0 0 1 10 0v3' : 'M7 10V7a5 5 0 0 1 9.6-1.9') + '" fill="none" stroke="' + color + '" stroke-width="2.4"/><rect x="5" y="10" width="14" height="10" rx="2" fill="' + color + '"/></svg>';
+    let html = '';
+    sheets.forEach((sh) => {
+      const p = byIndex[sh.i] || { initial: (sh.name || '?').charAt(0) };
+      const masks = sh.rows || [];
+      let body = '<div class="qh" style="height:' + cell * 1.15 + 'px;font-size:' + cell * 0.62 + 'px">' + avatarHtml(p, cell) +
+        '<span class="qn">' + esc(sh.name) + '</span>' + (sh.lead ? '<img src="badges/trophy.png" alt="">' : '') +
+        '<span class="qt" style="font-size:' + cell * 0.85 + 'px">' + esc(sh.total) + '</span></div>';
+      rows.forEach((r, ri) => {
+        const mask = masks[ri] || 0;
+        const lockedHere = (mask & (1 << 10)) !== 0;
+        const closedElsewhere = !!r.closed && !lockedHere;
+        let last = -1;
+        for (let k = 10; k >= 0; k--) if (mask & (1 << k)) { last = k; break; }
+        let cells = '';
+        (r.numbers || []).forEach((num, k) => {
+          const on = (mask & (1 << k)) !== 0;
+          const dim = !on && (k < last || closedElsewhere);
+          cells += '<span class="qc' + (dim ? ' dim' : '') + '" style="width:' + cell * 0.92 + 'px;height:' + cell * 0.9 + 'px;background:' + esc(r.light) +
+            ';color:' + esc(r.color) + ';font-size:' + cell * 0.46 + 'px">' + (on ? cross(cell * 0.8) : esc(num)) + '</span>';
+        });
+        cells += '<span class="ql" style="width:' + cell * 0.86 + 'px;height:' + cell * 0.86 + 'px;background:' + (lockedHere ? '#fff' : esc(r.light)) + '">' +
+          lock(cell * 0.5, lockedHere || closedElsewhere, esc(r.color)) + '</span>';
+        body += '<div class="qb" style="height:' + cell * 1.06 + 'px;margin-top:' + cell * 0.06 + 'px;background:' + esc(r.color) + ';font-size:' + cell + 'px">' + cells + '</div>';
+      });
+      let boxes = '';
+      for (let k = 0; k < 4; k++) {
+        boxes += '<i class="' + (k < (sh.penalties || 0) ? 'on' : '') + '" style="width:' + cell * 0.72 + 'px;height:' + cell * 0.72 + 'px;margin-left:' + cell * 0.12 + 'px">' +
+          (k < (sh.penalties || 0) ? '<svg width="' + cell * 0.55 + '" height="' + cell * 0.55 + '" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>' : '') + '</i>';
+      }
+      body += '<div class="qp" style="height:' + cell * 0.8 + 'px;margin-top:' + cell * 0.12 + 'px;font-size:' + cell * 0.42 + 'px"><span>' + esc(q.penaltyLabel || '') + '</span>' + boxes + '</div>';
+      html += '<div class="qs' + (sh.lead ? ' lead' : '') + '">' + body + '</div>';
+    });
+    el.innerHTML = html;
+  }
+
   function fillSheet(el, sh, low) {
     const players = sh.players || [];
     const rows = sh.rows || [];
