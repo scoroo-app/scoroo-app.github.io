@@ -1,5 +1,5 @@
 # Images d'aperçu des liens du site (WhatsApp, LinkedIn, Facebook, X…), 1200 × 630, une par langue :
-# l'image 1920 × 1280 de l'App Store (store/appstore_1920x1280_<langue>.png du dépôt de l'appli, voisin
+# l'image 1920 × 1280 de l'App Store (store/visuels_v2/appstore_1920x1280_<langue>.png du dépôt de l'appli, voisin
 # de celui-ci : ../Scoroo), logo, nom et accroche au milieu, pictogrammes des jeux autour, réduite
 # puis recadrée au centre.
 #
@@ -9,7 +9,7 @@ from pathlib import Path
 from PIL import Image
 
 SITE = Path(__file__).resolve().parent.parent
-STORE = SITE.parent / 'Scoroo' / 'store'
+STORE = SITE.parent / 'Scoroo' / 'store' / 'visuels_v2'
 
 for lang in ['fr', 'en', 'es', 'de', 'it']:
     src = Image.open(STORE / f'appstore_1920x1280_{lang}.png').convert('RGB')
