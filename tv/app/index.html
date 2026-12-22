@@ -781,6 +781,20 @@
       bar.classList.toggle('hidden', typeof p.progress !== 'number');
       Object.assign(bar.firstChild.style, { width: Math.round((p.progress || 0) * 100) + '%', background: p.color || '#fff' });
       bar.style.marginRight = h * 0.4 + 'px';
+      // Phase 10 : une case par phase, aux couleurs des cartes (`steps` = [réussies, total]).
+      const steps = Array.isArray(p.steps) ? p.steps : null;
+      const oldSteps = bar.querySelector('.steps');
+      if (oldSteps) oldSteps.remove();
+      bar.firstChild.style.display = steps ? 'none' : '';
+      bar.style.background = steps ? 'none' : '';
+      bar.style.width = steps ? h * 1.9 + 'px' : '';
+      bar.style.height = steps ? Math.max(5, h * 0.09) + 'px' : '';
+      if (steps) {
+        const cell = Math.max(5, h * 0.09);
+        bar.insertAdjacentHTML('beforeend', '<span class="steps" style="display:flex;height:100%">' + Array.from({ length: steps[1] }, (_, k) =>
+          '<b style="flex:1;border-radius:' + cell * 0.3 + 'px;margin-right:' + (k === steps[1] - 1 ? 0 : cell * 0.35) + 'px;background:' +
+          (k < steps[0] ? ['#da2430', '#2c78c9', '#1e9346', '#f4c81b'][k % 4] : 'rgba(255,255,255,.16)') + '"></b>').join('') + '</span>');
+      }
       co.innerHTML = chip ? '<small>' + esc(data.checkoutLabel) + '</small><b>' + esc(p.checkout) + '</b>' : '';
       Object.assign(co.style, { fontSize: h * 0.2 + 'px', padding: h * 0.05 + 'px ' + h * 0.16 + 'px', marginRight: h * 0.2 + 'px' });
       if (co.firstChild) co.firstChild.style.fontSize = h * 0.13 + 'px';
@@ -1471,7 +1485,9 @@
     const H = podium.clientHeight || window.innerHeight * 0.5;
     // Même échelle pour les trois marches, calculée sur le premier (le plus haut) : le vainqueur
     // reste le plus grand, et tout tient au-dessus de sa marche.
-    const head = (k) => u * (1.3 * k + 3.64 * k + 0.25 + (1.05 + 1.3) * 1.3 * Math.max(k, 0.6) + 0.2);
+    // Phase 10 : une ligne de plus sous le score (`note`).
+    const noteH = places.some((p) => p && p.note) ? 1.1 : 0;
+    const head = (k) => u * (1.3 * k + 3.64 * k + 0.25 + (1.05 + 1.3 + noteH) * 1.3 * Math.max(k, 0.6) + 0.2);
     let k = 1;
     while (k > 0.3 && head(k) > H * 0.76) k -= 0.05;
     const t = Math.max(k, 0.6);
@@ -1487,6 +1503,7 @@
         '<span class="ring" style="background:' + colors[level] + '">' + avatarHtml(p, u * (first ? 3.4 : 2.6) * k) + '</span>' +
         '<div class="who" style="font-size:' + u * (first ? 1.05 : 0.85) * t + 'px;margin-top:' + u * 0.25 + 'px">' + esc(p.name) + '</div>' +
         '<div class="pts" style="font-size:' + u * (first ? 1.3 : 1.0) * t + 'px;color:' + colors[level] + ';margin-bottom:' + u * 0.2 + 'px">' + esc(p.score) + '</div>' +
+        (p.note ? '<div style="font-size:' + u * 0.62 * t + 'px;font-weight:700;opacity:.7;margin-bottom:' + u * 0.2 + 'px">' + esc(p.note) + '</div>' : '') +
         '<div class="block" style="height:' + block + 'px;font-size:' + Math.min(u * 1.6, block * 0.7) + 'px;background:linear-gradient(' +
         colors[level] + ', ' + mix(colors[level], '#0e1726', 0.6) + ')">' + esc(p.rank || i + 1) + '</div></div>';
     };
