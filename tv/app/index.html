@@ -1194,7 +1194,7 @@
         const known = cells.map(num).filter((n) => n !== null);
         const best = new Set(known).size < 2 ? null : low ? Math.min(...known) : Math.max(...known);
         const even = j % 2 === 0 ? ' even' : '';
-        return label(r.label, r.color, even) + cells.map((c, k) => '<span class="cl' + even + (c === '' ? ' empty' : num(c) === best ? ' best' : '') +
+        return label(r.label, r.color, even) + cells.map((c, k) => '<span class="cl' + even + (c === '' ? ' empty' : best !== null && num(c) === best ? ' best' : '') +
           '"><b class="d" data-c="' + k + '">' + (c === '' ? '·' : esc(c)) + '</b>' + (details[k] ? '<small>' + esc(details[k]) + '</small>' : '') + '</span>').join('');
       }).join('') +
       label(sh.totalLabel, '#ffb534', ' tot') + (sh.total || []).map((t, k) => '<span class="cl tot"><b class="d" data-c="' + k + '">' + esc(t) + '</b></span>').join('');
