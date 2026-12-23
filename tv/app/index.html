@@ -85,10 +85,10 @@
   .title { font-size: calc(var(--u) * 1); font-weight: 900; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .subtitle { font-size: calc(var(--u) * .6); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .subtitle:empty { display: none; }
-  /* Insigne du meneur propre au jeu (badges/<jeu>.png), à la place de la couronne. */
-  /* Boîte de taille fixe : l’image arrive après l’ajustement des noms (sinon, une fois chargée, elle
-     poussait le nom, rogné sans « … » : « Joueur 2 » devenait « Joueur » au Scrabble). */
-  .crown img { display: block; height: 1.2em; width: 1.8em; object-fit: contain; }
+  /* Coupe d'or, d'argent ou de bronze à la place de « 1er », « 2e », « 3e » (badges/cup-<n>.png). */
+  .cup-m { display: block; object-fit: contain; }
+  /* Nombres d'une colonne : même largeur, alignés à droite (unités sous unités). */
+  .d { display: inline-block; font-weight: inherit; text-align: right; font-variant-numeric: tabular-nums; }
   .main { flex: 1; display: flex; gap: calc(var(--u) * .8); margin: calc(var(--u) * .5) 0 calc(var(--u) * .4); min-height: 0; }
   .rows { position: relative; flex: 3; min-width: 0; }
   /* Repères (objectif, donneur, cartes) et historique des manches. */
@@ -120,7 +120,7 @@
   .row.out .avatar { filter: grayscale(1); }
   .row.out .name > span { text-decoration: line-through; text-decoration-thickness: .08em; text-decoration-color: rgba(255,255,255,.7); }
   .outtag { display: inline-flex; align-items: center; gap: .25em; color: #ff6b6b; border: solid #ff6b6b; font-weight: 900; letter-spacing: .06em; white-space: nowrap; }
-  .rank { color: var(--muted); font-weight: 800; flex: none; }
+  .rank { color: var(--muted); font-weight: 800; flex: none; display: flex; justify-content: center; box-sizing: border-box; }
   .avatar { border-radius: 50%; display: grid; place-items: center; font-weight: 900; flex: none; }
   .name { flex: 1; min-width: 0; font-weight: 800; line-height: 1.1; }
   .name span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -128,9 +128,7 @@
   .name .misses { display: flex; gap: 4px; margin-top: 2px; font-style: normal; }
   .name .misses:empty { display: none; }
   .name .misses b { display: block; border-radius: 50%; }
-  .crown { color: var(--gold); transition: transform .6s cubic-bezier(.34,1.56,.64,1); transform: scale(0); }
-  .leader .crown { transform: scale(1); }
-  .delta { font-weight: 700; }
+  .delta { font-weight: 700; flex: none; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .delta.up { color: #7ee2a8; } .delta.down { color: #ff9c9c; }
   .score { font-weight: 900; font-variant-numeric: tabular-nums; text-align: right; }
   footer { display: flex; align-items: center; gap: calc(var(--u) * .4); font-size: calc(var(--u) * .55); color: var(--muted); font-weight: 700; }
@@ -216,7 +214,7 @@
   .rk .l span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
   .rk .l .n { color: var(--gold); font-weight: 900; }
   .rk .l .n.q { color: #3ccf7f; }
-  .rk .l .w, .rk .l .v { text-align: right; font-weight: 900; }
+  .rk .l .w, .rk .l .v { text-align: right; font-weight: 900; font-variant-numeric: tabular-nums; }
   .rk .l .v { color: rgba(255,255,255,.7); }
   .rk .h { color: rgba(255,255,255,.54); font-weight: 800; }
   .rk .l.more { display: flex; align-items: center; justify-content: flex-end; color: rgba(255,255,255,.6); font-weight: 800; }
@@ -615,8 +613,6 @@
     $('game').style.setProperty('--row', fill(0));
     $('game').style.setProperty('--rowturn', fill(0.12));
     $('game').style.setProperty('--panel', fill(0));
-    const skinBadge = data.skin && data.skin.badge === true && /^\w+$/.test(data.pattern || '')
-      ? '<img src="badges/' + data.pattern + '.png" alt="">' : '';
     $('waves').classList.toggle('hidden', data.pattern !== 'skullKing');
     $('title').textContent = data.title || '';
     $('subtitle').textContent = data.subtitle || '';
@@ -697,6 +693,9 @@
     const dBest = distinct ? (data.low ? Math.min(...known) : Math.max(...known)) : null;
     const dWorst = distinct ? (data.low ? Math.max(...known) : Math.min(...known)) : null;
     const anyTurn = players.some((p) => p.turn);
+    // Colonnes communes à toutes les lignes : points de la manche et scores alignés à droite.
+    const deltas = [];
+    const scoreChars = Math.max(1, ...players.filter((p) => !p.out && !Array.isArray(p.lives)).map((p) => String(Number(p.score) || 0).length));
     players.forEach((p, pos) => {
       seen.add(p.i);
       let row = rows.get(p.i);
@@ -707,7 +706,7 @@
         // Pari du Skull King juste après l'avatar, de largeur fixe : les paris restent alignés.
         el.innerHTML = '<div class="rank"></div><div class="avatar"></div><div class="kn"></div><div class="bid"></div>' +
           '<div class="name"><span></span><i class="misses"></i><small></small><i class="bar hidden"><i></i></i></div>' +
-          '<div class="co"></div><div class="crown"><img src="badges/trophy.png" alt=""></div><div class="delta"></div><div class="score">0</div>';
+          '<div class="co"></div><div class="delta"></div><div class="score">0</div>';
         el.style.top = (pos % perColumn) * rowH + 'px';
         rowsEl.appendChild(el);
         row = { el, score: 0 };
@@ -724,7 +723,7 @@
       // Halo du meneur, seulement s'il n'y a pas de « tour » (sinon c'est celui qui joue).
       el.classList.toggle('lead', !anyTurn && !!p.leader && !p.out);
       el.classList.toggle('out', !!p.out);
-      const [rank, avatar, kn, bid, name, co, crown, delta, score] = el.children;
+      const [rank, avatar, kn, bid, name, co, delta, score] = el.children;
       // Killer : son numéro, en blanc sur sa couleur (la même que sur la cible).
       const hasNumber = typeof p.killerNumber === 'number';
       // La carte prend la couleur du joueur, celle de son numéro sur la cible.
@@ -761,8 +760,10 @@
         ? [0, 1, 2].map((m) => '<b style="width:' + h * 0.13 + 'px;height:' + h * 0.13 + 'px;background:' +
             (m < p.misses ? '#ff6b6b' : 'rgba(255,255,255,.24)') + '"></b>').join('')
         : Array.isArray(p.ammo) ? ammoHtml(p.ammo[0], p.ammo[1], h * 0.36) + (p.killer ? crossHtml(h * 0.32) : '') : '';
-      rank.textContent = p.rank || '';
-      Object.assign(rank.style, { width: h * 0.75 + 'px', fontSize: h * 0.27 + 'px' });
+      // Les trois premiers ont leur coupe ; les autres, leur rang, centré comme elles.
+      if (p.medal >= 1 && p.medal <= 3) rank.innerHTML = cupImg(p.medal, h * 0.46);
+      else rank.textContent = p.rank || '';
+      Object.assign(rank.style, { width: h * 0.75 + 'px', paddingRight: h * 0.12 + 'px', fontSize: h * 0.27 + 'px' });
       avatar.innerHTML = avatarHtml(p, h * 0.62);
       avatar.style.marginRight = h * 0.2 + 'px';
       name.firstChild.textContent = p.name || '';
@@ -783,6 +784,7 @@
       bar.style.marginRight = h * 0.4 + 'px';
       // Phase 10 : une case par phase, aux couleurs des cartes (`steps` = [réussies, total]).
       const steps = Array.isArray(p.steps) ? p.steps : null;
+      const stepColors = Array.isArray(p.stepColors) && p.stepColors.length ? p.stepColors : ['#da2430', '#2c78c9', '#1e9346', '#f4c81b'];
       const oldSteps = bar.querySelector('.steps');
       if (oldSteps) oldSteps.remove();
       bar.firstChild.style.display = steps ? 'none' : '';
@@ -793,21 +795,18 @@
         const cell = Math.max(5, h * 0.09);
         bar.insertAdjacentHTML('beforeend', '<span class="steps" style="display:flex;height:100%">' + Array.from({ length: steps[1] }, (_, k) =>
           '<b style="flex:1;border-radius:' + cell * 0.3 + 'px;margin-right:' + (k === steps[1] - 1 ? 0 : cell * 0.35) + 'px;background:' +
-          (k < steps[0] ? ['#da2430', '#2c78c9', '#1e9346', '#f4c81b'][k % 4] : 'rgba(255,255,255,.16)') + '"></b>').join('') + '</span>');
+          (k < steps[0] ? stepColors[k % stepColors.length] : 'rgba(255,255,255,.16)') + '"></b>').join('') + '</span>');
       }
       co.innerHTML = chip ? '<small>' + esc(data.checkoutLabel) + '</small><b>' + esc(p.checkout) + '</b>' : '';
       Object.assign(co.style, { fontSize: h * 0.2 + 'px', padding: h * 0.05 + 'px ' + h * 0.16 + 'px', marginRight: h * 0.2 + 'px' });
       if (co.firstChild) co.firstChild.style.fontSize = h * 0.13 + 'px';
-      Object.assign(crown.style, { fontSize: h * 0.38 + 'px', margin: '0 ' + h * 0.15 + 'px' });
-      if (crown.dataset.badge !== skinBadge) { crown.dataset.badge = skinBadge; crown.innerHTML = skinBadge || '<img src="badges/trophy.png" alt="">'; }
-      // Killer : pas de place gardée pour la couronne en cours de partie (le nom en profite).
-      crown.style.display = Array.isArray(p.lives) && !p.leader ? 'none' : '';
       delta.textContent = p.delta || '';
       // Le plus bas gagne (Skyjo, Rami…) : des points en plus sont une mauvaise nouvelle, en rouge.
       const dn = dnum(p.delta);
       delta.className = 'delta' + (!p.delta ? '' : dn === null ? (p.delta.startsWith('+') !== !!data.low ? ' up' : ' down') :
         dn === dBest ? ' up' : dn === dWorst ? ' down' : '');
-      Object.assign(delta.style, { fontSize: h * 0.24 + 'px', marginRight: p.delta ? h * 0.2 + 'px' : '0' });
+      Object.assign(delta.style, { fontSize: h * 0.24 + 'px', minWidth: '', marginRight: known.length || p.delta ? h * 0.2 + 'px' : '0' });
+      deltas.push(delta);
       score.style.fontSize = h * 0.46 + 'px';
       // Killer : les vies en cœurs à la place du score (perdues : cœurs vides).
       if (p.out) {
@@ -828,11 +827,13 @@
       } else {
         // Largeur du score final gardée dès le départ : le nom est ajusté à sa place, et le score
         // qui défile ne le pousse pas ensuite.
-        score.style.minWidth = String(Number(p.score) || 0).length * 0.62 + 'em';
+        score.style.minWidth = scoreChars * 0.62 + 'em';
         if (row.score === undefined) score.textContent = Number(p.score) || 0;
         animate(row, score, Number(p.score) || 0);
       }
     });
+    const deltaW = Math.max(0, ...deltas.map((e) => e.getBoundingClientRect().width));
+    deltas.forEach((e) => { e.style.minWidth = Math.ceil(deltaW) + 'px'; });
     // Nom plus large que sa place : sur plusieurs lignes choisies (un joueur par ligne pour une
     // équipe, coupure au trait d'union) si la police y est plus grande, sinon il rétrécit ; jamais
     // coupé.
@@ -893,6 +894,7 @@
   // Mêmes pictogrammes que dans l'appli (Material : drapeau, main, lecture, cartes), en SVG doré.
   const ICONS = {
     target: 'M14.4 6 14 4H5v17h2v-7h5.6l.4 2h7V6z',
+    announce: 'M18 11v2h4v-2h-4zm-2 6.61c.96.71 2.21 1.65 3.2 2.39.4-.53.8-1.07 1.2-1.6-.99-.74-2.24-1.68-3.2-2.4-.4.54-.8 1.08-1.2 1.61zM20.4 5.6c-.4-.53-.8-1.07-1.2-1.6-.99.74-2.24 1.68-3.2 2.4.4.53.8 1.07 1.2 1.6.96-.72 2.21-1.65 3.2-2.4zM4 9c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h1v4h2v-4h1l5 3V6L8 9H4zm11.5 3c0-1.33-.58-2.53-1.5-3.35v6.69c.92-.81 1.5-2.01 1.5-3.34z',
     dealer: 'M18.75 8c-.69 0-1.25.56-1.25 1.25V15H17c-1.65 0-3 1.35-3 3h-1c0-2.04 1.53-3.72 3.5-3.97V3.25C16.5 2.56 15.94 2 15.25 2S14 2.56 14 3.25V11h-1V1.25C13 .56 12.44 0 11.75 0S10.5.56 10.5 1.25V11h-1V2.75c0-.69-.56-1.25-1.25-1.25S7 2.06 7 2.75V12H6V5.75c0-.69-.56-1.25-1.25-1.25S3.5 5.06 3.5 5.75v10c0 4.56 3.69 8.25 8.25 8.25S20 20.31 20 15.75v-6.5C20 8.56 19.44 8 18.75 8z',
     start: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z',
     cards: 'M2.53 19.65l1.34.56v-9.03l-2.43 5.86c-.41 1.02.08 2.19 1.09 2.61zm19.5-3.7L17.07 3.98c-.31-.75-1.04-1.21-1.81-1.23-.26 0-.53.04-.79.15L7.1 5.95c-.75.31-1.21 1.03-1.23 1.8-.01.27.04.54.15.8l4.96 11.97c.31.76 1.05 1.22 1.83 1.23.26 0 .52-.05.77-.15l7.36-3.05c1.02-.42 1.51-1.59 1.09-2.6zM7.88 8.75c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-2 11c0 1.1.9 2 2 2h1.45l-3.45-8.34v6.34z',
@@ -1040,6 +1042,22 @@
   }
 
   // Historique des manches : les plus récentes en bas.
+  const cupImg = (level, size) => '<img class="cup-m" src="badges/cup-' + level + '.png" alt="" style="width:' + size + 'px;height:' + size + 'px">';
+
+  // Chaque colonne prend la largeur de son plus grand nombre (`.d` de la même `data-c`) : les unités
+  // tombent sous les unités, et l'ensemble reste centré. Un texte (« – », « Raté ») reste centré.
+  function alignColumns(el) {
+    const columns = {};
+    el.querySelectorAll('.d').forEach((d) => { (columns[d.dataset.c] = columns[d.dataset.c] || []).push(d); });
+    Object.values(columns).forEach((list) => {
+      const w = Math.max(...list.map((d) => d.getBoundingClientRect().width));
+      list.forEach((d) => {
+        d.style.width = Math.ceil(w) + 'px';
+        if (!/\d/.test(d.textContent)) d.style.textAlign = 'center';
+      });
+    });
+  }
+
   function fillHistory(el, h) {
     const players = h.players || [];
     const u = Math.min(window.innerHeight * 0.05, window.innerWidth * 0.028);
@@ -1059,8 +1077,8 @@
     const current = typeof h.current === 'number' ? h.current : all.length - 1;
     el.innerHTML = '<h3>' + esc(h.title) + '</h3>' +
       '<div class="hrow hhead"><span></span>' + players.map((p) => '<span>' + avatarHtml(p, u * 1.1) + '</span>').join('') + '</div>' +
-      all.map((r, k) => '<div class="hrow' + (k === current ? ' last' : '') + '"><span>' + esc(r.n) + '</span>' +
-        (r.scores || []).map((s, k, all) => '<span class="' + tint(all)(s) + '">' + esc(s) + '</span>').join('') + '</div>').join('');
+      all.map((r, k) => '<div class="hrow' + (k === current ? ' last' : '') + '"><span>' + (labels ? esc(r.n) : '<b class="d" data-c="n">' + esc(r.n) + '</b>') + '</span>' +
+        (r.scores || []).map((s, k, all) => '<span class="' + tint(all)(s) + '"><b class="d" data-c="' + k + '">' + esc(s) + '</b></span>').join('') + '</div>').join('');
     el.querySelectorAll('.hhead > span > *').forEach((a) => { a.style.margin = '0 auto'; });
     if (labels) {
       const head = el.querySelector('h3').offsetHeight + el.querySelector('.hhead').offsetHeight;
@@ -1071,16 +1089,25 @@
         Object.assign(first.style, { width: u * 4.4 + 'px', textAlign: 'left', padding: '0 ' + u * 0.3 + 'px' });
         if (r.classList.contains('hhead')) return;
         r.style.height = rowH + 'px';
-        [...r.children].forEach((c) => { c.style.fontSize = rowH * 0.54 + 'px'; });
+        // Même taille pour tous les scores, sans qu'ils se touchent dans des colonnes étroites.
+        const longest = Math.max(1, ...all.flatMap((x) => (x.scores || []).map((s) => String(s).length)));
+        const cellW = (r.clientWidth - u * 4.4) / Math.max(1, players.length);
+        const fs0 = Math.min(rowH * 0.54, cellW * 0.82 / (longest * 0.6));
+        [...r.children].forEach((c) => { c.style.fontSize = fs0 + 'px'; });
         Object.assign(first.style, { fontSize: rowH * 0.46 + 'px', fontWeight: 800, color: r.classList.contains('last') ? '#fff' : 'rgba(255,255,255,.7)' });
         // Nom de manche trop long : il rétrécit au lieu d'être coupé.
         let fs = rowH * 0.46;
         for (let g = 0; g < 20 && first.scrollWidth > first.clientWidth + 1; g++) { fs *= 0.93; first.style.fontSize = fs + 'px'; }
       });
+      // La même taille pour tous les noms de manche, celle du plus long.
+      const names = [...el.querySelectorAll('.hrow:not(.hhead)')].map((r) => r.firstChild);
+      const same = Math.min(...names.map((x) => parseFloat(x.style.fontSize)));
+      names.forEach((x) => { x.style.fontSize = same + 'px'; });
     }
     // Ce qui dépasse : on retire les manches les plus anciennes.
     const data = el.querySelectorAll('.hrow:not(.hhead)');
     for (let k = 0; el.scrollHeight > el.clientHeight + 1 && k < data.length - 1; k++) data[k].remove();
+    alignColumns(el);
   }
 
   // Jeux à feuille : la feuille entière, une ligne par catégorie (pastille de sa couleur), une
@@ -1111,7 +1138,7 @@
       const p = byIndex[sh.i] || { initial: (sh.name || '?').charAt(0) };
       const masks = sh.rows || [];
       let body = '<div class="qh" style="height:' + cell * 1.15 + 'px;font-size:' + cell * 0.62 + 'px">' + avatarHtml(p, cell) +
-        '<span class="qn">' + esc(sh.name) + '</span>' + (sh.lead ? '<img src="badges/trophy.png" alt="">' : '') +
+        '<span class="qn">' + esc(sh.name) + '</span>' + (sh.medal ? '<img src="badges/cup-' + sh.medal + '.png" alt="">' : sh.lead ? '<img src="badges/cup-1.png" alt="">' : '') +
         '<span class="qt" style="font-size:' + cell * 0.85 + 'px">' + esc(sh.total) + '</span></div>';
       rows.forEach((r, ri) => {
         const mask = masks[ri] || 0;
@@ -1168,9 +1195,9 @@
         const best = new Set(known).size < 2 ? null : low ? Math.min(...known) : Math.max(...known);
         const even = j % 2 === 0 ? ' even' : '';
         return label(r.label, r.color, even) + cells.map((c, k) => '<span class="cl' + even + (c === '' ? ' empty' : num(c) === best ? ' best' : '') +
-          '"><b>' + (c === '' ? '·' : esc(c)) + '</b>' + (details[k] ? '<small>' + esc(details[k]) + '</small>' : '') + '</span>').join('');
+          '"><b class="d" data-c="' + k + '">' + (c === '' ? '·' : esc(c)) + '</b>' + (details[k] ? '<small>' + esc(details[k]) + '</small>' : '') + '</span>').join('');
       }).join('') +
-      label(sh.totalLabel, '#ffb534', ' tot') + (sh.total || []).map((t) => '<span class="cl tot"><b>' + esc(t) + '</b></span>').join('');
+      label(sh.totalLabel, '#ffb534', ' tot') + (sh.total || []).map((t, k) => '<span class="cl tot"><b class="d" data-c="' + k + '">' + esc(t) + '</b></span>').join('');
     // Libellés trop longs pour leur colonne : ils rétrécissent au lieu d'être coupés.
     grid.querySelectorAll('.lab b, .cl').forEach((e) => {
       let size = parseFloat(getComputedStyle(e).fontSize);
@@ -1179,6 +1206,7 @@
         e.style.fontSize = size + 'px';
       }
     });
+    alignColumns(grid);
   }
 
   // Courbe des scores : une ligne par joueur, avec un point au bout.
@@ -1499,7 +1527,7 @@
       const rank = parseInt(p.rank, 10);
       const level = Math.max(0, Math.min(2, (isNaN(rank) ? i + 1 : rank) - 1));
       const block = H * [0.24, 0.17, 0.11][level];
-      return '<div class="step" style="animation-delay:' + (2 - i) * 0.25 + 's">' + (first ? '<div style="font-size:' + u * 1.3 * k + 'px">🏆</div>' : '') +
+      return '<div class="step" style="animation-delay:' + (2 - i) * 0.25 + 's">' + (first ? '<div style="height:' + u * 1.5 * k + 'px">' + cupImg(1, u * 1.5 * k) + '</div>' : '') +
         '<span class="ring" style="background:' + colors[level] + '">' + avatarHtml(p, u * (first ? 3.4 : 2.6) * k) + '</span>' +
         '<div class="who" style="font-size:' + u * (first ? 1.05 : 0.85) * t + 'px;margin-top:' + u * 0.25 + 'px">' + esc(p.name) + '</div>' +
         '<div class="pts" style="font-size:' + u * (first ? 1.3 : 1.0) * t + 'px;color:' + colors[level] + ';margin-bottom:' + u * 0.2 + 'px">' + esc(p.score) + '</div>' +
@@ -1633,6 +1661,20 @@
         ctx.fillStyle = k % 4 === 3 ? '#3b2f3a' : '#6b8e23'; ctx.beginPath(); ctx.ellipse(0, 0, s * 0.26, s * 0.35, 0, 0, 7); ctx.fill();
         ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.ellipse(-s * 0.07, -s * 0.1, s * 0.05, s * 0.075, 0, 0, 7); ctx.fill();
       } break;
+      // Le Barbu : moustaches en guidon et cœurs.
+      case 'moustaches': if (k % 2 === 0) {
+        const m = s * 1.25; ctx.beginPath();
+        for (const d of [-1, 1]) {
+          const q = (x, y) => [d * x * m, y * m];
+          ctx.moveTo(...q(0, -0.05));
+          ctx.bezierCurveTo(...q(0.1, -0.13), ...q(0.24, -0.06), ...q(0.33, 0));
+          ctx.bezierCurveTo(...q(0.4, 0.04), ...q(0.47, -0.02), ...q(0.45, -0.1));
+          ctx.bezierCurveTo(...q(0.55, -0.02), ...q(0.47, 0.13), ...q(0.33, 0.13));
+          ctx.bezierCurveTo(...q(0.2, 0.14), ...q(0.08, 0.12), ...q(0, 0.04));
+          ctx.closePath();
+        }
+        ctx.fill();
+      } else { ctx.fillStyle = '#e0405a'; heart(s * 0.42); } break;
       case 'crowns': if (k % 2 === 0) crown(s); else { [star, heart, club, diamond][(k >> 1) % 4](s * 0.5); } break;
       default: ctx.fillRect(-s / 4, -s / 8, s / 2, s / 4);
     }
@@ -1709,7 +1751,6 @@
     const shown = rows.slice(p * perPage, (p + 1) * perPage);
     const f = rowH * 0.56;
     const stage = board.stage;
-    const medals = ['#ffb534', '#c9d1db', '#e0a070'];
     const grid = 'grid-template-columns:' + f * 2 + 'px minmax(0,1fr) ' + (stage ? f * 6.5 + 'px ' : '') + f * 1.8 + 'px ' + f * 2.8 + 'px;';
     const names = (list, color) => list.map((m, k) => '<span' + (k % 2 ? ' style="color:' + mix(/^#[0-9a-f]{6}$/i.test(color || '') ? color : '#888888', '#ffffff', 0.5) + '"' : '') +
       '>' + esc(m) + '</span>').join('');
@@ -1718,8 +1759,8 @@
     const head = '<div class="fl h" style="' + grid + 'height:' + headH + 'px;font-size:' + u * 0.55 + 'px"><span></span><span></span>' +
       (stage ? '<span class="r">' + esc(stage) + '</span>' : '') + '<span class="r">' + esc(board.wins) + '</span><span class="r">' + esc(board.value) + '</span></div>';
     const line = (r, k) => '<div class="fl" style="' + grid + 'height:' + rowH + 'px;font-size:' + f + 'px;padding:0 ' + f * 0.3 + 'px;border-radius:' + f * 0.3 +
-      'px;background:rgba(255,255,255,' + (k % 2 ? 0.03 : 0.07) + ')"><span class="rk" style="color:' + (r.rank >= 1 && r.rank <= 3 ? medals[r.rank - 1] : 'var(--gold)') + '">' +
-      esc(r.rank) + '</span><span class="nm"' + (r.rank <= 3 ? ' style="font-weight:800"' : '') + '>' + teamLine(r) + '</span>' +
+      'px;background:rgba(255,255,255,' + (k % 2 ? 0.03 : 0.07) + ')"><span class="rk" style="color:var(--gold)">' +
+      (r.rank >= 1 && r.rank <= 3 ? cupImg(r.rank, f * 1.3) : esc(r.rank)) + '</span><span class="nm"' + (r.rank <= 3 ? ' style="font-weight:800"' : '') + '>' + teamLine(r) + '</span>' +
       (stage ? '<span class="r st" style="font-size:' + f * 0.8 + 'px">' + esc(r.stage) + '</span>' : '') +
       '<span class="r w">' + esc(r.wins) + '</span><span class="r st" style="font-size:' + f * 0.9 + 'px">' + esc(r.value) + '</span></div>';
     let html = '<h2 style="height:' + titleH + 'px;line-height:' + titleH + 'px;font-size:' + u + 'px">' + esc(board.title) +
@@ -1925,6 +1966,17 @@
     }
     // Minuteurs remplis avant l'ajustement : leur texte prend de la place à côté des équipes.
     tick();
+    // Score et minuteur : la même largeur sur toutes les lignes, pour que tout s'aligne.
+    ['.m .sc', '.m .sc2', '.m .clock'].forEach((q) => {
+      const cells = [...list.querySelectorAll(q)];
+      const w = Math.ceil(Math.max(0, ...cells.map((c) => c.getBoundingClientRect().width)));
+      cells.forEach((c) => { c.style.minWidth = w + 'px'; if (q === '.m .clock') c.style.textAlign = 'right'; });
+      if (q === '.m .clock' && cells.length) {
+        list.querySelectorAll('.m').forEach((m) => {
+          if (!m.querySelector('.clock')) m.insertAdjacentHTML('beforeend', '<span style="flex:none;width:' + w + 'px"></span>');
+        });
+      }
+    });
     list.querySelectorAll('.tbox, .pc').forEach((el) => fit(el, 6));
 
     const panel = $('cup-panel');
@@ -1957,6 +2009,8 @@
     const rk = panel.querySelector('.rk');
     if (rk) {
       const rows = b.ranking.rows || [];
+      // Les coupes des trois premiers, une fois des matchs joués.
+      const played = rows.some((r) => String(r.wins || 0) !== '0');
       const s = u * 0.5;
       const avail = (rk.clientHeight || 300) - s * 1.2;
       // Lignes lisibles de loin, jamais plus basses que 1,1 fois l'unité du panneau. Pas la place
@@ -1974,7 +2028,7 @@
           esc(b.ranking.wins) + '</span><span class="v">' + esc(b.ranking.value) + '</span></div>';
         const lines = rows.slice(0, count).map((r) =>
           '<div class="l" style="' + grid + 'height:' + rowH + 'px;font-size:' + f + 'px"><span class="n' + (r.qualified ? ' q' : '') + '">' +
-          esc(r.rank) + '</span><span class="nm" style="font-weight:700">' + teamLine(r) + '</span><span class="w">' + esc(r.wins) + '</span><span class="v">' +
+          (played && r.rank >= 1 && r.rank <= 3 ? cupImg(r.rank, f * 1.25) : esc(r.rank)) + '</span><span class="nm" style="font-weight:700">' + teamLine(r) + '</span><span class="w">' + esc(r.wins) + '</span><span class="v">' +
           esc(r.value) + '</span></div>');
         // Fin du classement qui ne tient pas : « … et 5 autres ».
         const more = /\{n\}/.test(b.ranking.more || '') ? b.ranking.more : '+{n}';
