@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_de.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Punktezähler-App für Kartenspiele, Darts und Smartwatch">
+<meta property="og:image:alt" content="Punktezähler-App für Kartenspiele, Brettspiele und Darts · Scoroo">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/de/"},{"@type":"ListItem","position":2,"name":"Spiele","item":"https://scoroo.app/de/#jeux"},{"@type":"ListItem","position":3,"name":"7 Wonders Duel","item":"https://scoroo.app/de/spiele/7-wonders-duel/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/de/spiele/7-wonders-duel/","url":"https://scoroo.app/de/spiele/7-wonders-duel/","name":"7 Wonders Duel: Regeln und Punktezählung","description":"7 Wonders Duel: Regeln und Punktezählung einfach erklärt. Zu zweit, mit Pantheon und Agora. Punkte kostenlos zählen mit Scoroo.","inLanguage":"de","primaryImageOfPage":"https://scoroo.app/img/games/de_wondersDuel.webp","about":{"@type":"Game","name":"7 Wonders Duel"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"7 Wonders Duel: Welche App zählt die Punkte?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, kostenlos für Android und iPhone. Pantheon und Agora, sofortiger Militär-, Wissenschafts- und Politiksieg."}},{"@type":"Question","name":"7 Wonders Duel: Wie viele Spieler und wie lange dauert es?","acceptedAnswer":{"@type":"Answer","text":"2 Spieler, 30 Min., ab 10 Jahren. Material: Das Spiel 7 Wonders Duel."}},{"@type":"Question","name":"Kostet das Punktezählen etwas?","acceptedAnswer":{"@type":"Answer","text":"Nein. Punktezählen ist kostenlos und ohne Konto, mit höchstens einer Werbung alle 20 Minuten zwischen zwei Partien."}}]}]}</script>
 <link rel="icon" href="../../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>Die Regeln</h2>
     <div class="facts"><span><span class="ms">group</span>2 Spieler</span><span><span class="ms">schedule</span>30 Min.</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Mittel</span><span><span class="ms">cake</span>Ab 10 Jahren</span><p><span class="ms">inventory_2</span>Das Spiel 7 Wonders Duel</p></div><div class="rule"><h3>Das Wichtigste</h3><p>Zu zweit. Drei Wege zum Sieg: den Gegner militärisch überrollen, sechs verschiedene Forschungssymbole sammeln oder am Ende des dritten Zeitalters die meisten Punkte haben.</p></div><div class="rule"><h3>Ein Zeitalter</h3><p>Die Karten des Zeitalters liegen als Pyramide aus, manche verdeckt. Wenn du dran bist, nimm eine freie Karte (die von nichts bedeckt ist): Bau sie, wirf sie für Münzen ab oder nutze sie, um eines deiner Weltwunder zu bauen.</p></div><div class="rule"><h3>Zeitalter I</h3><figure><img src="../../../img/rules/b6ba0d59450.webp" alt="Zuerst werden die unteren Karten genommen." loading="lazy"><figcaption>Zuerst werden die unteren Karten genommen.</figcaption></figure><p>20 Karten als Pyramide, von 2 Karten oben bis 6 unten. Die Reihen mit 2, 4 und 6 Karten liegen offen, die anderen verdeckt. Eine verdeckte Karte wird umgedreht, sobald nichts mehr auf ihr liegt. Mit Pantheon dieselbe Pyramide. Mit Agora (oder beiden Erweiterungen) von 3 Karten oben bis 7 unten. Sterne im Zeitalter I: Wird eine Karte mit Stern aufgedeckt, nehmt die obersten zwei Karten des Götterstapels in der Farbe des Plättchens, behaltet eine und legt sie an eine beliebige Stelle auf dem Spielplan.</p></div><div class="rule"><h3>Zeitalter II</h3><figure><img src="../../../img/rules/8216e7a5f89.webp" alt="Zeitalter II" loading="lazy"></figure><p>20 Karten als umgedrehte Pyramide: 6 Karten oben, 2 unten. Dieselben offenen und verdeckten Reihen wie im Zeitalter I. Mit Agora (oder beiden Erweiterungen): 7 Karten oben, 3 unten. Sterne im Zeitalter II: Sie sind Rabatte, um die Götter zu bezahlen.</p></div><div class="rule"><h3>Zeitalter III</h3><figure><img src="../../../img/rules/408cdbe677f.webp" alt="Zeitalter III" loading="lazy"></figure><p>20 Karten: 17 Karten des Zeitalters III und 3 zufällige Gilden, gemischt. Reihen mit 2, 3, 4, 2, 4, 3 und 2 Karten; die zwei mittleren Karten liegen auseinander, je eine an jeder Seite. Mit Agora (oder beiden Erweiterungen): Reihen mit 2, 3, 4, 5, 4, 3 und 2 Karten.</p></div><div class="rule"><h3>Münzen und Ressourcen</h3><p>Eine Karte abwerfen bringt 2 Münzen, plus 1 pro gelber Karte, die du hast. Ein Rohstoff, der dir fehlt, wird bei der Bank gekauft: 2 Münzen, plus 1 für jedes Exemplar, das der Gegner produziert.</p></div><div class="rule"><h3>Der Krieg</h3><p>Jeder Schild schiebt den Konfliktstein Richtung gegnerische Hauptstadt. Erreicht er sie, ist das die militärische Vorherrschaft: sofortiger Sieg. Sonst bringt seine Position am Ende 0, 2, 5 oder 10 Punkte.</p></div><div class="rule"><h3>Die Forschung</h3><p>Zwei gleiche Symbole bringen dir einen Fortschrittsmarker. Sechs verschiedene Symbole: wissenschaftliche Vorherrschaft, sofortiger Sieg.</p></div><div class="rule"><h3>Die Weltwunder</h3><p>Jeder wählt 4, aber nur 7 werden gebaut: Sobald das siebte steht, wird das letzte übrige entfernt.</p></div><div class="rule"><h3>Punkte zählen</h3><p>Profanbauten, Forschung, Handel, Gilden, Weltwunder, Fortschrittsmarker, Münzen (1 Punkt pro 3 Münzen) und Militär, plus die Erweiterungen. Bei Gleichstand gewinnt, wer die meisten Profanbau-Punkte (blau) hat.</p><p class="tip">💡 Ein sofortiger Sieg? Der Blitz-Button oben auf dem Block trägt ihn ein und beendet die Partie.</p></div><div class="rule"><h3>Pantheon</h3><p>Gottheiten aus fünf Mythologien werden im Pantheon für ihre Kräfte angerufen. Ihre Punkte und die der Großen Tempel aus Zeitalter III kommen in die Zeile Gottheiten.</p></div><div class="rule"><h3>Agora</h3><p>Setz deine Senatoren in die Kammern des Senats. Die am Ende kontrollierten Kammern bringen Punkte, dazu Dekrete und Verschwörungen: Zeile Senat. Wer alle Kammern kontrolliert, hat die politische Vorherrschaft: sofortiger Sieg.</p></div>
+    <h2>Häufige Fragen</h2>
+    <div><details><summary>7 Wonders Duel: Welche App zählt die Punkte?</summary><p>Scoroo, kostenlos für Android und iPhone. Pantheon und Agora, sofortiger Militär-, Wissenschafts- und Politiksieg.</p></details><details><summary>7 Wonders Duel: Wie viele Spieler und wie lange dauert es?</summary><p>2 Spieler, 30 Min., ab 10 Jahren. Material: Das Spiel 7 Wonders Duel.</p></details><details><summary>Kostet das Punktezählen etwas?</summary><p>Nein. Punktezählen ist kostenlos und ohne Konto, mit höchstens einer Werbung alle 20 Minuten zwischen zwei Partien.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../punktezaehler-smartwatch/">Punktezähler auf der Uhr</a><a href="../../turnier-organisieren/">Turnier organisieren</a><a href="../../punktestand-auf-dem-tv/">Punktestand auf dem Fernseher</a><a href="../../eigenes-punkteblatt/">Eigenes Punkteblatt</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../../privacy.html" data-i18n="privacy">Datenschutz</a>

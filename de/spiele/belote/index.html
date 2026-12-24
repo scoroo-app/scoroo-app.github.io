@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_de.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Punktezähler-App für Kartenspiele, Darts und Smartwatch">
+<meta property="og:image:alt" content="Punktezähler-App für Kartenspiele, Brettspiele und Darts · Scoroo">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/de/"},{"@type":"ListItem","position":2,"name":"Spiele","item":"https://scoroo.app/de/#jeux"},{"@type":"ListItem","position":3,"name":"Belote","item":"https://scoroo.app/de/spiele/belote/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/de/spiele/belote/","url":"https://scoroo.app/de/spiele/belote/","name":"Belote: Regeln und Punktezählung","description":"Belote: Regeln und Punktezählung einfach erklärt. Klassisch oder Coinche, im Team. Punkte kostenlos zählen mit Scoroo.","inLanguage":"de","primaryImageOfPage":"https://scoroo.app/img/games/de_belote.webp","about":{"@type":"Game","name":"Belote"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Belote: Welche App zählt die Punkte?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, kostenlos für Android und iPhone. Kontrakte, Belote-Rebelote, Capot, letzter Stich. Coinche mit Ansagen, ohne Trumpf und alles Trumpf, Générale."}},{"@type":"Question","name":"Belote: Wie viele Spieler und wie lange dauert es?","acceptedAnswer":{"@type":"Answer","text":"4 Spieler, 30 bis 45 Min., ab 10 Jahren. Material: Ein Skatblatt (32 Karten)."}},{"@type":"Question","name":"Kostet das Punktezählen etwas?","acceptedAnswer":{"@type":"Answer","text":"Nein. Punktezählen ist kostenlos und ohne Konto, mit höchstens einer Werbung alle 20 Minuten zwischen zwei Partien."}}]}]}</script>
 <link rel="icon" href="../../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>Die Regeln</h2>
     <h3 class="variant">Klassische Belote</h3><div class="facts"><span><span class="ms">group</span>4 Spieler</span><span><span class="ms">schedule</span>30 bis 45 Min.</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Mittel</span><span><span class="ms">cake</span>Ab 10 Jahren</span><p><span class="ms">inventory_2</span>Ein Skatblatt (32 Karten)</p></div><div class="rule"><h4>Das Wichtigste</h4><figure><img src="../../../img/rules/6e8c71e51a.webp" alt="Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Linken, danach geht es im Uhrzeigersinn weiter." loading="lazy"><figcaption>Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Linken, danach geht es im Uhrzeigersinn weiter.</figcaption></figure><p>Zwei Teams zu zweit spielen mehrere Runden gegeneinander. Das erste Team mit 1000 Punkten gewinnt.</p></div><div class="rule"><h4>Das Austeilen</h4><figure><img src="../../../img/rules/1299b826ddb.webp" alt="3 + 2 Karten, dann die aufgedeckte Karte" loading="lazy"><figcaption>3 + 2 Karten, dann die aufgedeckte Karte</figcaption></figure><p>Gespielt wird mit 32 Karten, von 7 bis Ass. Der Geber gibt jedem 3 Karten, dann 2: Alle haben 5 Karten. Dann deckt er die oberste Karte des Stapels in der Tischmitte auf.</p></div><div class="rule"><h4>Wer nimmt?</h4><p>Links vom Geber beginnend kann jeder die aufgedeckte Karte „nehmen“: Ihre Farbe wird Trumpf. Will sie keiner, gibt es eine zweite Runde, und diesmal darf man eine andere Farbe wählen. Immer noch keiner? Dann wird neu gegeben.</p></div><div class="rule"><h4>Fertig austeilen</h4><p>Wer genommen hat, bekommt die aufgedeckte Karte und 2 weitere, die anderen bekommen 3. Jetzt haben alle 8 Karten.</p></div><div class="rule"><h4>Stiche spielen</h4><figure><img src="../../../img/rules/6ec976bbaf3.webp" alt="Bei Trumpf, von hoch nach niedrig: Bube, 9, Ass, 10, König, Dame, 8, 7." loading="lazy"><figcaption>Bei Trumpf, von hoch nach niedrig: Bube, 9, Ass, 10, König, Dame, 8, 7.</figcaption></figure><p>Der Spieler links vom Geber spielt aus. Danach gilt:</p><ul><li>Bediene die ausgespielte Farbe.</li><li>Du hast sie nicht? Dann trumpfe, außer dein Partner hat den Stich schon sicher.</li><li>Bei Trumpf gehst du über den höchsten gespielten Trumpf, wenn du kannst.</li><li>Die höchste Karte gewinnt den Stich, und wer ihn macht, spielt zum nächsten aus.</li></ul><p class="tip">💡 Den Wert jeder Karte findest du im Menü der Partie unter „Kartenwerte“.</p></div><div class="rule"><h4>Die Runde zählen</h4><p>Eine Runde ist 162 Punkte wert, letzter Stich inklusive (er bringt 10). Das spielende Team muss mehr machen als das andere, also mindestens 82 Punkte. Geschafft: Jeder bekommt seine Punkte. Nicht geschafft: Es ist „durchgefallen“, und die Verteidigung bekommt alle 162.</p></div><div class="rule"><h4>Belote, Rebelote und Capot</h4><figure><img src="../../../img/rules/6ecdabbf2ac.webp" alt="Belote und Rebelote: +20" loading="lazy"><figcaption>Belote und Rebelote: +20</figcaption></figure><p>Du hast König und Dame in Trumpf? Sag „Belote“, wenn du die erste spielst, und „Rebelote“ bei der zweiten: Dein Team bekommt 20 Punkte. Ein Team, das alle Stiche macht, schafft einen Capot und bekommt 250 Punkte statt 162.</p></div><h3 class="variant">Coinche</h3><div class="facts"><span><span class="ms">group</span>4 Spieler</span><span><span class="ms">schedule</span>45 bis 60 Min.</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b class="on"></b></i>Schwer</span><span><span class="ms">cake</span>Ab 12 Jahren</span><p><span class="ms">inventory_2</span>Ein Skatblatt (32 Karten)</p></div><div class="rule"><h4>Das Wichtigste</h4><figure><img src="../../../img/rules/6e8c71e51a.webp" alt="Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Linken, danach geht es im Uhrzeigersinn weiter." loading="lazy"><figcaption>Die Partner sitzen sich gegenüber. Der Geber (D) beginnt mit dem Spieler zu seiner Linken, danach geht es im Uhrzeigersinn weiter.</figcaption></figure><p>Zwei Teams zu zweit. Vor jeder Runde sagen die Teams einen Kontrakt an: wie viele Punkte sie mindestens machen wollen. Das erste Team mit 1000 Punkten gewinnt.</p></div><div class="rule"><h4>Das Austeilen</h4><figure><img src="../../../img/rules/9d17821e365.webp" alt="3 + 2 + 3 Karten" loading="lazy"><figcaption>3 + 2 + 3 Karten</figcaption></figure><p>Gespielt wird mit 32 Karten, von 7 bis Ass. Der Geber teilt den ganzen Stapel aus: 3 Karten, dann 2, dann 3. Jeder hat 8 Karten, und keine Karte wird aufgedeckt.</p></div><div class="rule"><h4>Das Reizen</h4><figure><img src="../../../img/rules/6920787a797.webp" alt="Das Team, das 110 in Herz angesagt hat, muss mindestens 110 Punkte machen." loading="lazy"><figcaption>Das Team, das 110 in Herz angesagt hat, muss mindestens 110 Punkte machen.</figcaption></figure><p>Links vom Geber beginnend sagt jeder einen Kontrakt an oder passt. Ein Kontrakt ist eine Punktzahl (80, 90… bis 160 oder Capot) mit einem Trumpf: einer Farbe, Ohne Trumpf oder Alles Trumpf. Jede Ansage muss die vorige überbieten, und nach dreimal „Passe“ ist das Reizen vorbei.</p></div><div class="rule"><h4>Kontra und Re</h4><p>Ein Gegner glaubt, dass der Kontrakt fällt? Er sagt „Kontra“: Die Punkte der Runde werden verdoppelt und das Reizen ist vorbei. Das spielende Team kann mit „Re“ antworten: Dann zählt alles vierfach.</p></div><div class="rule"><h4>Stiche spielen</h4><figure><img src="../../../img/rules/6ec976bbaf3.webp" alt="Bei Trumpf, von hoch nach niedrig: Bube, 9, Ass, 10, König, Dame, 8, 7." loading="lazy"><figcaption>Bei Trumpf, von hoch nach niedrig: Bube, 9, Ass, 10, König, Dame, 8, 7.</figcaption></figure><p>Der Spieler links vom Geber spielt aus. Danach gilt:</p><ul><li>Bediene die ausgespielte Farbe.</li><li>Du hast sie nicht? Dann trumpfe, außer dein Partner hat den Stich schon sicher.</li><li>Bei Trumpf gehst du über den höchsten gespielten Trumpf, wenn du kannst.</li><li>Die höchste Karte gewinnt den Stich, und wer ihn macht, spielt zum nächsten aus.</li></ul><p class="tip">💡 Den Wert jeder Karte findest du im Menü der Partie unter „Kartenwerte“.</p></div><div class="rule"><h4>Die Runde zählen</h4><p>Eine Runde ist 162 Punkte wert, letzter Stich inklusive (er bringt 10). Kontrakt erfüllt: Das spielende Team bekommt seinen Kontrakt plus seine Punkte, die Verteidigung ihre eigenen. Kontrakt gefallen: Die Verteidigung bekommt 160 plus den Kontrakt. Denk an Kontra (×2) und Re (×4).</p></div><div class="rule"><h4>Die Meldungen</h4><p>Beim ersten Stich meldest du die Kombinationen auf deiner Hand:</p><ul><li>Terz (drei Karten in Folge): 20</li><li>Fünfziger (vier in Folge): 50</li><li>Hunderter (fünf in Folge): 100</li><li>Vierling: 100, 150 bei Neunen, 200 bei Buben</li></ul><p class="tip">💡 Die Meldungen des spielenden Teams zählen für seinen Kontrakt.</p></div><div class="rule"><h4>Die Générale</h4><p>Ein Kontrakt über 500 Punkte: Ein einziger Spieler des Teams muss alle Stiche machen.</p></div><div class="rule"><h4>Belote, Rebelote und Capot</h4><figure><img src="../../../img/rules/6ecdabbf2ac.webp" alt="Belote und Rebelote: +20" loading="lazy"><figcaption>Belote und Rebelote: +20</figcaption></figure><p>Du hast König und Dame in Trumpf? Sag „Belote“, wenn du die erste spielst, und „Rebelote“ bei der zweiten: Dein Team bekommt 20 Punkte. Ein Team, das alle Stiche macht, schafft einen Capot und bekommt 250 Punkte statt 162.</p></div>
+    <h2>Häufige Fragen</h2>
+    <div><details><summary>Belote: Welche App zählt die Punkte?</summary><p>Scoroo, kostenlos für Android und iPhone. Kontrakte, Belote-Rebelote, Capot, letzter Stich. Coinche mit Ansagen, ohne Trumpf und alles Trumpf, Générale.</p></details><details><summary>Belote: Wie viele Spieler und wie lange dauert es?</summary><p>4 Spieler, 30 bis 45 Min., ab 10 Jahren. Material: Ein Skatblatt (32 Karten).</p></details><details><summary>Kostet das Punktezählen etwas?</summary><p>Nein. Punktezählen ist kostenlos und ohne Konto, mit höchstens einer Werbung alle 20 Minuten zwischen zwei Partien.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../punktezaehler-smartwatch/">Punktezähler auf der Uhr</a><a href="../../turnier-organisieren/">Turnier organisieren</a><a href="../../punktestand-auf-dem-tv/">Punktestand auf dem Fernseher</a><a href="../../eigenes-punkteblatt/">Eigenes Punkteblatt</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../../privacy.html" data-i18n="privacy">Datenschutz</a>

@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_es.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Contador de puntos para cartas, dardos y tu reloj">
+<meta property="og:image:alt" content="Contador de puntos para juegos de cartas, mesa y dardos · Scoroo">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/es/"},{"@type":"ListItem","position":2,"name":"Juegos","item":"https://scoroo.app/es/#jeux"},{"@type":"ListItem","position":3,"name":"Barbu","item":"https://scoroo.app/es/juegos/barbu/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/es/juegos/barbu/","url":"https://scoroo.app/es/juegos/barbu/","name":"Barbu: reglas y cómo contar los puntos","description":"Barbu: reglas y puntuación explicadas de forma sencilla. Un contrato por ronda, y ojo con el rey de corazones. Cuenta los puntos gratis con Scoroo.","inLanguage":"es","primaryImageOfPage":"https://scoroo.app/img/games/es_barbu.webp","about":{"@type":"Game","name":"Barbu"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"Barbu: ¿qué app cuenta los puntos?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, gratis en Android y iPhone. Bazas, corazones, damas, última baza, rey de corazones, ensalada, dominó: di qué se ha llevado cada uno y Scoroo calcula. Contratos y valores ajustables, con dobles opcionales."}},{"@type":"Question","name":"Barbu: ¿cuántos jugadores y cuánto dura?","acceptedAnswer":{"@type":"Answer","text":"3 a 8 jugadores, 45 a 90 min, desde 10 años. Material: Una baraja de 32 cartas (52 a partir de 5 jugadores)."}},{"@type":"Question","name":"¿Hay que pagar para contar una partida?","acceptedAnswer":{"@type":"Answer","text":"No. Contar los puntos es gratis y sin cuenta, con como mucho un anuncio cada 20 minutos, entre dos partidas."}}]}]}</script>
 <link rel="icon" href="../../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>Las reglas</h2>
     <h3 class="variant">Barbu clásico</h3><div class="facts"><span><span class="ms">group</span>3 a 8 jugadores</span><span><span class="ms">schedule</span>45 a 90 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Medio</span><span><span class="ms">cake</span>Desde 10 años</span><p><span class="ms">inventory_2</span>Una baraja de 32 cartas (52 a partir de 5 jugadores)</p></div><div class="rule"><h4>Lo esencial</h4><figure><img src="../../../img/rules/4000993d33.webp" alt="Lo esencial" loading="lazy"></figure><p>El Barbu, «el barbudo», es el rey de corazones: la carta que nadie quiere. De 3 a 8 jugadores se juegan bazas, pero cada ronda tiene su contrato, casi siempre algo que evitar. Al final gana el total más alto.</p></div><div class="rule"><h4>Anunciar un contrato</h4><p>Un jugador mira sus cartas y elige el contrato de la ronda; la vez siguiente le toca al de su izquierda. Cada uno debe anunciar todos los contratos una vez: no dejes los más difíciles para el final.</p><p class="tip">💡 En Scoroo, «Contratos» recuerda cuánto vale cada uno y cuáles quedan por anunciar.</p></div><div class="rule"><h4>Jugar las bazas</h4><p>Sale quien anuncia. Hay que asistir al palo; si no se puede, se descarta lo que se quiera. La carta más alta del palo de salida gana la baza, y su dueño sale en la siguiente. No hay triunfo, salvo en el contrato del mismo nombre.</p><ul><li>Se reparten las mismas cartas a cada uno; las más bajas que sobran se apartan.</li><li>En los contratos Corazones y Barbu, a menudo no se puede salir de corazón mientras quede otra cosa en la mano. Acordadlo antes.</li><li>No poder asistir es una suerte: es el momento de darle a otro una dama o el Barbu.</li></ul></div><div class="rule"><h4>Los contratos</h4><figure><img src="../../../img/rules/b2cec77f37f.webp" alt="Los contratos" loading="lazy"></figure><p class="tip">💡 Llevárselo todo tiene premio: quien se queda con todas las bazas, todos los corazones o todas las damas del contrato gana 40 puntos en vez de perderlos.</p></div><div class="rule"><h4>El Dominó</h4><figure><img src="../../../img/rules/08319ee7b07.webp" alt="Se sigue la línea por los dos lados o se abre otra" loading="lazy"><figcaption>Se sigue la línea por los dos lados o se abre otra</figcaption></figure><p>Aquí no hay bazas: las cartas se ponen en la mesa, como en el dominó. Quien anuncia elige el valor inicial y pone una carta, por ejemplo la jota. Después, cada uno pone una carta junto a otra de su palo, hacia arriba o hacia abajo, o abre otro palo con el valor inicial. ¿No puedes jugar? Pasas. Solo cuenta el orden en que cada uno se queda sin cartas.</p></div><div class="rule"><h4>La Ensalada</h4><p>Todas las penalizaciones en una sola ronda: la dama de corazones cuesta como dama y como corazón. Mejor anunciarla con cartas muy bajas.</p></div><h3 class="variant">Barbu de club</h3><div class="facts"><span><span class="ms">group</span>4 jugadores</span><span><span class="ms">schedule</span>60 a 120 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b class="on"></b></i>Difícil</span><span><span class="ms">cake</span>Desde 12 años</span><p><span class="ms">inventory_2</span>Una baraja de 52 cartas</p></div><div class="rule"><h4>Lo esencial</h4><figure><img src="../../../img/rules/4000993d33.webp" alt="Lo esencial" loading="lazy"></figure><p>El Barbu, «el barbudo», es el rey de corazones: la carta que nadie quiere. Con 4 jugadores y 52 cartas se juegan bazas como en el whist, pero cada ronda tiene su contrato, casi siempre algo que evitar. Al final gana el total más alto.</p></div><div class="rule"><h4>Anunciar un contrato</h4><p>Un jugador mira sus cartas y elige el contrato de la ronda; la vez siguiente le toca al de su izquierda. Cada uno debe anunciar todos los contratos una vez: no dejes los más difíciles para el final.</p><p class="tip">💡 En Scoroo, «Contratos» recuerda cuánto vale cada uno y cuáles quedan por anunciar.</p></div><div class="rule"><h4>Jugar las bazas</h4><p>Sale quien anuncia. Hay que asistir al palo; si no se puede, se descarta lo que se quiera. La carta más alta del palo de salida gana la baza, y su dueño sale en la siguiente. No hay triunfo, salvo en el contrato del mismo nombre.</p><ul><li>Se reparten las mismas cartas a cada uno; las más bajas que sobran se apartan.</li><li>En los contratos Corazones y Barbu, a menudo no se puede salir de corazón mientras quede otra cosa en la mano. Acordadlo antes.</li><li>No poder asistir es una suerte: es el momento de darle a otro una dama o el Barbu.</li></ul></div><div class="rule"><h4>Los contratos</h4><figure><img src="../../../img/rules/13a604f428d.webp" alt="Los contratos" loading="lazy"></figure></div><div class="rule"><h4>El Dominó</h4><figure><img src="../../../img/rules/08319ee7b07.webp" alt="Se sigue la línea por los dos lados o se abre otra" loading="lazy"><figcaption>Se sigue la línea por los dos lados o se abre otra</figcaption></figure><p>Aquí no hay bazas: las cartas se ponen en la mesa, como en el dominó. Quien anuncia elige el valor inicial y pone una carta, por ejemplo la jota. Después, cada uno pone una carta junto a otra de su palo, hacia arriba o hacia abajo, o abre otro palo con el valor inicial. ¿No puedes jugar? Pasas. Solo cuenta el orden en que cada uno se queda sin cartas.</p></div><div class="rule"><h4>Los contras</h4><p>Antes de la primera carta, cada uno puede contrar a uno o varios jugadores: apuesta a que lo hará mejor. Al final de la ronda, la diferencia entre sus dos puntuaciones se suma al mejor y se resta al otro. Si el contrado recontra, la diferencia cuenta el doble.</p><ul><li>En los contratos en los que se ganan puntos, solo se contra a quien anuncia.</li><li>Ejemplo: Léa ha contrado a Tom. Léa hace −6 y Tom −20: la diferencia es 14. Léa acaba con +8 y Tom con −34.</li></ul></div>
+    <h2>Preguntas frecuentes</h2>
+    <div><details><summary>Barbu: ¿qué app cuenta los puntos?</summary><p>Scoroo, gratis en Android y iPhone. Bazas, corazones, damas, última baza, rey de corazones, ensalada, dominó: di qué se ha llevado cada uno y Scoroo calcula. Contratos y valores ajustables, con dobles opcionales.</p></details><details><summary>Barbu: ¿cuántos jugadores y cuánto dura?</summary><p>3 a 8 jugadores, 45 a 90 min, desde 10 años. Material: Una baraja de 32 cartas (52 a partir de 5 jugadores).</p></details><details><summary>¿Hay que pagar para contar una partida?</summary><p>No. Contar los puntos es gratis y sin cuenta, con como mucho un anuncio cada 20 minutos, entre dos partidas.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../marcador-en-el-reloj/">Marcador en el reloj</a><a href="../../organizar-un-torneo/">Organizar un torneo</a><a href="../../marcador-en-la-tele/">Marcador en la tele</a><a href="../../crear-hoja-de-puntuacion/">Crear una hoja de puntuación</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../../privacy.html" data-i18n="privacy">Política de privacidad</a>

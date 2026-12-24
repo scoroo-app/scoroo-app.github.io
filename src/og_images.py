@@ -1,7 +1,6 @@
 # Images d'aperçu des liens du site (WhatsApp, LinkedIn, Facebook, X…), 1200 × 630, une par langue :
-# l'image 1920 × 1280 de l'App Store (store/visuels_v2/appstore_1920x1280_<langue>.png du dépôt de l'appli, voisin
-# de celui-ci : ../Scoroo), logo, nom et accroche au milieu, pictogrammes des jeux autour, réduite
-# puis recadrée au centre.
+# le bandeau 3840 × 1646 de l'App Store (store/visuels_v4/appstore_3840x1646_<langue>.png du dépôt de l'appli, voisin
+# de celui-ci : ../Scoroo), logo, nom et accroche à gauche, télé et appareils à droite.
 #
 #   python src/og_images.py   →   img/og_<langue>.jpg (moins de 300 Ko : WhatsApp ignore les images plus lourdes)
 from pathlib import Path
@@ -9,13 +8,13 @@ from pathlib import Path
 from PIL import Image
 
 SITE = Path(__file__).resolve().parent.parent
-STORE = SITE.parent / 'Scoroo' / 'store' / 'visuels_v2'
+STORE = SITE.parent / 'Scoroo' / 'store' / 'visuels_v4'
 
 for lang in ['fr', 'en', 'es', 'de', 'it']:
-    src = Image.open(STORE / f'appstore_1920x1280_{lang}.png').convert('RGB')
-    w = 1200
-    h = round(src.height * w / src.width)
-    img = src.resize((w, h), Image.LANCZOS)
-    top = (h - 630) // 2
-    img.crop((0, top, w, top + 630)).save(SITE / 'img' / f'og_{lang}.jpg', quality=86, optimize=True)
+    src = Image.open(STORE / f'appstore_3840x1646_{lang}.png').convert('RGB')
+    # Bandeau large : ramené à 630 de haut, puis recadré autour du texte et des appareils.
+    w = round(src.width * 630 / src.height)
+    img = src.resize((w, 630), Image.LANCZOS)
+    left = round(w * 0.525) - 600
+    img.crop((left, 0, left + 1200, 630)).save(SITE / 'img' / f'og_{lang}.jpg', quality=86, optimize=True)
     print(lang, 'ok')

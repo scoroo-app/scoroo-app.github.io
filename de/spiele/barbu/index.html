@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_de.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Punktezähler-App für Kartenspiele, Darts und Smartwatch">
+<meta property="og:image:alt" content="Punktezähler-App für Kartenspiele, Brettspiele und Darts · Scoroo">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/de/"},{"@type":"ListItem","position":2,"name":"Spiele","item":"https://scoroo.app/de/#jeux"},{"@type":"ListItem","position":3,"name":"Barbu","item":"https://scoroo.app/de/spiele/barbu/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/de/spiele/barbu/","url":"https://scoroo.app/de/spiele/barbu/","name":"Barbu: Regeln und Punktezählung","description":"Barbu: Regeln und Punktezählung einfach erklärt. Jede Runde ein Kontrakt, und Vorsicht vor dem Herzkönig. Punkte kostenlos zählen mit Scoroo.","inLanguage":"de","primaryImageOfPage":"https://scoroo.app/img/games/de_barbu.webp","about":{"@type":"Game","name":"Barbu"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Barbu: Welche App zählt die Punkte?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, kostenlos für Android und iPhone. Stiche, Herzen, Damen, letzter Stich, Herzkönig, Salat, Domino: Gib an, wer was genommen hat, Scoroo rechnet. Kontrakte und Werte einstellbar, Kontra auf Wunsch."}},{"@type":"Question","name":"Barbu: Wie viele Spieler und wie lange dauert es?","acceptedAnswer":{"@type":"Answer","text":"3 bis 8 Spieler, 45 bis 90 Min., ab 10 Jahren. Material: Ein Blatt mit 32 Karten (52 ab 5 Spielern)."}},{"@type":"Question","name":"Kostet das Punktezählen etwas?","acceptedAnswer":{"@type":"Answer","text":"Nein. Punktezählen ist kostenlos und ohne Konto, mit höchstens einer Werbung alle 20 Minuten zwischen zwei Partien."}}]}]}</script>
 <link rel="icon" href="../../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>Die Regeln</h2>
     <h3 class="variant">Klassischer Barbu</h3><div class="facts"><span><span class="ms">group</span>3 bis 8 Spieler</span><span><span class="ms">schedule</span>45 bis 90 Min.</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Mittel</span><span><span class="ms">cake</span>Ab 10 Jahren</span><p><span class="ms">inventory_2</span>Ein Blatt mit 32 Karten (52 ab 5 Spielern)</p></div><div class="rule"><h4>Das Wichtigste</h4><figure><img src="../../../img/rules/0fb19d0c1e8.webp" alt="Das Wichtigste" loading="lazy"></figure><p>Der Barbu, „der Bärtige“, ist der Herzkönig: die Karte, die niemand will. Zu 3 bis 8 spielt ihr Stiche, aber jede Runde hat ihren Kontrakt, meist etwas, das man vermeiden soll. Am Ende gewinnt die höchste Summe.</p></div><div class="rule"><h4>Einen Kontrakt ansagen</h4><p>Ein Spieler sieht sich seine Karten an und wählt den Kontrakt der Runde; beim nächsten Mal ist der linke Nachbar dran. Jeder muss jeden Kontrakt einmal ansagen: Heb dir die schwersten nicht bis zum Schluss auf.</p><p class="tip">💡 In Scoroo zeigt „Kontrakte“, was jeder wert ist und welche noch offen sind.</p></div><div class="rule"><h4>Stiche spielen</h4><p>Wer ansagt, spielt aus. Farbe muss bedient werden; wer nicht kann, wirft ab, was er will. Die höchste Karte der ausgespielten Farbe gewinnt den Stich, und ihr Besitzer spielt als Nächster aus. Kein Trumpf, außer im gleichnamigen Kontrakt.</p><ul><li>Alle bekommen gleich viele Karten; die niedrigsten überzähligen kommen weg.</li><li>Bei den Kontrakten Herzen und Barbu darf man oft kein Herz ausspielen, solange man noch etwas anderes hat. Sprecht euch vorher ab.</li><li>Nicht bedienen zu können ist ein Glück: Jetzt kannst du den anderen eine Dame oder den Barbu geben.</li></ul></div><div class="rule"><h4>Die Kontrakte</h4><figure><img src="../../../img/rules/d14f85331a.webp" alt="Die Kontrakte" loading="lazy"></figure><p class="tip">💡 Alles zu nehmen lohnt sich: Wer in einem Kontrakt alle Stiche, alle Herzen oder alle Damen nimmt, gewinnt 40 Punkte, statt welche zu verlieren.</p></div><div class="rule"><h4>Das Domino</h4><figure><img src="../../../img/rules/29d6ec96855.webp" alt="Die Reihe an beiden Enden verlängern oder eine neue eröffnen" loading="lazy"><figcaption>Die Reihe an beiden Enden verlängern oder eine neue eröffnen</figcaption></figure><p>Hier gibt es keine Stiche: Die Karten werden wie beim Domino auf den Tisch gelegt. Wer ansagt, wählt den Startwert und legt eine solche Karte, zum Beispiel einen Buben. Danach legt jeder eine Karte an eine andere ihrer Farbe an, nach oben oder unten, oder eröffnet eine neue Farbe mit dem Startwert. Geht nichts? Dann passt du. Es zählt nur, in welcher Reihenfolge ihr eure Karten loswerdet.</p></div><div class="rule"><h4>Der Salat</h4><p>Alle Strafen in einer einzigen Runde: Die Herzdame kostet als Dame und als Herz. Sag ihn am besten mit sehr niedrigen Karten an.</p></div><h3 class="variant">Club-Barbu</h3><div class="facts"><span><span class="ms">group</span>4 Spieler</span><span><span class="ms">schedule</span>60 bis 120 Min.</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b class="on"></b></i>Schwer</span><span><span class="ms">cake</span>Ab 12 Jahren</span><p><span class="ms">inventory_2</span>Ein Blatt mit 52 Karten</p></div><div class="rule"><h4>Das Wichtigste</h4><figure><img src="../../../img/rules/0fb19d0c1e8.webp" alt="Das Wichtigste" loading="lazy"></figure><p>Der Barbu, „der Bärtige“, ist der Herzkönig: die Karte, die niemand will. Zu viert und mit 52 Karten spielt ihr Stiche wie beim Whist, aber jede Runde hat ihren Kontrakt, meist etwas, das man vermeiden soll. Am Ende gewinnt die höchste Summe.</p></div><div class="rule"><h4>Einen Kontrakt ansagen</h4><p>Ein Spieler sieht sich seine Karten an und wählt den Kontrakt der Runde; beim nächsten Mal ist der linke Nachbar dran. Jeder muss jeden Kontrakt einmal ansagen: Heb dir die schwersten nicht bis zum Schluss auf.</p><p class="tip">💡 In Scoroo zeigt „Kontrakte“, was jeder wert ist und welche noch offen sind.</p></div><div class="rule"><h4>Stiche spielen</h4><p>Wer ansagt, spielt aus. Farbe muss bedient werden; wer nicht kann, wirft ab, was er will. Die höchste Karte der ausgespielten Farbe gewinnt den Stich, und ihr Besitzer spielt als Nächster aus. Kein Trumpf, außer im gleichnamigen Kontrakt.</p><ul><li>Alle bekommen gleich viele Karten; die niedrigsten überzähligen kommen weg.</li><li>Bei den Kontrakten Herzen und Barbu darf man oft kein Herz ausspielen, solange man noch etwas anderes hat. Sprecht euch vorher ab.</li><li>Nicht bedienen zu können ist ein Glück: Jetzt kannst du den anderen eine Dame oder den Barbu geben.</li></ul></div><div class="rule"><h4>Die Kontrakte</h4><figure><img src="../../../img/rules/46787dee123.webp" alt="Die Kontrakte" loading="lazy"></figure></div><div class="rule"><h4>Das Domino</h4><figure><img src="../../../img/rules/29d6ec96855.webp" alt="Die Reihe an beiden Enden verlängern oder eine neue eröffnen" loading="lazy"><figcaption>Die Reihe an beiden Enden verlängern oder eine neue eröffnen</figcaption></figure><p>Hier gibt es keine Stiche: Die Karten werden wie beim Domino auf den Tisch gelegt. Wer ansagt, wählt den Startwert und legt eine solche Karte, zum Beispiel einen Buben. Danach legt jeder eine Karte an eine andere ihrer Farbe an, nach oben oder unten, oder eröffnet eine neue Farbe mit dem Startwert. Geht nichts? Dann passt du. Es zählt nur, in welcher Reihenfolge ihr eure Karten loswerdet.</p></div><div class="rule"><h4>Die Kontras</h4><p>Vor der ersten Karte darf jeder einem oder mehreren Spielern Kontra geben: Er wettet, dass er besser abschneidet. Am Ende der Runde bekommt der Bessere den Unterschied der beiden Ergebnisse dazu, dem anderen wird er abgezogen. Antwortet der andere mit Rekontra, zählt der Unterschied doppelt.</p><ul><li>Bei Kontrakten, die Punkte bringen, darf man nur dem Ansager Kontra geben.</li><li>Beispiel: Léa hat Tom Kontra gegeben. Léa macht −6, Tom −20: Der Unterschied ist 14. Léa kommt auf +8, Tom auf −34.</li></ul></div>
+    <h2>Häufige Fragen</h2>
+    <div><details><summary>Barbu: Welche App zählt die Punkte?</summary><p>Scoroo, kostenlos für Android und iPhone. Stiche, Herzen, Damen, letzter Stich, Herzkönig, Salat, Domino: Gib an, wer was genommen hat, Scoroo rechnet. Kontrakte und Werte einstellbar, Kontra auf Wunsch.</p></details><details><summary>Barbu: Wie viele Spieler und wie lange dauert es?</summary><p>3 bis 8 Spieler, 45 bis 90 Min., ab 10 Jahren. Material: Ein Blatt mit 32 Karten (52 ab 5 Spielern).</p></details><details><summary>Kostet das Punktezählen etwas?</summary><p>Nein. Punktezählen ist kostenlos und ohne Konto, mit höchstens einer Werbung alle 20 Minuten zwischen zwei Partien.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../punktezaehler-smartwatch/">Punktezähler auf der Uhr</a><a href="../../turnier-organisieren/">Turnier organisieren</a><a href="../../punktestand-auf-dem-tv/">Punktestand auf dem Fernseher</a><a href="../../eigenes-punkteblatt/">Eigenes Punkteblatt</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../../privacy.html" data-i18n="privacy">Datenschutz</a>

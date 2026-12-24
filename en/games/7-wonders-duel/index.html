@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Score keeper app for card games, darts and your watch">
+<meta property="og:image:alt" content="Score keeper app for card games, board games and darts · Scoroo">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="es_ES">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/en/"},{"@type":"ListItem","position":2,"name":"Games","item":"https://scoroo.app/en/#jeux"},{"@type":"ListItem","position":3,"name":"7 Wonders Duel","item":"https://scoroo.app/en/games/7-wonders-duel/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/en/games/7-wonders-duel/","url":"https://scoroo.app/en/games/7-wonders-duel/","name":"7 Wonders Duel: rules and how to keep score","description":"7 Wonders Duel rules and scoring, explained simply. For two, with Pantheon and Agora. Keep score for free with Scoroo.","inLanguage":"en","primaryImageOfPage":"https://scoroo.app/img/games/en_wondersDuel.webp","about":{"@type":"Game","name":"7 Wonders Duel"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"7 Wonders Duel: which app keeps score?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, free on Android and iPhone. Pantheon and Agora, immediate military, science and political victories."}},{"@type":"Question","name":"7 Wonders Duel: how many players and how long does it take?","acceptedAnswer":{"@type":"Answer","text":"2 players, 30 min, ages 10+. Equipment: The 7 Wonders Duel game."}},{"@type":"Question","name":"Do I have to pay to keep score?","acceptedAnswer":{"@type":"Answer","text":"No. Keeping score is free and needs no account, with at most one ad every 20 minutes, between games."}}]}]}</script>
 <link rel="icon" href="../../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>The rules</h2>
     <div class="facts"><span><span class="ms">group</span>2 players</span><span><span class="ms">schedule</span>30 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Medium</span><span><span class="ms">cake</span>Ages 10+</span><p><span class="ms">inventory_2</span>The 7 Wonders Duel game</p></div><div class="rule"><h3>The basics</h3><p>For two. Three ways to win: crush your opponent militarily, collect six different science symbols, or have the most points at the end of the third age.</p></div><div class="rule"><h3>One age</h3><p>The age’s cards are laid out in a pyramid, some face down. On your turn, take a free card (one with nothing on top of it): build it, discard it for coins, or use it to build one of your wonders.</p></div><div class="rule"><h3>Age I</h3><figure><img src="../../../img/rules/b9335194f5.webp" alt="Cards are taken from the bottom first." loading="lazy"><figcaption>Cards are taken from the bottom first.</figcaption></figure><p>20 cards in a pyramid, from 2 cards at the top to 6 at the bottom. The rows of 2, 4 and 6 cards are face up, the others face down. A face-down card is turned over as soon as nothing covers it. With Pantheon, same pyramid. With Agora (or both expansions), from 3 cards at the top to 7 at the bottom. Age I stars: when a starred card is revealed, take the top two cards of the god deck matching the token’s colour, keep one and place it anywhere you like on the board.</p></div><div class="rule"><h3>Age II</h3><figure><img src="../../../img/rules/eb39092bc3b.webp" alt="Age II" loading="lazy"></figure><p>20 cards in an upside-down pyramid: 6 cards at the top, 2 at the bottom. Same face-up and face-down rows as in Age I. With Agora (or both expansions): 7 cards at the top, 3 at the bottom. Age II stars: they are discounts for paying for the gods.</p></div><div class="rule"><h3>Age III</h3><figure><img src="../../../img/rules/d88fc23f437.webp" alt="Age III" loading="lazy"></figure><p>20 cards: 17 Age III cards and 3 random guilds, shuffled together. Rows of 2, 3, 4, 2, 4, 3 and 2 cards; the two middle cards are spread apart, one on each side. With Agora (or both expansions): rows of 2, 3, 4, 5, 4, 3 and 2 cards.</p></div><div class="rule"><h3>Coins and resources</h3><p>Discarding a card earns 2 coins, plus 1 per yellow card you have. A resource you’re missing can be bought from the bank: 2 coins, plus 1 for each one your opponent produces.</p></div><div class="rule"><h3>War</h3><p>Each shield pushes the Conflict pawn towards your opponent’s capital. If it gets there, that’s military supremacy: instant victory. Otherwise, its position scores 0, 2, 5 or 10 points at the end.</p></div><div class="rule"><h3>Science</h3><p>Two matching symbols give you a Progress token. Six different symbols: scientific supremacy, instant victory.</p></div><div class="rule"><h3>The wonders</h3><p>Each player picks 4, but only 7 will be built: as soon as the seventh is done, the last one left is removed.</p></div><div class="rule"><h3>Scoring</h3><p>Civilian buildings, science, commercial, guilds, wonders, Progress tokens, treasury (1 point per 3 coins) and military, plus the expansions. In a tie, the most civilian (blue) points wins.</p><p class="tip">💡 An instant victory? The lightning button at the top of the sheet records it and ends the game.</p></div><div class="rule"><h3>Pantheon</h3><p>Gods from five mythologies are invoked in the Pantheon for their powers. Their points, and those of the Grand Temples in Age III, go on the Gods row.</p></div><div class="rule"><h3>Agora</h3><p>Place your senators in the chambers of the Senate. Chambers you control at the end score points, along with decrees and conspiracies: Senate row. Control every chamber and that’s political supremacy: instant victory.</p></div>
+    <h2>Frequently asked questions</h2>
+    <div><details><summary>7 Wonders Duel: which app keeps score?</summary><p>Scoroo, free on Android and iPhone. Pantheon and Agora, immediate military, science and political victories.</p></details><details><summary>7 Wonders Duel: how many players and how long does it take?</summary><p>2 players, 30 min, ages 10+. Equipment: The 7 Wonders Duel game.</p></details><details><summary>Do I have to pay to keep score?</summary><p>No. Keeping score is free and needs no account, with at most one ad every 20 minutes, between games.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../watch-score-keeper/">Score keeper on your watch</a><a href="../../tournament-organizer/">Tournament organizer</a><a href="../../tv-scoreboard/">TV scoreboard</a><a href="../../custom-score-sheet/">Custom score sheet</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../../privacy.html" data-i18n="privacy">Privacy policy</a>

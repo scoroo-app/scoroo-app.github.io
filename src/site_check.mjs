@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { TOPICS, TOPIC_TEXTS } from './topics.mjs';
 
 const SITE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -23,6 +24,8 @@ const wantedGames = args.games === undefined ? ['tarot'] : args.games === '' ? [
 function pagesOf(lang) {
   const home = lang === 'fr' ? '' : lang + '/';
   const out = [['home', path.join(SITE, home, 'index.html')]];
+  // Pages thématiques (src/topics.mjs).
+  for (const k of Object.keys(TOPICS)) out.push([k, path.join(SITE, home, TOPIC_TEXTS[lang][k].slug, 'index.html')]);
   const frDir = path.join(SITE, 'jeux');
   const frGames = fs.existsSync(frDir) ? fs.readdirSync(frDir).sort() : [];
   const dir = path.join(SITE, home, GAMES_DIR[lang]);

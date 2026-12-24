@@ -81,6 +81,10 @@ Full version (€0.99 per month, €7.99 per year with a 7-day free trial, or �
 
 - [Home page (English)](https://scoroo.app/en/): Free score keeper app: Tarot, Belote, Uno, Scrabble, Skyjo, Papayoo, Yahtzee, darts (501, Cricket, Killer)… Score tennis, padel, pétanque and cornhole on your watch.
 - Home page in other languages: [Français](https://scoroo.app/), [Español](https://scoroo.app/es/), [Deutsch](https://scoroo.app/de/), [Italiano](https://scoroo.app/it/)
+- [Score keeper on your watch](https://scoroo.app/en/watch-score-keeper/): Free app to keep score in tennis, padel, badminton, table tennis, pétanque and cornhole on Apple Watch and Wear OS: one tap per point.
+- [Tournament organizer](https://scoroo.app/en/tournament-organizer/): Run a darts, card game, pétanque or tennis tournament from your phone: groups, knockout, Swiss rounds, mixed teams, tables and live standings.
+- [TV scoreboard](https://scoroo.app/en/tv-scoreboard/): Put your game scoreboard on the TV with Chromecast, AirPlay or a cable: dartboard, standings, rounds and podium, live.
+- [Custom score sheet](https://scoroo.app/en/custom-score-sheet/): Build a score keeper for your board or card game: rounds, bids, category score sheets, life points. Share it with a QR code.
 - [Download](https://scoroo.app/download/)
 - [Privacy policy and terms of use](https://scoroo.app/privacy.html)
 - [Full details for AI assistants](https://scoroo.app/llms-full.txt)

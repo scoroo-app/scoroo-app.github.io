@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_es.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Contador de puntos para cartas, dardos y tu reloj">
+<meta property="og:image:alt" content="Contador de puntos para juegos de cartas, mesa y dardos · Scoroo">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/es/"},{"@type":"ListItem","position":2,"name":"Juegos","item":"https://scoroo.app/es/#jeux"},{"@type":"ListItem","position":3,"name":"El Rey de los Enanos","item":"https://scoroo.app/es/juegos/el-rey-de-los-enanos/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/es/juegos/el-rey-de-los-enanos/","url":"https://scoroo.app/es/juegos/el-rey-de-los-enanos/","name":"El Rey de los Enanos: reglas y cómo contar los puntos","description":"El Rey de los Enanos: reglas y puntuación explicadas de forma sencilla. 7 manos, una nueva misión cada vez. Cuenta los puntos gratis con Scoroo.","inLanguage":"es","primaryImageOfPage":"https://scoroo.app/img/games/es_dwarfKing.webp","about":{"@type":"Game","name":"El Rey de los Enanos"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"El Rey de los Enanos: ¿qué app cuenta los puntos?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, gratis en Android y iPhone. Las coronas ganadas o perdidas en cada una de las 7 manos. Gana quien tenga más coronas."}},{"@type":"Question","name":"El Rey de los Enanos: ¿cuántos jugadores y cuánto dura?","acceptedAnswer":{"@type":"Answer","text":"3 a 5 jugadores, 30 a 40 min, desde 10 años. Material: El juego El Rey de los Enanos (cartas y losetas de Misión)."}},{"@type":"Question","name":"¿Hay que pagar para contar una partida?","acceptedAnswer":{"@type":"Answer","text":"No. Contar los puntos es gratis y sin cuenta, con como mucho un anuncio cada 20 minutos, entre dos partidas."}}]}]}</script>
 <link rel="icon" href="../../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>Las reglas</h2>
     <div class="facts"><span><span class="ms">group</span>3 a 5 jugadores</span><span><span class="ms">schedule</span>30 a 40 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Medio</span><span><span class="ms">cake</span>Desde 10 años</span><p><span class="ms">inventory_2</span>El juego El Rey de los Enanos (cartas y losetas de Misión)</p></div><div class="rule"><h3>Lo esencial</h3><p>De 3 a 5 jugadores, en 7 manos. Un juego de bazas en el que el objetivo cambia en cada mano: una misión dice qué da coronas y qué las quita. Tras la 7.ª mano, quien tenga más coronas se convierte en el Rey de los Enanos.</p></div><div class="rule"><h3>Una misión por mano</h3><p>Al principio de cada mano se gira una loseta de Misión. Indica cómo ganar coronas en esa mano, por ejemplo:</p><ul><li>+2 coronas por cada una de las cuatro últimas bazas;</li><li>+1 corona por caballero recogido, −1 por enano;</li><li>+2 coronas por baza en tu racha más larga de bazas ganadas seguidas.</li></ul></div><div class="rule"><h3>Las bazas</h3><p>Sigue el palo pedido si puedes; la carta más alta de ese palo gana la baza, salvo que una carta especial diga lo contrario. Lee bien las cartas especiales: cambian una baza o toda la mano.</p><p class="tip">💡 El propio juego indica quién reparte y quién empieza: Scoroo solo cuenta las coronas.</p></div><div class="rule"><h3>Puntuar</h3><p>Al final de la mano, cada uno cuenta sus coronas según la misión, a veces en negativo, y las anota en Scoroo. Los totales se suman mano tras mano.</p></div>
+    <h2>Preguntas frecuentes</h2>
+    <div><details><summary>El Rey de los Enanos: ¿qué app cuenta los puntos?</summary><p>Scoroo, gratis en Android y iPhone. Las coronas ganadas o perdidas en cada una de las 7 manos. Gana quien tenga más coronas.</p></details><details><summary>El Rey de los Enanos: ¿cuántos jugadores y cuánto dura?</summary><p>3 a 5 jugadores, 30 a 40 min, desde 10 años. Material: El juego El Rey de los Enanos (cartas y losetas de Misión).</p></details><details><summary>¿Hay que pagar para contar una partida?</summary><p>No. Contar los puntos es gratis y sin cuenta, con como mucho un anuncio cada 20 minutos, entre dos partidas.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../marcador-en-el-reloj/">Marcador en el reloj</a><a href="../../organizar-un-torneo/">Organizar un torneo</a><a href="../../marcador-en-la-tele/">Marcador en la tele</a><a href="../../crear-hoja-de-puntuacion/">Crear una hoja de puntuación</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../../privacy.html" data-i18n="privacy">Política de privacidad</a>

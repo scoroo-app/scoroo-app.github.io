@@ -12,6 +12,50 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/compteur-de-points-montre/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/compteur-de-points-montre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/watch-score-keeper/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-el-reloj/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktezaehler-smartwatch/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/segnapunti-orologio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/watch-score-keeper/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/organiser-un-tournoi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/organiser-un-tournoi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tournament-organizer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/organizar-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/turnier-organisieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/organizzare-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tournament-organizer/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/tableau-des-scores-tv/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/tableau-des-scores-tv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tv-scoreboard/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-la-tele/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktestand-auf-dem-tv/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/tabellone-in-tv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tv-scoreboard/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/creer-une-feuille-de-score/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/creer-une-feuille-de-score/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/custom-score-sheet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/crear-hoja-de-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/eigenes-punkteblatt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/creare-un-foglio-punti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/custom-score-sheet/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/jeux/belote/</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
@@ -307,6 +351,50 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/watch-score-keeper/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/compteur-de-points-montre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/watch-score-keeper/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-el-reloj/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktezaehler-smartwatch/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/segnapunti-orologio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/watch-score-keeper/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/tournament-organizer/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/organiser-un-tournoi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tournament-organizer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/organizar-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/turnier-organisieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/organizzare-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tournament-organizer/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/tv-scoreboard/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/tableau-des-scores-tv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tv-scoreboard/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-la-tele/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktestand-auf-dem-tv/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/tabellone-in-tv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tv-scoreboard/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/en/custom-score-sheet/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/creer-une-feuille-de-score/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/custom-score-sheet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/crear-hoja-de-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/eigenes-punkteblatt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/creare-un-foglio-punti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/custom-score-sheet/"/>
   </url>
   <url>
     <loc>https://scoroo.app/en/games/belote/</loc>
@@ -606,6 +694,50 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/es/marcador-en-el-reloj/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/compteur-de-points-montre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/watch-score-keeper/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-el-reloj/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktezaehler-smartwatch/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/segnapunti-orologio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/watch-score-keeper/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/organizar-un-torneo/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/organiser-un-tournoi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tournament-organizer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/organizar-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/turnier-organisieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/organizzare-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tournament-organizer/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/marcador-en-la-tele/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/tableau-des-scores-tv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tv-scoreboard/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-la-tele/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktestand-auf-dem-tv/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/tabellone-in-tv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tv-scoreboard/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/es/crear-hoja-de-puntuacion/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/creer-une-feuille-de-score/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/custom-score-sheet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/crear-hoja-de-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/eigenes-punkteblatt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/creare-un-foglio-punti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/custom-score-sheet/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/es/juegos/belote/</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
@@ -903,6 +1035,50 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/"/>
   </url>
   <url>
+    <loc>https://scoroo.app/de/punktezaehler-smartwatch/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/compteur-de-points-montre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/watch-score-keeper/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-el-reloj/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktezaehler-smartwatch/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/segnapunti-orologio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/watch-score-keeper/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/turnier-organisieren/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/organiser-un-tournoi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tournament-organizer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/organizar-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/turnier-organisieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/organizzare-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tournament-organizer/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/punktestand-auf-dem-tv/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/tableau-des-scores-tv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tv-scoreboard/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-la-tele/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktestand-auf-dem-tv/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/tabellone-in-tv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tv-scoreboard/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/de/eigenes-punkteblatt/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/creer-une-feuille-de-score/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/custom-score-sheet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/crear-hoja-de-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/eigenes-punkteblatt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/creare-un-foglio-punti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/custom-score-sheet/"/>
+  </url>
+  <url>
     <loc>https://scoroo.app/de/spiele/belote/</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
@@ -1198,6 +1374,50 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/segnapunti-orologio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/compteur-de-points-montre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/watch-score-keeper/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-el-reloj/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktezaehler-smartwatch/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/segnapunti-orologio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/watch-score-keeper/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/organizzare-un-torneo/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/organiser-un-tournoi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tournament-organizer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/organizar-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/turnier-organisieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/organizzare-un-torneo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tournament-organizer/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/tabellone-in-tv/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/tableau-des-scores-tv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/tv-scoreboard/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/marcador-en-la-tele/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/punktestand-auf-dem-tv/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/tabellone-in-tv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/tv-scoreboard/"/>
+  </url>
+  <url>
+    <loc>https://scoroo.app/it/creare-un-foglio-punti/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scoroo.app/creer-une-feuille-de-score/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scoroo.app/en/custom-score-sheet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scoroo.app/es/crear-hoja-de-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scoroo.app/de/eigenes-punkteblatt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scoroo.app/it/creare-un-foglio-punti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scoroo.app/en/custom-score-sheet/"/>
   </url>
   <url>
     <loc>https://scoroo.app/it/giochi/belote/</loc>

@@ -3,6 +3,8 @@ Allow: /
 # Page affichée par le Chromecast et sources du site, sans intérêt dans les résultats.
 Disallow: /tv/
 Disallow: /src/
+# Pictogrammes des jeux, affichés dans les pages.
+Allow: /tv/icons/
 
 # Assistants d'IA et moteurs de recherche, bienvenus (résumé du site pour eux : /llms.txt).
 User-agent: GPTBot
@@ -25,6 +27,8 @@ Allow: /
 # Page affichée par le Chromecast et sources du site, sans intérêt dans les résultats.
 Disallow: /tv/
 Disallow: /src/
+# Pictogrammes des jeux, affichés dans les pages.
+Allow: /tv/icons/
 
 User-agent: Google-adstxt
 Disallow:

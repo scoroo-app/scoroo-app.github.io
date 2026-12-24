@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_fr.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Compteur de points : tarot, belote, fléchettes, montre">
+<meta property="og:image:alt" content="Compteur de points : appli gratuite pour jeux de cartes, dés et fléchettes · Scoroo">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/"},{"@type":"ListItem","position":2,"name":"Les jeux","item":"https://scoroo.app/#jeux"},{"@type":"ListItem","position":3,"name":"Tarot","item":"https://scoroo.app/jeux/tarot/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/jeux/tarot/","url":"https://scoroo.app/jeux/tarot/","name":"Tarot : règles et comptage des points","description":"Tarot : règles et calcul des points expliqués simplement. De 3 à 5 joueurs, règles FFT. Comptez vos parties gratuitement avec Scoroo.","inLanguage":"fr","primaryImageOfPage":"https://scoroo.app/img/games/fr_tarot.webp","about":{"@type":"Game","name":"Tarot"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Tarot : quelle appli pour compter les points ?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, gratuite sur Android et iPhone. Petite, garde, garde sans, garde contre, bouts, petit au bout, poignées, chelem, misères. De 3 à 5 joueurs."}},{"@type":"Question","name":"Tarot : combien de joueurs et combien de temps ?","acceptedAnswer":{"@type":"Answer","text":"3 à 5 joueurs, 45 à 90 min, dès 12 ans. Matériel : Un jeu de tarot (78 cartes)."}},{"@type":"Question","name":"Faut-il payer pour compter une partie ?","acceptedAnswer":{"@type":"Answer","text":"Non. Compter les points est gratuit et sans compte, avec au plus une publicité toutes les 20 minutes, entre deux parties."}}]}]}</script>
 <link rel="icon" href="../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>Les règles</h2>
     <div class="facts"><span><span class="ms">group</span>3 à 5 joueurs</span><span><span class="ms">schedule</span>45 à 90 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b class="on"></b></i>Difficile</span><span><span class="ms">cake</span>Dès 12 ans</span><p><span class="ms">inventory_2</span>Un jeu de tarot (78 cartes)</p></div><div class="rule"><h3>L’essentiel</h3><p>De 3 à 5 joueurs. À chaque donne, un joueur prend et joue contre les autres : seul à 3 ou 4 joueurs, avec un partenaire secret à 5. Pour réussir, il doit ramasser assez de points, et ce seuil dépend du nombre de bouts dans ses plis.</p></div><div class="rule"><h3>Les cartes</h3><figure><img src="../../img/rules/514527fa5cb.webp" alt="Les trois bouts : le Petit, le 21 et l’Excuse" loading="lazy"><figcaption>Les trois bouts : le Petit, le 21 et l’Excuse</figcaption></figure><p>78 cartes : quatre couleurs de 14 cartes (roi, dame, cavalier, valet, puis du 10 au 1), 21 atouts et l’Excuse. Les trois bouts sont le Petit (l’atout 1), le 21 et l’Excuse.</p></div><div class="rule"><h3>La donne</h3><p>Le donneur distribue les cartes 3 par 3, et en met quelques-unes de côté au fil de la donne : c’est le chien. 6 cartes à 3 ou 4 joueurs, 3 cartes à 5.</p></div><div class="rule"><h3>Les enchères</h3><figure><img src="../../img/rules/2a835f8e118.webp" alt="Les enchères" loading="lazy"></figure><p>Chacun à son tour passe ou annonce un contrat plus fort que le précédent :</p><ul><li>Petite et Garde : le preneur prend le chien dans son jeu, puis écarte autant de cartes.</li><li>Garde sans : le chien reste caché, mais ses points vont au preneur.</li><li>Garde contre : le chien reste caché et ses points vont à la défense.</li></ul></div><div class="rule"><h3>Jouer les plis</h3><p>Fournissez la couleur demandée. Sinon, coupez avec un atout ; sinon, défaussez ce que vous voulez. À l’atout, il faut toujours monter si vous le pouvez. L’Excuse se joue quand vous voulez : elle ne remporte jamais le pli et reste dans votre camp, qui donne une petite carte en échange.</p></div><div class="rule"><h3>Le contrat est-il rempli ?</h3><figure><img src="../../img/rules/e23f377edaa.webp" alt="Le contrat est-il rempli ?" loading="lazy"></figure><p>On compte les points des plis du preneur : rois et bouts 4,5, dames 3,5, cavaliers 2,5, valets 1,5, toutes les autres cartes 0,5. Le jeu entier vaut 91 points.</p></div><div class="rule"><h3>Le score</h3><p>Chaque défenseur paie au preneur (ou reçoit de lui) 25 points plus l’écart, le tout multiplié par le contrat. Exemple : une Garde réussie de 6 points rapporte (25 + 6) × 2 = 62 points par défenseur.</p></div><div class="rule"><h3>Les primes</h3><ul><li>Petit au bout (le Petit dans le dernier pli) : 10 × le contrat, pour le camp qui le réussit.</li><li>Poignée (10, 13 ou 15 atouts montrés avant de jouer) : 20, 30 ou 40 points pour le camp qui gagne.</li><li>Chelem (tous les plis) : 400 s’il est annoncé, 200 sans l’annoncer, −200 s’il est annoncé et raté.</li><li>Misère de têtes (aucune figure) ou d’atout (aucun atout) : +10 pour celui qui l’annonce.</li></ul></div><div class="rule"><h3>À cinq joueurs</h3><p>Le preneur appelle un roi. Celui qui l’a devient son partenaire, sans rien dire : on ne le découvre que lorsque le roi tombe. Le preneur marque deux fois plus que son partenaire.</p></div>
+    <h2>Questions fréquentes</h2>
+    <div><details><summary>Tarot : quelle appli pour compter les points ?</summary><p>Scoroo, gratuite sur Android et iPhone. Petite, garde, garde sans, garde contre, bouts, petit au bout, poignées, chelem, misères. De 3 à 5 joueurs.</p></details><details><summary>Tarot : combien de joueurs et combien de temps ?</summary><p>3 à 5 joueurs, 45 à 90 min, dès 12 ans. Matériel : Un jeu de tarot (78 cartes).</p></details><details><summary>Faut-il payer pour compter une partie ?</summary><p>Non. Compter les points est gratuit et sans compte, avec au plus une publicité toutes les 20 minutes, entre deux parties.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../compteur-de-points-montre/">Compteur de points sur montre</a><a href="../../organiser-un-tournoi/">Organiser un tournoi</a><a href="../../tableau-des-scores-tv/">Tableau des scores sur la télé</a><a href="../../creer-une-feuille-de-score/">Créer une feuille de score</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../privacy.html" data-i18n="privacy">Politique de confidentialité</a>

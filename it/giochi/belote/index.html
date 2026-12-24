@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_it.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Segnapunti per giochi di carte, freccette e smartwatch">
+<meta property="og:image:alt" content="Segnapunti per giochi di carte, da tavolo e freccette · Scoroo">
 <meta property="og:locale" content="it_IT">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/it/"},{"@type":"ListItem","position":2,"name":"Giochi","item":"https://scoroo.app/it/#jeux"},{"@type":"ListItem","position":3,"name":"Belote","item":"https://scoroo.app/it/giochi/belote/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/it/giochi/belote/","url":"https://scoroo.app/it/giochi/belote/","name":"Belote: regole e come contare i punti","description":"Belote: regole e punteggio spiegati in modo semplice. Classica o coinche, a squadre. Conta i punti gratis con Scoroo.","inLanguage":"it","primaryImageOfPage":"https://scoroo.app/img/games/it_belote.webp","about":{"@type":"Game","name":"Belote"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Belote: quale app segna i punti?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, gratis su Android e iPhone. Contratti, belote-rebelote, cappotto, ultima presa. Coinche con dichiarazioni, senza atout e tutto atout, générale."}},{"@type":"Question","name":"Belote: quanti giocatori e quanto dura?","acceptedAnswer":{"@type":"Answer","text":"4 giocatori, 30-45 min, dai 10 anni. Materiale: Un mazzo da 32 carte."}},{"@type":"Question","name":"Bisogna pagare per segnare una partita?","acceptedAnswer":{"@type":"Answer","text":"No. Segnare i punti è gratis e senza account, con al massimo una pubblicità ogni 20 minuti, tra una partita e l’altra."}}]}]}</script>
 <link rel="icon" href="../../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>Le regole</h2>
     <h3 class="variant">Belote classica</h3><div class="facts"><span><span class="ms">group</span>4 giocatori</span><span><span class="ms">schedule</span>30-45 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Medio</span><span><span class="ms">cake</span>Dai 10 anni</span><p><span class="ms">inventory_2</span>Un mazzo da 32 carte</p></div><div class="rule"><h4>L’essenziale</h4><figure><img src="../../../img/rules/6e8c71e51a.webp" alt="I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua sinistra, poi si gira in senso orario." loading="lazy"><figcaption>I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua sinistra, poi si gira in senso orario.</figcaption></figure><p>Due squadre da due si sfidano in più mani. Vince la prima squadra che arriva a 1000 punti.</p></div><div class="rule"><h4>La distribuzione</h4><figure><img src="../../../img/rules/b7fb9ee9bf2.webp" alt="3 + 2 carte, poi la carta scoperta" loading="lazy"><figcaption>3 + 2 carte, poi la carta scoperta</figcaption></figure><p>Si gioca con 32 carte, dal 7 all’asso. Il mazziere dà 3 carte a testa, poi 2: tutti hanno 5 carte. Poi scopre la prima carta del mazzo, al centro del tavolo.</p></div><div class="rule"><h4>Chi prende?</h4><p>Partendo da sinistra del mazziere, ognuno può «prendere» la carta scoperta: il suo seme diventa l’atout. Se nessuno la vuole, si fa un altro giro, e stavolta si può scegliere un altro seme. Ancora nessuno? Si ridistribuisce.</p></div><div class="rule"><h4>Fine della distribuzione</h4><p>Chi prende raccoglie la carta scoperta e riceve 2 carte, gli altri ne ricevono 3. Ora tutti hanno 8 carte.</p></div><div class="rule"><h4>Giocare le prese</h4><figure><img src="../../../img/rules/e34e6522a3c.webp" alt="Ad atout, dalla più forte alla più debole: fante, 9, asso, 10, re, donna, 8, 7." loading="lazy"><figcaption>Ad atout, dalla più forte alla più debole: fante, 9, asso, 10, re, donna, 8, 7.</figcaption></figure><p>Apre il giocatore a sinistra del mazziere. Poi:</p><ul><li>Rispondi al seme richiesto.</li><li>Non ce l’hai? Taglia con un atout, a meno che il tuo compagno non stia già vincendo la presa.</li><li>Ad atout, sali sopra l’atout più alto in tavola, se puoi.</li><li>La carta più forte vince la presa, e chi l’ha giocata apre la successiva.</li></ul><p class="tip">💡 Il valore di ogni carta è nel menu della partita, «Valore delle carte».</p></div><div class="rule"><h4>Contare la mano</h4><p>Una mano vale 162 punti, dieci dell’ultima presa compresi (l’ultima presa vale 10). La squadra che ha preso deve fare più dell’altra, cioè almeno 82 punti. Riuscito: ognuno segna i suoi punti. Fallito: è «dentro», e la difesa segna tutti i 162.</p></div><div class="rule"><h4>Belote, rebelote e capot</h4><figure><img src="../../../img/rules/bf3bba9829b.webp" alt="Belote e rebelote: +20" loading="lazy"><figcaption>Belote e rebelote: +20</figcaption></figure><p>Hai il re e la donna di atout? Di’ «belote» quando cali il primo e «rebelote» con il secondo: la tua squadra guadagna 20 punti. Se una squadra fa tutte le prese, fa capot e segna 250 punti invece di 162.</p></div><h3 class="variant">Belote coinche</h3><div class="facts"><span><span class="ms">group</span>4 giocatori</span><span><span class="ms">schedule</span>45-60 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b class="on"></b></i>Difficile</span><span><span class="ms">cake</span>Dai 12 anni</span><p><span class="ms">inventory_2</span>Un mazzo da 32 carte</p></div><div class="rule"><h4>L’essenziale</h4><figure><img src="../../../img/rules/6e8c71e51a.webp" alt="I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua sinistra, poi si gira in senso orario." loading="lazy"><figcaption>I compagni stanno uno di fronte all’altro. Il mazziere (D) comincia dal giocatore alla sua sinistra, poi si gira in senso orario.</figcaption></figure><p>Due squadre da due. Prima di ogni mano, le squadre dichiarano un contratto: i punti che si impegnano a fare. Vince la prima squadra che arriva a 1000 punti.</p></div><div class="rule"><h4>La distribuzione</h4><figure><img src="../../../img/rules/9d17821e365.webp" alt="3 + 2 + 3 carte" loading="lazy"><figcaption>3 + 2 + 3 carte</figcaption></figure><p>Si gioca con 32 carte, dal 7 all’asso. Il mazziere distribuisce tutto il mazzo: 3 carte, poi 2, poi 3. Ognuno ha 8 carte, e non si scopre nessuna carta.</p></div><div class="rule"><h4>L’asta</h4><figure><img src="../../../img/rules/26dc067368d.webp" alt="La squadra che ha detto 110 a cuori deve fare almeno 110 punti." loading="lazy"><figcaption>La squadra che ha detto 110 a cuori deve fare almeno 110 punti.</figcaption></figure><p>Partendo da sinistra del mazziere, ognuno dichiara un contratto o passa. Un contratto è un numero di punti (80, 90… fino a 160, o capot) con un atout: un seme, senza atout o tutto atout. Ogni dichiarazione deve superare la precedente, e l’asta finisce dopo tre «passo».</p></div><div class="rule"><h4>Coinche e surcoinche</h4><p>Un avversario pensa che il contratto non passerà? Fa «coinche»: i punti della mano raddoppiano e l’asta si chiude. La squadra che ha preso può rispondere con una «surcoinche»: tutto vale 4 volte tanto.</p></div><div class="rule"><h4>Giocare le prese</h4><figure><img src="../../../img/rules/e34e6522a3c.webp" alt="Ad atout, dalla più forte alla più debole: fante, 9, asso, 10, re, donna, 8, 7." loading="lazy"><figcaption>Ad atout, dalla più forte alla più debole: fante, 9, asso, 10, re, donna, 8, 7.</figcaption></figure><p>Apre il giocatore a sinistra del mazziere. Poi:</p><ul><li>Rispondi al seme richiesto.</li><li>Non ce l’hai? Taglia con un atout, a meno che il tuo compagno non stia già vincendo la presa.</li><li>Ad atout, sali sopra l’atout più alto in tavola, se puoi.</li><li>La carta più forte vince la presa, e chi l’ha giocata apre la successiva.</li></ul><p class="tip">💡 Il valore di ogni carta è nel menu della partita, «Valore delle carte».</p></div><div class="rule"><h4>Contare la mano</h4><p>Una mano vale 162 punti, dieci dell’ultima presa compresi (l’ultima presa vale 10). Contratto riuscito: la squadra che ha preso segna il contratto più i suoi punti, la difesa segna i suoi. Contratto fallito: la difesa segna 160 più il contratto. Non dimenticare la coinche (×2) e la surcoinche (×4).</p></div><div class="rule"><h4>Le dichiarazioni</h4><p>Alla prima presa, dichiara le combinazioni che hai in mano:</p><ul><li>Tris (tre carte in fila): 20</li><li>Cinquanta (quattro in fila): 50</li><li>Cento (cinque in fila): 100</li><li>Poker: 100, 150 per i 9, 200 per i fanti</li></ul><p class="tip">💡 Le dichiarazioni della squadra che ha preso contano per raggiungere il contratto.</p></div><div class="rule"><h4>La générale</h4><p>Un contratto da 500 punti: un solo giocatore della squadra deve vincere tutte le prese.</p></div><div class="rule"><h4>Belote, rebelote e capot</h4><figure><img src="../../../img/rules/bf3bba9829b.webp" alt="Belote e rebelote: +20" loading="lazy"><figcaption>Belote e rebelote: +20</figcaption></figure><p>Hai il re e la donna di atout? Di’ «belote» quando cali il primo e «rebelote» con il secondo: la tua squadra guadagna 20 punti. Se una squadra fa tutte le prese, fa capot e segna 250 punti invece di 162.</p></div>
+    <h2>Domande frequenti</h2>
+    <div><details><summary>Belote: quale app segna i punti?</summary><p>Scoroo, gratis su Android e iPhone. Contratti, belote-rebelote, cappotto, ultima presa. Coinche con dichiarazioni, senza atout e tutto atout, générale.</p></details><details><summary>Belote: quanti giocatori e quanto dura?</summary><p>4 giocatori, 30-45 min, dai 10 anni. Materiale: Un mazzo da 32 carte.</p></details><details><summary>Bisogna pagare per segnare una partita?</summary><p>No. Segnare i punti è gratis e senza account, con al massimo una pubblicità ogni 20 minuti, tra una partita e l’altra.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../segnapunti-orologio/">Segnapunti sull’orologio</a><a href="../../organizzare-un-torneo/">Organizzare un torneo</a><a href="../../tabellone-in-tv/">Tabellone in TV</a><a href="../../creare-un-foglio-punti/">Creare un foglio punti</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../../privacy.html" data-i18n="privacy">Informativa sulla privacy</a>

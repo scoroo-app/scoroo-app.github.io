@@ -17,6 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { TOPICS, TOPIC_TEXTS, GAME_FAQ, DARTS_FREE } from './topics.mjs';
 
 const SITE_URL = 'https://scoroo.app';
 const SRC = path.dirname(fileURLToPath(import.meta.url));
@@ -26,8 +27,8 @@ const RULES = JSON.parse(fs.readFileSync(path.join(SRC, 'rules.json'), 'utf8'));
 
 // Données de la page (constantes entre « // <data> » et « // </data> » du modèle).
 const dataSrc = TEMPLATE.match(/\/\/ <data>[^\n]*\n([\s\S]*?)\/\/ <\/data>/)[1];
-const { PLAY, APPLE, LANGS, GAMES, FAMILIES, I18N, APPLE_LOGO, PLAY_LOGO, gameCard } = new Function(
-  `${dataSrc}\nreturn { PLAY, APPLE, LANGS, GAMES, FAMILIES, I18N, APPLE_LOGO, PLAY_LOGO, gameCard };`,
+const { PLAY, APPLE, LANGS, GAMES, FAMILIES, I18N, APPLE_LOGO, PLAY_LOGO, gameCard, offersHtml } = new Function(
+  `${dataSrc}\nreturn { PLAY, APPLE, LANGS, GAMES, FAMILIES, I18N, APPLE_LOGO, PLAY_LOGO, gameCard, offersHtml };`,
 )();
 
 const LOCALES = { fr: 'fr_FR', en: 'en_US', es: 'es_ES', de: 'de_DE', it: 'it_IT' };
@@ -127,6 +128,7 @@ const ld = (data) => `<script type="application/ld+json">${JSON.stringify(data).
 const homePath = (lang) => (lang === 'fr' ? '' : `${lang}/`);
 const gamePages = GAMES.filter((g) => g.page && RULES.fr[g.page]);
 const gamePath = (lang, id) => `${homePath(lang)}${GAMES_DIR[lang]}/${slug(RULES[lang][id].label)}/`;
+const topicPath = (lang, k) => `${homePath(lang)}${TOPIC_TEXTS[lang][k].slug}/`;
 const baseOf = (p) => '../'.repeat(p.split('/').length - 1);
 /** Lien relatif d'une page à une autre (adresses de dossiers, '' = la racine). */
 function rel(from, to) {
@@ -212,7 +214,7 @@ function homeLd(lang) {
         description: t.description,
         url: abs(homePath(lang)),
         image: abs('img/logo.png'),
-        screenshot: ['1_accueil', '2_tarot', '4_flechettes'].map((s) => abs(`img/${lang}_${s}.webp`)),
+        screenshot: ['v2_vitrine', 'v2_flechettes', 'v2_skullking', 'v2_tv', 'v2_montre'].map((s) => abs(`img/${lang}_${s}.webp`)),
         operatingSystem: 'Android, iOS, iPadOS, Wear OS, watchOS',
         applicationCategory: 'UtilitiesApplication',
         applicationSubCategory: 'Score keeper',
@@ -220,11 +222,11 @@ function homeLd(lang) {
         featureList,
         offers: [
           { '@type': 'Offer', name: t.freeTitle, price: '0', priceCurrency: 'EUR' },
-          ...[[MONTH_PRICE, 'P1M'], [YEAR_PRICE, 'P1Y']].map(([price, billingDuration]) => ({
-            '@type': 'Offer', name: t.fullTitle, price, priceCurrency: 'EUR',
+          ...[[MONTH_PRICE, 'P1M', 0], [YEAR_PRICE, 'P1Y', 1]].map(([price, billingDuration, i]) => ({
+            '@type': 'Offer', name: `${t.fullTitle} (${t.offers[i][0]})`, price, priceCurrency: 'EUR',
             priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'EUR', billingDuration },
           })),
-          { '@type': 'Offer', name: t.fullTitle, description: t.fullPlans.split(' · ')[1].replace(/^\S+ /, ''), price: LIFE_PRICE, priceCurrency: 'EUR' },
+          { '@type': 'Offer', name: `${t.fullTitle} (${t.offers[2][0]})`, price: LIFE_PRICE, priceCurrency: 'EUR' },
         ],
         installUrl: [PLAY, APPLE],
         downloadUrl: DOWNLOAD,
@@ -234,6 +236,17 @@ function homeLd(lang) {
       },
       { '@type': 'WebSite', '@id': `${SITE_URL}/#site`, name: 'Scoroo', url: `${SITE_URL}/`, inLanguage: lang, publisher: { '@id': `${SITE_URL}/#org` } },
       {
+        '@type': 'VideoObject',
+        name: `Scoroo · ${t.heroTitle.replace(/<[^>]+>/g, ' ').replace(/ +/g, ' ').trim()}`,
+        description: t.heroLead,
+        thumbnailUrl: abs(`video/scoroo_${lang}.webp`),
+        contentUrl: abs(`video/scoroo_${lang}.mp4`),
+        uploadDate: '2026-12-24T09:00:00+01:00',
+        duration: 'PT30S',
+        inLanguage: lang,
+        publisher: { '@id': `${SITE_URL}/#org` },
+      },
+      {
         '@type': 'FAQPage',
         inLanguage: lang,
         mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
@@ -241,6 +254,19 @@ function homeLd(lang) {
     ],
   });
 }
+
+/** Liens vers les pages thématiques : « En savoir plus » d'une section, et liste du pied de page. */
+function topicLinks(html, lang, current) {
+  const tt = TOPIC_TEXTS[lang];
+  const link = (k) => rel(current, topicPath(lang, k));
+  return html
+    .replace(/<!--TOPIC:(\w+)-->/g, (_, k) => `<a class="topic" href="${link(k)}">${esc(tt[k].name)}<span class="ms">arrow_forward</span></a>`)
+    .replace('<!--TOPICS-->', Object.keys(TOPICS).map((k) => `<a href="${link(k)}">${esc(tt[k].name)}</a>`).join(''));
+}
+
+/** Questions et réponses visibles, et leurs données structurées. */
+const faqHtml = (faq) => faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+const faqLd = (faq, lang) => ({ '@type': 'FAQPage', inLanguage: lang, mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 
 /** Remplit la page d'accueil comme le fait render() dans le navigateur (même HTML). */
 function fillHome(html, lang, base) {
@@ -261,6 +287,8 @@ function fillHome(html, lang, base) {
   fillTag('data-tiles', (k) => t.tiles[k].map(([icon, title, text]) =>
     `<div class="tile"><span class="ms">${icon}</span><h3>${esc(title)}</h3><p>${esc(text)}</p></div>`).join(''));
   fillTag('data-list', (k) => t.list[k].map((x) => `<li><span class="ms">check_circle</span><span>${esc(x)}</span></li>`).join(''));
+  fillTag('data-offers', () => offersHtml(t));
+  html = topicLinks(html, lang, homePath(lang));
   fillTag('data-faq', () => t.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join(''));
   const meta = metaOf(lang);
   html = html.replace('<div class="games" id="games"></div>', '<div class="games" id="games">' +
@@ -273,8 +301,7 @@ function fillHome(html, lang, base) {
     `<img src="${base}img/${lang}_${shot}.webp" data-shot="${shot}"${rest} alt="${esc(S[lang].shot)}"`);
   html = html.replace(/<img data-gshot="([^"]+)"([^>]*?) alt=""/g, (m, page, rest) =>
     `<img src="${base}img/games/${lang}_${page}.webp" data-gshot="${page}"${rest} alt="${esc(S[lang].shot)} : ${esc(RULES[lang][page]?.label || '')}"`);
-  const vlang = lang === 'fr' ? 'fr' : 'en';
-  html = html.replace('<video data-video', `<video data-video poster="${base}video/scoroo_${vlang}.webp" src="${base}video/scoroo_${vlang}.mp4"`);
+  html = html.replace('<video data-video', `<video data-video poster="${base}video/scoroo_${lang}.webp" src="${base}video/scoroo_${lang}.mp4"`);
   html = html.replace(`<option value="${lang}">`, `<option value="${lang}" selected>`);
   html = html.replace('const PAGES = /*PAGES*/{};', `const PAGES = ${JSON.stringify(pages)};`);
   html = html.replace('const META = /*META*/{};', `const META = ${JSON.stringify(meta)};`);
@@ -394,6 +421,23 @@ function buildGame(lang, g) {
   const others = gamePages.filter((o) => o.page !== g.page).map((o) =>
     `<a href="${rel(current, gamePath(lang, o.page))}" style="--c:${o.c}"><img src="${base}tv/icons/${o.page}.png" alt="" width="30" height="30" loading="lazy">${esc(RULES[lang][o.page].label)}</a>`).join('');
   const options = LANGS.map((l) => `<option value="${l}" data-href="${rel(current, gamePath(l, g.page))}"${l === lang ? ' selected' : ''}>${LANG_NAMES[l]}</option>`).join('');
+  const faq = !f0 ? [] : GAME_FAQ[lang].map(([q, a], i) => {
+    const vars = { game: label, how: card[1], players: f0.players, duration: f0.duration, age: f0.age.charAt(0).toLowerCase() + f0.age.slice(1), equipment: f0.equipment };
+    return [fmt(q, vars), i === 2 && g.page === 'darts' ? DARTS_FREE[lang] : fmt(a, vars)];
+  });
+  const pageLd = ld({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage', '@id': abs(current), url: abs(current), name: h1, description, inLanguage: lang,
+        primaryImageOfPage: abs(`img/games/${lang}_${g.page}.webp`),
+        about: { '@type': 'Game', name: label },
+        mentions: { '@type': 'MobileApplication', '@id': `${SITE_URL}/#app`, name: 'Scoroo', operatingSystem: 'Android, iOS', applicationCategory: 'UtilitiesApplication', installUrl: [PLAY, APPLE], offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } },
+        isPartOf: { '@id': `${SITE_URL}/#site` },
+      },
+      ...(faq.length ? [faqLd(faq, lang)] : []),
+    ],
+  });
   const crumbs = ld({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -403,7 +447,7 @@ function buildGame(lang, g) {
       { '@type': 'ListItem', position: 3, name: label, item: abs(current) },
     ],
   });
-  const footer = FOOTER.replaceAll('__BASE__', base)
+  const footer = topicLinks(FOOTER, lang, current).replaceAll('__BASE__', base)
     .replace(/(<(\w+)\b[^>]*?\sdata-i18n="([^"]*)"[^>]*>)<\/\2>/g, (m, open, tag, k) => open + esc(t[k]) + `</${tag}>`);
   return `<!doctype html>
 <html lang="${lang}">
@@ -413,6 +457,7 @@ function buildGame(lang, g) {
 <!-- Fichier généré par node src/build_site.mjs (règles : src/rules.json) : ne pas modifier. -->
 ${headHtml({ lang, title: `${h1} · Scoroo`, description, pathOf: (l) => gamePath(l, g.page), current, type: 'article' })}
 ${crumbs}
+${pageLd}
 <link rel="icon" href="${base}img/logo.png">
 ${FONTS}<style>${STYLE}${GAME_STYLE}</style>
 </head>
@@ -456,6 +501,7 @@ ${FONTS}<style>${STYLE}${GAME_STYLE}</style>
     </div>
     <h2>${esc(s.rules)}</h2>
     ${sections}
+    ${faq.length ? `<h2>${esc(TOPIC_TEXTS[lang].faq)}</h2>\n    <div>${faqHtml(faq)}</div>` : ''}
   </div>
 </section>
 <section style="padding-top: 0">
@@ -491,6 +537,116 @@ ${footer}
 `;
 }
 
+/** Page d'un sujet (montre, tournois, télé, création d'un jeu) : questions que les gens posent vraiment. */
+function buildTopic(lang, k) {
+  const t = I18N[lang];
+  const tt = TOPIC_TEXTS[lang];
+  const x = tt[k];
+  const topic = TOPICS[k];
+  const current = topicPath(lang, k);
+  const base = baseOf(current);
+  const home = rel(current, homePath(lang));
+  const options = LANGS.map((l) => `<option value="${l}" data-href="${rel(current, topicPath(l, k))}"${l === lang ? ' selected' : ''}>${LANG_NAMES[l]}</option>`).join('');
+  const shot = `${base}img/${lang}_${topic.img}.webp`;
+  const points = (t.points[topic.points] || t[topic.points + 'Points']).map(([icon, title, text]) =>
+    `<li><span class="ms">${icon}</span><div><b>${esc(title)}</b><span>${esc(text)}</span></div></li>`).join('');
+  const footer = topicLinks(FOOTER, lang, current).replaceAll('__BASE__', base)
+    .replace(/(<(\w+)\b[^>]*?\sdata-i18n="([^"]*)"[^>]*>)<\/\2>/g, (m, open, tag, key) => open + esc(t[key]) + `</${tag}>`);
+  const games = gamePages.map((o) =>
+    `<a href="${rel(current, gamePath(lang, o.page))}" style="--c:${o.c}"><img src="${base}tv/icons/${o.page}.png" alt="" width="30" height="30" loading="lazy">${esc(RULES[lang][o.page].label)}</a>`).join('');
+  const data = ld({
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'WebPage', '@id': abs(current), url: abs(current), name: x.h1, description: x.description, inLanguage: lang,
+        primaryImageOfPage: abs(`img/${lang}_${topic.img}.webp`), isPartOf: { '@id': `${SITE_URL}/#site` },
+        about: { '@type': 'MobileApplication', '@id': `${SITE_URL}/#app`, name: 'Scoroo', operatingSystem: 'Android, iOS, iPadOS, Wear OS, watchOS', applicationCategory: 'UtilitiesApplication', installUrl: [PLAY, APPLE], offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } } },
+      { '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Scoroo', item: abs(homePath(lang)) },
+        { '@type': 'ListItem', position: 2, name: x.name, item: abs(current) }] },
+      faqLd(x.faq, lang),
+    ],
+  });
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Fichier généré par node src/build_site.mjs (textes : src/topics.mjs) : ne pas modifier. -->
+${headHtml({ lang, title: x.title, description: x.description, pathOf: (l) => topicPath(l, k), current, type: 'article' })}
+${data}
+<link rel="icon" href="${base}img/logo.png">
+${FONTS}<style>${STYLE}${GAME_STYLE}
+  .tphone { width: 270px; border-radius: 26px; overflow: hidden; box-shadow: 0 40px 70px -30px rgba(0,0,0,.6); }
+  .tphone img, .twide img { display: block; width: 100%; height: auto; }
+  .twide { width: 520px; max-width: 100%; border-radius: 16px; overflow: hidden; border: 9px solid #050608; }
+  @media (max-width: 860px) { .tphone, .twide { margin: 8px auto 0; } }
+</style>
+</head>
+<body style="--c:${topic.color}">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="${home}"><img src="${base}img/logo.png" alt="Scoroo"><span>Scoroo</span></a>
+    <nav class="nav">
+      <a href="${home}#jeux">${esc(t.navGames)}</a>
+      ${Object.keys(TOPICS).filter((o) => o !== k).map((o) => `<a href="${rel(current, topicPath(lang, o))}">${esc({ watch: t.navWatch, cups: t.navCups, tv: t.navTv, create: t.navCreate }[o])}</a>`).join('\n      ')}
+      <a href="${home}#prix">${esc(t.navPrice)}</a>
+    </nav>
+    <select class="lang" id="lang" aria-label="Language">${options}</select>
+  </div>
+</header>
+<main>
+<section class="ghero">
+  <div class="wrap" style="display: block; padding-bottom: 20px"><nav class="crumbs" aria-label="breadcrumb"><a href="${home}">Scoroo</a><span>›</span><span>${esc(x.name)}</span></nav></div>
+  <div class="wrap">
+    <div>
+    <h1>${esc(x.h1)}</h1>
+    <p class="lead">${esc(x.lead)}</p>
+    <div class="stores" data-stores>${storesHtml(t)}</div>
+    </div>
+    <div class="${topic.wide ? 'twide' : 'tphone'}"><img src="${shot}" alt="${esc(S[lang].shot)} : ${esc(x.name)}"></div>
+  </div>
+</section>
+<section style="padding-top: 56px">
+  <div class="wrap article">
+    <h2 style="margin-top: 0">${esc(tt.features)}</h2>
+    <ul class="points">${points}</ul>
+    ${k === 'watch' ? `<p class="watchcompat">${esc(t.watchCompat)}</p>` : ''}
+    <h2>${esc(tt.faq)}</h2>
+    <div>${faqHtml(x.faq).replaceAll('<details>', '<details open>')}</div>
+  </div>
+</section>
+<section style="padding-top: 0">
+  <div class="wrap">
+    <h2 style="font-size: clamp(24px, 3.4vw, 32px)">${esc(t.gamesTitle)}</h2>
+    <div class="others">${games}</div>
+  </div>
+</section>
+</main>
+${footer}
+<script>
+  const select = document.getElementById('lang');
+  select.addEventListener('change', () => {
+    try { localStorage.setItem('scoroo-lang', select.value); } catch (e) {}
+    location.href = select.selectedOptions[0].dataset.href;
+  });
+</script>
+</body>
+</html>
+`;
+}
+
+// Date de dernière modification : celle du sitemap précédent tant que la page n'a pas changé.
+const today = new Date().toISOString().slice(0, 10);
+const oldMap = fs.existsSync(path.join(OUT, 'sitemap.xml')) ? fs.readFileSync(path.join(OUT, 'sitemap.xml'), 'utf8') : '';
+const oldDates = Object.fromEntries([...oldMap.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)].map((m) => [m[1], m[2]]));
+const oldPages = {};
+for (const loc of Object.keys(oldDates)) {
+  const p = loc.slice(SITE_URL.length + 1);
+  const file = path.join(OUT, p, p === '' || p.endsWith('/') ? 'index.html' : '');
+  if (fs.existsSync(file)) oldPages[p] = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+}
+const modified = (p, html) => (oldPages[p] !== undefined && (html === undefined || oldPages[p] === html.replace(/\r\n/g, '\n')) && oldDates[abs(p)]) || today;
+
 function write(rel, content) {
   const file = path.join(OUT, rel, rel.endsWith('.xml') || rel.endsWith('.txt') ? '' : 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -503,14 +659,20 @@ for (const lang of LANGS) {
   if (fs.existsSync(dir)) fs.rmSync(dir, { recursive: true });
 }
 
-const today = new Date().toISOString().slice(0, 10);
 const urls = [];
 for (const lang of LANGS) {
-  write(homePath(lang), buildHome(lang));
-  urls.push({ loc: homePath(lang), alts: homePath, priority: lang === 'fr' ? '1.0' : '0.9' });
+  const homeHtml = buildHome(lang);
+  write(homePath(lang), homeHtml);
+  urls.push({ loc: homePath(lang), html: homeHtml, alts: homePath, priority: lang === 'fr' ? '1.0' : '0.9' });
+  for (const k of Object.keys(TOPICS)) {
+    const html = buildTopic(lang, k);
+    write(topicPath(lang, k), html);
+    urls.push({ loc: topicPath(lang, k), html, alts: (l) => topicPath(l, k), priority: '0.8' });
+  }
   for (const g of gamePages) {
-    write(gamePath(lang, g.page), buildGame(lang, g));
-    urls.push({ loc: gamePath(lang, g.page), alts: (l) => gamePath(l, g.page), priority: '0.7' });
+    const html = buildGame(lang, g);
+    write(gamePath(lang, g.page), html);
+    urls.push({ loc: gamePath(lang, g.page), html, alts: (l) => gamePath(l, g.page), priority: '0.7' });
   }
 }
 // Anciennes adresses de pages de jeux (nom changé) : page qui renvoie vers la nouvelle.
@@ -527,7 +689,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.map((u) => `  <url>
     <loc>${abs(u.loc)}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${modified(u.loc, u.html)}</lastmod>
     <priority>${u.priority}</priority>
 ${u.alts ? [...LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${abs(u.alts(l))}"/>`),
     `    <xhtml:link rel="alternate" hreflang="x-default" href="${abs(u.alts('en'))}"/>`].join('\n') + '\n' : ''}  </url>`).join('\n')}
@@ -539,7 +701,7 @@ fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap);
 // mêmes exclusions.
 const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'anthropic-ai',
   'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended', 'Bingbot', 'Googlebot', 'CCBot', 'meta-externalagent'];
-const RULES_TXT = 'Allow: /\n# Page affichée par le Chromecast et sources du site, sans intérêt dans les résultats.\nDisallow: /tv/\nDisallow: /src/\n';
+const RULES_TXT = 'Allow: /\n# Page affichée par le Chromecast et sources du site, sans intérêt dans les résultats.\nDisallow: /tv/\nDisallow: /src/\n# Pictogrammes des jeux, affichés dans les pages.\nAllow: /tv/icons/\n';
 fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *
 ${RULES_TXT}
 # Assistants d'IA et moteurs de recherche, bienvenus (résumé du site pour eux : /llms.txt).
@@ -618,6 +780,7 @@ const pagesMd = `## Pages
 
 - [Home page (English)](${abs(homePath('en'))}): ${en.description}
 - Home page in other languages: ${LANGS.filter((l) => l !== 'en').map((l) => `[${LANG_NAMES[l]}](${abs(homePath(l))})`).join(', ')}
+${Object.keys(TOPICS).map((k) => `- [${TOPIC_TEXTS.en[k].name}](${abs(topicPath('en', k))}): ${TOPIC_TEXTS.en[k].description}`).join('\n')}
 - [Download](${DOWNLOAD})
 - [Privacy policy and terms of use](${abs('privacy.html')})
 - [Full details for AI assistants](${abs('llms-full.txt')})
@@ -649,7 +812,7 @@ ${faqMd}
 
 ## Résumé en français
 
-${fr.description} ${fr.heroLead} Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque, cornhole). Gratuit ; version complète ${I18N.fr.priceFull} ${I18N.fr.fullOnce}, ${I18N.fr.fullPlans.replace(' · ', ', ')}. Site : ${abs('')}, téléchargement : ${DOWNLOAD}.
+${fr.description} ${fr.heroLead} Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque, cornhole). Gratuit ; version complète à 0,99 € par mois, 7,99 € par an avec 7 jours d’essai gratuit, ou 19,99 € une seule fois, à vie. Site : ${abs('')}, téléchargement : ${DOWNLOAD}.
 
 Jeux : ${GAMES.map((g) => fr.g[g.id][0]).join(', ')}.
 `);

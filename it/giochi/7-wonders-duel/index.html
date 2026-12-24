@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://scoroo.app/img/og_it.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Scoroo · Segnapunti per giochi di carte, freccette e smartwatch">
+<meta property="og:image:alt" content="Segnapunti per giochi di carte, da tavolo e freccette · Scoroo">
 <meta property="og:locale" content="it_IT">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -30,6 +30,7 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scoroo","item":"https://scoroo.app/it/"},{"@type":"ListItem","position":2,"name":"Giochi","item":"https://scoroo.app/it/#jeux"},{"@type":"ListItem","position":3,"name":"7 Wonders Duel","item":"https://scoroo.app/it/giochi/7-wonders-duel/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scoroo.app/it/giochi/7-wonders-duel/","url":"https://scoroo.app/it/giochi/7-wonders-duel/","name":"7 Wonders Duel: regole e come contare i punti","description":"7 Wonders Duel: regole e punteggio spiegati in modo semplice. In due, con Pantheon e Agora. Conta i punti gratis con Scoroo.","inLanguage":"it","primaryImageOfPage":"https://scoroo.app/img/games/it_wondersDuel.webp","about":{"@type":"Game","name":"7 Wonders Duel"},"mentions":{"@type":"MobileApplication","@id":"https://scoroo.app/#app","name":"Scoroo","operatingSystem":"Android, iOS","applicationCategory":"UtilitiesApplication","installUrl":["https://play.google.com/store/apps/details?id=com.scoroo.app","https://apps.apple.com/app/id6826124200"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"isPartOf":{"@id":"https://scoroo.app/#site"}},{"@type":"FAQPage","inLanguage":"it","mainEntity":[{"@type":"Question","name":"7 Wonders Duel: quale app segna i punti?","acceptedAnswer":{"@type":"Answer","text":"Scoroo, gratis su Android e iPhone. Pantheon e Agora, vittorie militare, scientifica e politica immediate."}},{"@type":"Question","name":"7 Wonders Duel: quanti giocatori e quanto dura?","acceptedAnswer":{"@type":"Answer","text":"2 giocatori, 30 min, dai 10 anni. Materiale: Il gioco 7 Wonders Duel."}},{"@type":"Question","name":"Bisogna pagare per segnare una partita?","acceptedAnswer":{"@type":"Answer","text":"No. Segnare i punti è gratis e senza account, con al massimo una pubblicità ogni 20 minuti, tra una partita e l’altra."}}]}]}</script>
 <link rel="icon" href="../../../img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
@@ -198,19 +199,34 @@
   @media (max-width: 860px) { .grid3 { grid-template-columns: 1fr; } }
 
   /* Gratuit / version complète */
-  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .plans { display: grid; grid-template-columns: 1fr 1.75fr; gap: 18px; margin-top: 30px; }
+  /* Les trois formules de la version complète, l'annuelle mise en avant. */
+  .offers { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 12px; align-items: center; margin: 30px 0 18px; position: relative; z-index: 1; }
+  .offer { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 14px 18px; border-radius: 20px; text-align: center;
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); }
+  .offer b { font-size: 16px; }
+  .offer strong { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+  .offer span { font-weight: 600; font-size: 15px; }
+  .offer small { font-size: 13.5px; opacity: .85; margin-top: 6px; }
+  .offer.best { background: #fff; color: var(--ink); border: 3px solid var(--gold); padding: 30px 14px 26px; }
+  .offer.best strong { font-size: 40px; }
+  .offer i { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font-style: normal; font-weight: 800; font-size: 13.5px;
+    background: var(--gold); color: #1a1a1a; border-radius: 999px; padding: 5px 13px; white-space: nowrap; }
+  .plan.full ul { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  @media (max-width: 620px) { .offers { grid-template-columns: 1fr; gap: 20px; } .plan.full ul { grid-template-columns: 1fr; } }
   .plan { border-radius: 26px; padding: 28px; border: 1px solid var(--line); background: var(--card); }
   .plan.full { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; border: 0; }
   .plan h3 { font-size: 24px; }
   .plan .price { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 8px 0 4px; }
-  .plan .plans-more { margin: 0 0 10px; font-weight: 600; }
   .plan .price small { font-size: 16px; font-weight: 600; opacity: .75; }
   .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
   .plan li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; }
   .plan li .ms { font-size: 20px; color: var(--teal); }
   .plan.full li .ms { color: var(--gold); }
   .plan.full .muted { color: rgba(255,255,255,.75); }
-  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; } }
+  .topic { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-weight: 700; color: inherit; }
+  .topic .ms { font-size: 20px; }
 
   .plan.full { position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,58,110,.7); }
   .plan.full::after { content: ''; position: absolute; width: 320px; height: 320px; right: -120px; top: -140px; border-radius: 50%;
@@ -238,12 +254,13 @@
 
   /* En images : captures qui défilent de côté. */
   .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 34px 20px 30px; margin: 0 auto; max-width: 1400px; scrollbar-width: thin; }
-  .gallery img { flex: 0 0 210px; width: 210px; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
+  .gallery img, .shot .phone img { height: auto; }
+  .gallery img { flex: 0 0 210px; width: 210px; align-self: flex-start; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 30px 50px -30px rgba(11,58,110,.55); transition: transform .2s; }
   .gallery img:nth-child(even) { margin-top: 26px; }
   .gallery img:hover { transform: translateY(-6px); }
   @media (max-width: 760px) { .gallery img { flex-basis: 62vw; width: 62vw; } .gallery img:nth-child(even) { margin-top: 0; } }
   /* Assez large : les six écrans tiennent sur une ligne, centrés. */
-  @media (min-width: 1400px) { .gallery { justify-content: center; } }
+  @media (min-width: 1400px) { .gallery { justify-content: safe center; } }
 
   .points.two { grid-template-columns: 1fr 1fr; gap: 18px 36px; }
   @media (max-width: 760px) { .points.two { grid-template-columns: 1fr; } }
@@ -403,6 +420,8 @@
     </div>
     <h2>Le regole</h2>
     <div class="facts"><span><span class="ms">group</span>2 giocatori</span><span><span class="ms">schedule</span>30 min</span><span><i class="lvl"><b class="on"></b><b class="on"></b><b></b></i>Medio</span><span><span class="ms">cake</span>Dai 10 anni</span><p><span class="ms">inventory_2</span>Il gioco 7 Wonders Duel</p></div><div class="rule"><h3>L’essenziale</h3><p>In due. Tre modi di vincere: schiacciare l’avversario militarmente, riunire sei simboli scientifici diversi, o avere più punti alla fine della terza era.</p></div><div class="rule"><h3>Un’era</h3><p>Le carte dell’era si dispongono a piramide, alcune coperte. Al tuo turno, prendi una carta libera (non coperta da niente): costruiscila, scartala per avere monete, o usala per costruire una delle tue meraviglie.</p></div><div class="rule"><h3>Era I</h3><figure><img src="../../../img/rules/575307635cb.webp" alt="Si prendono prima le carte in basso." loading="lazy"><figcaption>Si prendono prima le carte in basso.</figcaption></figure><p>20 carte a piramide, da 2 carte in alto a 6 in basso. Le file da 2, 4 e 6 carte sono scoperte, le altre coperte. Una carta coperta si gira appena niente la copre più. Con Pantheon, la stessa piramide. Con Agora (o entrambe le espansioni), da 3 carte in alto a 7 in basso. Stelle dell’era I: quando una carta con la stella viene scoperta, prendete le prime due carte del mazzo degli dèi del colore del segnalino, tenetene una e piazzatela dove volete sul tabellone.</p></div><div class="rule"><h3>Era II</h3><figure><img src="../../../img/rules/9b3846f9dc.webp" alt="Era II" loading="lazy"></figure><p>20 carte a piramide rovesciata: 6 carte in alto, 2 in basso. Stesse file scoperte e coperte dell’era I. Con Agora (o entrambe le espansioni): 7 carte in alto, 3 in basso. Stelle dell’era II: sono sconti per pagare gli dèi.</p></div><div class="rule"><h3>Era III</h3><figure><img src="../../../img/rules/a70db8a9935.webp" alt="Era III" loading="lazy"></figure><p>20 carte: 17 carte dell’era III e 3 gilde a caso, mescolate. File da 2, 3, 4, 2, 4, 3 e 2 carte; le due carte centrali sono separate, una per lato. Con Agora (o entrambe le espansioni): file da 2, 3, 4, 5, 4, 3 e 2 carte.</p></div><div class="rule"><h3>Monete e risorse</h3><p>Scartare una carta dà 2 monete, più 1 per ogni carta gialla che hai. Una risorsa che ti manca si compra dalla banca: 2 monete, più 1 per ogni copia che produce l’avversario.</p></div><div class="rule"><h3>La guerra</h3><p>Ogni scudo spinge la pedina Conflitto verso la capitale avversaria. Se la raggiunge, è supremazia militare: vittoria immediata. Altrimenti, la sua posizione vale 0, 2, 5 o 10 punti alla fine.</p></div><div class="rule"><h3>La scienza</h3><p>Due simboli uguali ti danno un gettone Progresso. Sei simboli diversi: supremazia scientifica, vittoria immediata.</p></div><div class="rule"><h3>Le meraviglie</h3><p>Ognuno ne sceglie 4, ma solo 7 verranno costruite: appena si costruisce la settima, l’ultima rimasta si toglie.</p></div><div class="rule"><h3>Contare i punti</h3><p>Edifici civili, scienza, commercio, gilde, meraviglie, gettoni Progresso, tesoro (1 punto ogni 3 monete) e militare, più le espansioni. In caso di parità, vince chi ha più punti civili (blu).</p><p class="tip">💡 Una vittoria immediata? Il pulsante col fulmine in cima al foglio la registra e chiude la partita.</p></div><div class="rule"><h3>Pantheon</h3><p>Divinità di cinque mitologie si invocano nel Pantheon per i loro poteri. I loro punti, e quelli dei Grandi Templi dell’era III, vanno nella riga Divinità.</p></div><div class="rule"><h3>Agora</h3><p>Piazza i tuoi senatori nelle camere del Senato. Le camere controllate alla fine danno punti, insieme a decreti e complotti: riga Senato. Controllare tutte le camere è la supremazia politica: vittoria immediata.</p></div>
+    <h2>Domande frequenti</h2>
+    <div><details><summary>7 Wonders Duel: quale app segna i punti?</summary><p>Scoroo, gratis su Android e iPhone. Pantheon e Agora, vittorie militare, scientifica e politica immediate.</p></details><details><summary>7 Wonders Duel: quanti giocatori e quanto dura?</summary><p>2 giocatori, 30 min, dai 10 anni. Materiale: Il gioco 7 Wonders Duel.</p></details><details><summary>Bisogna pagare per segnare una partita?</summary><p>No. Segnare i punti è gratis e senza account, con al massimo una pubblicità ogni 20 minuti, tra una partita e l’altra.</p></details></div>
   </div>
 </section>
 <section style="padding-top: 0">
@@ -422,6 +441,7 @@
 </section>
 </main>
 <footer>
+  <div class="wrap"><a href="../../segnapunti-orologio/">Segnapunti sull’orologio</a><a href="../../organizzare-un-torneo/">Organizzare un torneo</a><a href="../../tabellone-in-tv/">Tabellone in TV</a><a href="../../creare-un-foglio-punti/">Creare un foglio punti</a></div>
   <div class="wrap">
     <span>© Scoroo</span>
     <a href="../../../privacy.html" data-i18n="privacy">Informativa sulla privacy</a>
