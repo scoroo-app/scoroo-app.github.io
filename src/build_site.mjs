@@ -179,8 +179,10 @@ function headHtml({ lang, title, description, pathOf, current, type = 'website' 
 const SOCIALS = ['https://www.instagram.com/scoroo_app/', 'https://www.tiktok.com/@scoroo_app', 'https://www.youtube.com/@Scoroo-app'];
 const EMAIL = 'scoroo.app@gmail.com';
 const DOWNLOAD = `${SITE_URL}/download/`;
-// Prix de la version complète affiché sur le site (le prix de lancement reste dans l'appli).
-const FULL_PRICE = '7.99';
+// Prix de la version complète (1.4.0) : au mois, à l'année (7 jours d'essai gratuit), à vie.
+const MONTH_PRICE = '0.99';
+const YEAR_PRICE = '7.99';
+const LIFE_PRICE = '19.99';
 
 /** Données structurées de la page d'accueil : l'éditeur, l'appli, le site et la FAQ. */
 function homeLd(lang) {
@@ -218,7 +220,11 @@ function homeLd(lang) {
         featureList,
         offers: [
           { '@type': 'Offer', name: t.freeTitle, price: '0', priceCurrency: 'EUR' },
-          { '@type': 'Offer', name: t.fullTitle, description: t.fullOnce, price: FULL_PRICE, priceCurrency: 'EUR' },
+          ...[[MONTH_PRICE, 'P1M'], [YEAR_PRICE, 'P1Y']].map(([price, billingDuration]) => ({
+            '@type': 'Offer', name: t.fullTitle, price, priceCurrency: 'EUR',
+            priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'EUR', billingDuration },
+          })),
+          { '@type': 'Offer', name: t.fullTitle, description: t.fullPlans.split(' · ')[1].replace(/^\S+ /, ''), price: LIFE_PRICE, priceCurrency: 'EUR' },
         ],
         installUrl: [PLAY, APPLE],
         downloadUrl: DOWNLOAD,
@@ -552,6 +558,7 @@ const PLAYERS = {
   belote: '4 players in 2 teams', rami: '2 to 6 players', yams: '1 to 8 players', skyjo: '2 to 8 players',
   flip7: '2 to 18 players', skullKing: '2 to 8 players (9 with the expansion)', papayoo: '3 to 8 players', timesUp: '4 to 20 players in teams', sevenWonders: '2 to 8 players',
   wondersDuel: '2 players', akropolis: '2 to 4 players', molkky: '2 to 20 players or teams', darts: '1 to 12 players',
+  qwixx: '2 to 5 players', dwarfKing: '3 to 5 players', phase10: '2 to 6 players', harmonies: '1 to 4 players', barbu: '3 to 8 players',
 };
 // Autres noms sous lesquels on cherche ces jeux.
 const ALIASES = { yams: 'Yahtzee, Yams', belote: 'Coinche, Contrée', rami: 'Rami', molkky: 'Molkky' };
@@ -563,7 +570,7 @@ const factsMd = `## Key facts
 - Platforms: Android phones and tablets (Google Play, package com.scoroo.app), iPhone and iPad (App Store, id6826124200), Wear OS 3 or later smartwatches, Apple Watch Series 4 or later (watchOS 10 or later).
 - Download: ${DOWNLOAD} (redirects to the right store) · Google Play: ${PLAY} · App Store: ${APPLE}
 - Languages: English, French, Spanish, German, Italian.
-- Price: free to download and to keep score in every game, with ads (at most one interstitial ad every 20 minutes, between games). Full version: one-time in-app purchase of €${FULL_PRICE}, lifetime, no subscription, no ads. A rewarded video unlocks the full version for 30 minutes once a day.
+- Price: free to download and to keep score in every game, with ads (at most one interstitial ad every 20 minutes, between games). Full version, no ads: subscription at €${MONTH_PRICE} per month or €${YEAR_PRICE} per year (7-day free trial), or one-time lifetime purchase of €${LIFE_PRICE}. A rewarded video unlocks the full version for 30 minutes once a day.
 - Privacy: works offline and without an account; games are stored on the phone. An optional profile (first name, no password) is used for friends, live shared games and sync.
 - Developer: Scoroo, an independent developer based in Saint-Égrève, France. Contact: ${EMAIL}.
 - Social: ${SOCIALS.join(' · ')}
@@ -573,29 +580,31 @@ const gamesMd = `## Supported games
 Each game has its real scoring rules and a dedicated way to enter points. Rules pages:
 
 ${enGames.map(({ g, rules }) => `- [${rules.label}](${abs(gamePath('en', g.page))})${ALIASES[g.page] ? ` (also known as ${ALIASES[g.page]})` : ''}: ${rules.tagline.replace(/\.$/, '')}. ${PLAYERS[g.page] ? PLAYERS[g.page].charAt(0).toUpperCase() + PLAYERS[g.page].slice(1) + '.' : ''}`.trim()).join('\n')}
-- Custom: any other game, 1 to 25 players, by rounds, as a + / − counter or on a score sheet (also over several rounds), with teams. Ready-made templates such as pétanque, Scopa, Dutch and Rummikub.
-- Your own games: create a game with its name, logo, colour, players (up to 25), scoring rules, score sheet categories and rules text; share it with a QR code or a link. Friends play shared games for free.
+- Custom: any other game, 1 to 25 players, by rounds, as a + / − counter or on a score sheet (also over several rounds), with teams. Ready-made templates such as pétanque, Wizard, Dutch and Rummikub.
+- Your own games: create a game with its name, logo, colour, players (up to 25), scoring rules (end score, elimination, life points, bids, single winner, bonuses), score sheet categories (with tiers and majorities) and rules text; share it with a QR code or a link. Friends play shared games for free.
 `;
 const featuresMd = `## Main features
 
-- Game-specific entry: keypad that adds up ("12 + 8 + 5"), tap the cards in Skyjo, Flip 7 and Papayoo, tap the dartboard for darts, tap the fallen pins on the Mölkky pyramid, table view with the dealer for Belote, Tarot and Rummy.
+- Game-specific entry: keypad that adds up ("12 + 8 + 5"), tap the cards in Skyjo, Flip 7, Papayoo, Phase 10 and Five Crowns, tick everyone's Qwixx sheet on screen, count the board in Harmonies, tap the dartboard for darts, tap the fallen pins on the Mölkky pyramid, table view with the dealer for Belote, Tarot and Rummy.
 - Darts: 101, 301, 501, 701 (double out, optional double in) and High score (free); Cricket (with Cut-Throat), Killer, Shanghai, Conquest, Around the Clock, Halve-It and Golf (full version). Up to 12 players, checkout suggestions, darts stats (average, 180s, doubles, best checkout).
 - Skyjo with the optional expansion; Flip 7 with the Vengeance option (13, ÷2, negative cards) and brutal mode; Skull King with classic or Rascal scoring, advanced cards and the expansion; Belote and Coinche (contrée) with announcements, no-trump and all-trump; 7 Wonders with Leaders, Cities, Armada and Edifice; 7 Wonders Duel with Pantheon and Agora.
-- Game nights: each rematch is added to the night, with the night's standings after every game and a final podium (free).
+- Phase 10 with 1 to 10 phases; Harmonies with sides A and B, Nature's Spirits and the Crescendo expansion; Barbu with adjustable contracts, values and doubles.
+- Game series: each rematch is added to the series, with its standings after every game and a final podium, shared with friends (free).
 - Online play (free): friends added with a QR code or friend code, live shared games on several phones, invitations as notifications, shared tournaments.
 - Backup and sync (free): link the profile to a Google or Apple account and games, players, created games and settings sync across devices, including between Android and iPhone with a Google account. Export and import of a backup file.
-- Statistics: win rate, streaks, head-to-head, Elo rating per game, records, game-specific stats (detailed stats in the full version).
-- More than 80 achievements (free), memories (games with a note or a photo of the table), score chart, timers and time limits, home screen widget (Android and iPhone), free seasonal themes, five colour themes (full version), voice announcements (full version).
+- Statistics: win rate, streaks, head-to-head, Elo curve per game, play time, activity calendar, records, game-specific stats (detailed stats in the full version).
+- More than 80 achievements (free), score chart, timers and time limits, home screen widget (Android and iPhone), free seasonal themes, five colour themes (full version), voice announcements, and memories: games with a note or a photo of the table (full version).
 - Tournaments (full version): knockout with seeds, consolation and third place, groups then bracket, Swiss rounds, mixed teams (mêlée), rotating tables for Tarot; several tables at once, timers, live sharing.
 - TV mode (full version): big scoreboard on the TV with Chromecast, AirPlay or a cable (HDMI, Miracast): standings, last rounds, dartboard, full score sheets, podium, tournament tables.
 - Phone and tablet layouts, portrait and landscape.
 `;
 const watchMd = `## Smartwatch app (Wear OS and Apple Watch, free)
 
-- Sports: tennis, padel, badminton, table tennis and pétanque, scored on the watch with one tap per point on your half of the screen.
+- Sports: tennis, padel, badminton, table tennis, pétanque and cornhole, scored on the watch with one tap per point on your half of the screen.
 - Rules: games, sets, tie-breaks, super tie-break, advantage or golden point (and the padel star point), badminton to 21, 15 or 11 points, table tennis to 11 or 21 points, pétanque to 13 (or 11, 15) points with 1 to 6 players per team.
 - Singles and doubles: in doubles the watch shows who serves, who receives and who plays on the left or right.
 - Favourite matches: set up on the phone (players, sport, format), started with one tap on the watch, and shareable with friends. One favourite match is free; unlimited favourite matches come with the full version.
+- Watch-to-watch invitations: friends playing the match get an invitation on their watch and follow the score live, phones left in the bag (watch on 4G or Wi-Fi).
 - Every match is sent to the phone's history, statistics and achievements.
 - Apple Watch: the session can be saved as a workout in Apple Health if the user chooses.
 `;
@@ -603,7 +612,7 @@ const priceMd = `## Free vs full version
 
 Free: ${en.list.free.join('; ')}.
 
-Full version (€${FULL_PRICE}, one time, for life): ${en.list.full.join('; ')}.
+Full version (€${MONTH_PRICE} per month, €${YEAR_PRICE} per year with a 7-day free trial, or €${LIFE_PRICE} one time, for life): ${en.list.full.join('; ')}.
 `;
 const pagesMd = `## Pages
 
@@ -615,7 +624,7 @@ const pagesMd = `## Pages
 `;
 const llms = `# Scoroo
 
-> Scoroo is a free score keeper app for Android and iPhone that counts the points of card, dice, board and darts games (Tarot, Belote, Skyjo, Papayoo, Yahtzee, Skull King, 7 Wonders, Mölkky, darts…), lets you create your own games, and scores tennis, padel, badminton, table tennis and pétanque on Wear OS and Apple Watch.
+> Scoroo is a free score keeper app for Android and iPhone that counts the points of card, dice, board and darts games (Tarot, Belote, Skyjo, Papayoo, Yahtzee, Skull King, 7 Wonders, Mölkky, darts…), lets you create your own games, and scores tennis, padel, badminton, table tennis, pétanque and cornhole on Wear OS and Apple Watch.
 
 ${factsMd}
 ${gamesMd}
@@ -640,7 +649,7 @@ ${faqMd}
 
 ## Résumé en français
 
-${fr.description} ${fr.heroLead} Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque). Gratuit ; version complète à ${FULL_PRICE.replace('.', ',')} € en achat unique, à vie. Site : ${abs('')}, téléchargement : ${DOWNLOAD}.
+${fr.description} ${fr.heroLead} Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque, cornhole). Gratuit ; version complète ${I18N.fr.priceFull} ${I18N.fr.fullOnce}, ${I18N.fr.fullPlans.replace(' · ', ', ')}. Site : ${abs('')}, téléchargement : ${DOWNLOAD}.
 
 Jeux : ${GAMES.map((g) => fr.g[g.id][0]).join(', ')}.
 `);

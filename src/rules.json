@@ -18,17 +18,17 @@
       {
        "title": "Descendre à 0",
        "body": "Chacun part de 501. Chaque fléchette retire ses points ; le premier à tomber pile à 0 gagne.",
-       "figure": "img/rules/400fa809592.webp"
+       "figure": "img/rules/b8094e40115.webp"
       },
       {
        "title": "Doubles et triples",
        "body": "L'anneau extérieur compte double, celui du milieu triple. Au centre, le bull : 25, et 50 en plein cœur.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       },
       {
        "title": "Finir la partie",
        "body": "La dernière fléchette doit être un double (ou le bull). Il reste 40 ? Visez le double 20. Si vous passez sous 0 ou à 1, le tour est annulé : c'est le bust.",
-       "figure": "img/rules/50e1f0e390d.webp"
+       "figure": "img/rules/d16641918e1.webp"
       }
      ]
     },
@@ -51,12 +51,12 @@
       {
        "title": "Fermer un numéro",
        "body": "Il faut 3 marques pour fermer un numéro : un simple en donne 1, un double 2, un triple 3.",
-       "figure": "img/rules/38b8fff36a.webp"
+       "figure": "img/rules/f5bbcb73ed9.webp"
       },
       {
        "title": "Marquer des points",
        "body": "Une fois votre numéro fermé, chaque touche rapporte sa valeur tant qu'un adversaire ne l'a pas fermé. Pour gagner : tout fermer avec au moins autant de points que les autres.",
-       "figure": "img/rules/32590a948cf.webp"
+       "figure": "img/rules/2a2fce61256.webp"
       }
      ]
     },
@@ -74,12 +74,12 @@
       {
        "title": "Le plus gros total",
        "body": "En 10 tours de 3 fléchettes, chaque fléchette rapporte sa valeur. Le plus gros total gagne.",
-       "figure": "img/rules/ee0633e9840.webp"
+       "figure": "img/rules/7875974f445.webp"
       },
       {
        "title": "Doubles et triples",
        "body": "L'anneau extérieur compte double, celui du milieu triple. Au centre, le bull : 25, et 50 en plein cœur.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       }
      ]
     },
@@ -97,12 +97,12 @@
       {
        "title": "Du 1 au 20",
        "body": "Touchez le 1, puis le 2, et ainsi de suite jusqu'au 20. Le premier à finir gagne.",
-       "figure": "img/rules/15452b4cf40.webp"
+       "figure": "img/rules/8f97f315e9b.webp"
       },
       {
        "title": "Le bull pour finir",
        "body": "Après le 20, il faut toucher le bull pour terminer.",
-       "figure": "img/rules/37d2d451e69.webp"
+       "figure": "img/rules/cbf06d18e07.webp"
       }
      ]
     },
@@ -120,17 +120,17 @@
       {
        "title": "Votre numéro",
        "body": "Chaque joueur reçoit un numéro tiré au sort, affiché sur sa carte.",
-       "figure": "img/rules/a396a7882f7.webp"
+       "figure": "img/rules/e521cbfc22f.webp"
       },
       {
        "title": "Se recharger",
        "body": "Touchez votre numéro 3 fois pour devenir killer : un simple compte 1, un double 2, un triple 3.",
-       "figure": "img/rules/470fcbd1a45.webp"
+       "figure": "img/rules/6da45efa724.webp"
       },
       {
        "title": "Attaquer",
        "body": "Killer, chaque touche sur le numéro d'un adversaire lui retire une vie, et toucher le vôtre vous en redonne une (sans dépasser votre nombre de départ). Le dernier en vie gagne.",
-       "figure": "img/rules/3fef91c7e65.webp"
+       "figure": "img/rules/b8660273699.webp"
       }
      ]
     },
@@ -148,12 +148,12 @@
       {
        "title": "Un numéro par manche",
        "body": "À la manche 1, seul le 1 compte ; à la manche 2, le 2, etc. Simple, double ou triple : vous marquez sa valeur.",
-       "figure": "img/rules/6d29eb236f6.webp"
+       "figure": "img/rules/83ff44382da.webp"
       },
       {
        "title": "Shanghai !",
        "body": "Simple, double et triple du numéro de la manche dans le même tour : c'est un Shanghai, victoire immédiate. Sinon, le meilleur total à la fin gagne.",
-       "figure": "img/rules/4ef6f1102cd.webp"
+       "figure": "img/rules/13fe96af151.webp"
       }
      ]
     },
@@ -171,12 +171,12 @@
       {
        "title": "Une cible par manche",
        "body": "Chaque manche a sa cible : 20, 16, un double, 17, un triple, 18, 19 puis le bull. Seules les fléchettes qui la touchent rapportent leur valeur.",
-       "figure": "img/rules/14e2def68c8.webp"
+       "figure": "img/rules/e79eef12227.webp"
       },
       {
        "title": "Ne pas rater",
        "body": "Aucune fléchette sur la cible pendant votre tour ? Votre score est divisé par 2. Le plus gros total à la fin gagne.",
-       "figure": "img/rules/6dbd6897344.webp"
+       "figure": "img/rules/80fe71aac30.webp"
       }
      ]
     },
@@ -194,12 +194,12 @@
       {
        "title": "Un trou par manche",
        "body": "Au trou 1, visez le 1 ; au trou 2, le 2, etc. Votre meilleure fléchette du tour donne votre score : triple 1 coup, double 2, simple 3, à côté 5.",
-       "figure": "img/rules/6008d3b4413.webp"
+       "figure": "img/rules/0d8e867d1d6.webp"
       },
       {
        "title": "Le moins de coups",
        "body": "Un triple termine le trou tout de suite. Après 9 trous, le plus petit total gagne.",
-       "figure": "img/rules/bde4505d99f.webp"
+       "figure": "img/rules/e646118896d.webp"
       }
      ]
     },
@@ -217,27 +217,27 @@
       {
        "title": "Votre territoire",
        "body": "Chacun part d’un numéro avec 3 vies, à sa couleur sur la cible. S’il tombe, vous êtes éliminé.",
-       "figure": "img/rules/c994ab4891b.webp"
+       "figure": "img/rules/d0d1b5db5ca.webp"
       },
       {
        "title": "S’agrandir",
        "body": "Visez un numéro voisin de vos territoires, ici le 9 ou le 5 à côté du 12 : il devient à vous avec 1 vie au simple, 2 au double, 3 au triple. Toucher un de vos territoires lui redonne autant de vies (3 au plus).",
-       "figure": "img/rules/061d040ba3f.webp"
+       "figure": "img/rules/d4c536e7d0d.webp"
       },
       {
        "title": "Attaquer",
        "body": "Un territoire adverse voisin des vôtres perd 1 vie par touche, 2 au double, 3 au triple. Vidé tout juste, il redevient libre ; avec des touches en trop, il est à vous avec ce surplus (à 1 vie : le simple le libère, le double le prend avec 1 vie, le triple avec 2). Si c’était son départ, l’adversaire est éliminé.",
-       "figure": "img/rules/cdd1aba35c7.webp"
+       "figure": "img/rules/81dae93f331.webp"
       },
       {
        "title": "Le bull",
        "body": "Le bull a 2 vies au plus : le 25 en vaut 1, le centre (50) en vaut 2. Il se prend et s’attaque comme un territoire. Celui qui le tient peut viser n’importe quel numéro.",
-       "figure": "img/rules/0276628a26d.webp"
+       "figure": "img/rules/0547c31c4e.webp"
       },
       {
        "title": "La victoire",
        "body": "Le dernier joueur en jeu gagne. Avec une durée limitée, le score l’emporte : les vies de tous vos territoires additionnées (à égalité, le plus de territoires).",
-       "figure": "img/rules/f541c6e45c7.webp"
+       "figure": "img/rules/d9f2f91be3a.webp"
       }
      ]
     }
@@ -1190,6 +1190,199 @@
     }
    ]
   },
+  "dwarfKing": {
+   "label": "Le Roi des Nains",
+   "tagline": "7 donnes, une nouvelle quête à chaque fois",
+   "variants": [
+    {
+     "title": "Le Roi des Nains",
+     "facts": {
+      "players": "3 à 5 joueurs",
+      "duration": "30 à 40 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Le jeu Le Roi des Nains (cartes et tuiles Quête)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "De 3 à 5 joueurs, en 7 donnes. Un jeu de plis où le but change à chaque donne : une quête dit ce qui rapporte des couronnes, et ce qui en coûte. Après la 7e donne, celui qui a le plus de couronnes devient le Roi des Nains."
+      },
+      {
+       "title": "Une quête par donne",
+       "body": "Au début de chaque donne, une tuile Quête est retournée. Elle dit comment marquer des couronnes pendant cette donne, par exemple :",
+       "points": [
+        "+2 couronnes pour chacun des quatre derniers plis ;",
+        "+1 couronne par chevalier ramassé, −1 par nain ;",
+        "+2 couronnes par pli dans votre plus longue série de plis gagnés d’affilée."
+       ]
+      },
+      {
+       "title": "Les plis",
+       "body": "Fournissez la couleur demandée si vous le pouvez ; la plus forte carte de cette couleur remporte le pli, sauf si une carte spéciale en décide autrement. Lisez bien les cartes spéciales : elles changent un pli, ou toute la donne.",
+       "tip": "Le jeu dit lui-même qui distribue et qui commence : Scoroo ne fait que compter les couronnes."
+      },
+      {
+       "title": "Compter",
+       "body": "À la fin de la donne, chacun compte ses couronnes d’après la quête, parfois en négatif, et les saisit dans Scoroo. Les totaux s’additionnent donne après donne."
+      }
+     ]
+    }
+   ]
+  },
+  "phase10": {
+   "label": "Phase 10",
+   "tagline": "Dix phases à réussir, l’une après l’autre",
+   "variants": [
+    {
+     "title": "Phase 10",
+     "facts": {
+      "players": "2 à 6 joueurs",
+      "duration": "45 à 60 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dès 7 ans",
+      "equipment": "Le jeu Phase 10 (108 cartes)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "De 2 à 6 joueurs, 10 cartes chacun. Il y a 10 phases à réussir, toujours dans l’ordre : on ne passe à la suivante qu’après avoir posé la sienne. Le premier à réussir la phase 10 gagne ; s’ils sont plusieurs à la même manche, le plus petit total l’emporte."
+      },
+      {
+       "title": "Les phases",
+       "body": "Une série : des cartes de même valeur. Une suite : des cartes qui se suivent, de n’importe quelles couleurs.",
+       "figure": "img/rules/9b734fd5b6b.webp"
+      },
+      {
+       "title": "À votre tour",
+       "body": "Piochez une carte, dans la pioche ou sur la défausse, puis terminez en jetant une carte. Entre les deux :",
+       "points": [
+        "posez votre phase, d’un seul coup et une seule fois par manche ;",
+        "une fois votre phase posée, complétez les combinaisons déjà sur la table, les vôtres comme celles des autres."
+       ]
+      },
+      {
+       "title": "Jokers et cartes Passer",
+       "body": "Le joker remplace n’importe quelle carte. La carte Passer se jette à la fin de votre tour : choisissez un joueur, il saute le sien.",
+       "figure": "img/rules/e9e1092fe76.webp"
+      },
+      {
+       "title": "Fin de la manche",
+       "body": "Dès qu’un joueur n’a plus de carte, la manche s’arrête et il marque 0. Les autres comptent ce qui leur reste en main :",
+       "tip": "Phase posée : vous tentez la suivante à la prochaine manche. Sinon, vous retentez la même. Scoroo retient où en est chacun.",
+       "figure": "img/rules/e41d5ad5cd6.webp"
+      }
+     ]
+    }
+   ]
+  },
+  "barbu": {
+   "label": "Le Barbu",
+   "tagline": "Un contrat par manche, et gare au roi de cœur",
+   "variants": [
+    {
+     "title": "Barbu classique",
+     "facts": {
+      "players": "3 à 8 joueurs",
+      "duration": "45 à 90 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Un jeu de 32 cartes (52 à partir de 5 joueurs)"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "Le Barbu, c’est le roi de cœur : la carte que personne ne veut. De 3 à 8 joueurs, on joue des plis, mais chaque manche a son contrat, le plus souvent quelque chose à éviter. À la fin, le plus haut total gagne.",
+       "figure": "img/rules/461cec501ca.webp"
+      },
+      {
+       "title": "Annoncer un contrat",
+       "body": "Un joueur regarde ses cartes et choisit le contrat de la manche ; la fois suivante, c’est à son voisin de gauche. Chacun doit annoncer tous les contrats une fois : ne gardez pas les plus durs pour la fin.",
+       "tip": "Dans Scoroo, « Contrats » rappelle ce que vaut chacun et ceux qui restent à annoncer."
+      },
+      {
+       "title": "Jouer les plis",
+       "body": "Celui qui annonce entame. Il faut fournir la couleur demandée ; sinon, on se défausse de ce qu’on veut. La plus forte carte de la couleur demandée emporte le pli, et son propriétaire entame le suivant. Pas d’atout, sauf au contrat du même nom.",
+       "points": [
+        "On distribue autant de cartes à chacun ; les plus petites en trop sont écartées.",
+        "Souvent, on n’a pas le droit d’entamer à cœur aux contrats Cœurs et Barbu tant qu’il reste autre chose en main. Mettez-vous d’accord avant.",
+        "Ne pas pouvoir fournir est une chance : c’est le moment de donner une dame ou le Barbu aux autres."
+       ]
+      },
+      {
+       "title": "Les contrats",
+       "body": "",
+       "tip": "Tout ramasser, ça paie : qui prend tous les plis, tous les cœurs ou toutes les dames de son contrat gagne 40 points au lieu d’en perdre.",
+       "figure": "img/rules/8a89a71e2b3.webp"
+      },
+      {
+       "title": "La Réussite",
+       "body": "Pas de plis ici : on pose ses cartes sur la table, comme aux dominos. Celui qui annonce choisit la valeur de départ et en pose une, le valet par exemple. Ensuite, chacun pose une carte à la suite d’une autre de sa couleur, vers le haut ou vers le bas, ou commence une nouvelle couleur avec la valeur de départ. Impossible de jouer ? On passe. Seul l’ordre dans lequel on se débarrasse de ses cartes compte.",
+       "figure": "img/rules/99d0b04e887.webp",
+       "caption": "On continue la ligne des deux côtés, ou on en ouvre une autre"
+      },
+      {
+       "title": "La Salade",
+       "body": "Toutes les pénalités en une seule manche : une dame de cœur coûte comme dame et comme cœur. Mieux vaut l’annoncer avec un très petit jeu."
+      }
+     ]
+    },
+    {
+     "title": "Barbu des clubs",
+     "facts": {
+      "players": "4 joueurs",
+      "duration": "60 à 120 min",
+      "level": 3,
+      "levelLabel": "Difficile",
+      "age": "Dès 12 ans",
+      "equipment": "Un jeu de 52 cartes"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "Le Barbu, c’est le roi de cœur : la carte que personne ne veut. À 4 joueurs et 52 cartes, on joue des plis comme au whist, mais chaque manche a son contrat, le plus souvent quelque chose à éviter. À la fin, le plus haut total gagne.",
+       "figure": "img/rules/461cec501ca.webp"
+      },
+      {
+       "title": "Annoncer un contrat",
+       "body": "Un joueur regarde ses cartes et choisit le contrat de la manche ; la fois suivante, c’est à son voisin de gauche. Chacun doit annoncer tous les contrats une fois : ne gardez pas les plus durs pour la fin.",
+       "tip": "Dans Scoroo, « Contrats » rappelle ce que vaut chacun et ceux qui restent à annoncer."
+      },
+      {
+       "title": "Jouer les plis",
+       "body": "Celui qui annonce entame. Il faut fournir la couleur demandée ; sinon, on se défausse de ce qu’on veut. La plus forte carte de la couleur demandée emporte le pli, et son propriétaire entame le suivant. Pas d’atout, sauf au contrat du même nom.",
+       "points": [
+        "On distribue autant de cartes à chacun ; les plus petites en trop sont écartées.",
+        "Souvent, on n’a pas le droit d’entamer à cœur aux contrats Cœurs et Barbu tant qu’il reste autre chose en main. Mettez-vous d’accord avant.",
+        "Ne pas pouvoir fournir est une chance : c’est le moment de donner une dame ou le Barbu aux autres."
+       ]
+      },
+      {
+       "title": "Les contrats",
+       "body": "",
+       "figure": "img/rules/b8a61c0cae5.webp"
+      },
+      {
+       "title": "La Réussite",
+       "body": "Pas de plis ici : on pose ses cartes sur la table, comme aux dominos. Celui qui annonce choisit la valeur de départ et en pose une, le valet par exemple. Ensuite, chacun pose une carte à la suite d’une autre de sa couleur, vers le haut ou vers le bas, ou commence une nouvelle couleur avec la valeur de départ. Impossible de jouer ? On passe. Seul l’ordre dans lequel on se débarrasse de ses cartes compte.",
+       "figure": "img/rules/99d0b04e887.webp",
+       "caption": "On continue la ligne des deux côtés, ou on en ouvre une autre"
+      },
+      {
+       "title": "Les contres",
+       "body": "Avant la première carte, chacun peut contrer un ou plusieurs joueurs : il parie qu’il fera mieux qu’eux. À la fin de la manche, l’écart entre leurs deux scores s’ajoute au meilleur et se retire à l’autre. Si celui qui est contré répond en surcontrant, l’écart compte double.",
+       "points": [
+        "Aux contrats où l’on gagne des points, on ne contre que celui qui annonce.",
+        "Exemple : Léa a contré Tom. Léa fait −6, Tom −20 : l’écart est de 14. Léa finit à +8 et Tom à −34."
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "scrabble": {
    "label": "Scrabble",
    "tagline": "Mot par mot, lettres restantes à la fin",
@@ -1275,6 +1468,367 @@
     }
    ]
   },
+  "harmonies": {
+   "label": "Harmonies",
+   "tagline": "Paysages et animaux, comptés pour vous",
+   "variants": [
+    {
+     "title": "Harmonies, face A",
+     "facts": {
+      "players": "1 à 4 joueurs",
+      "duration": "30 à 45 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Le jeu Harmonies"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "Chacun compose son paysage en empilant des jetons de bois, et y installe des animaux. Le plus de points à la fin gagne."
+      },
+      {
+       "title": "À votre tour",
+       "body": "Prenez les trois jetons d’un des cinq emplacements du plateau central et posez-les tous sur votre plateau.",
+       "points": [
+        "Vous pouvez aussi prendre une carte Animal, une seule par tour, quatre au plus devant vous.",
+        "Dès qu’un paysage correspond au dessin d’une de vos cartes, posez un de ses cubes dessus. Autant de cubes que vous voulez, à tout moment de votre tour.",
+        "Rien ne se pose sur un cube, et un jeton posé ne bouge plus."
+       ]
+      },
+      {
+       "title": "Empiler les jetons",
+       "body": "Trois jetons de haut au maximum, et pas n’importe comment.",
+       "points": [
+        "Arbre : un feuillage vert, seul ou sur un ou deux troncs marron.",
+        "Montagne : un à trois jetons gris.",
+        "Bâtiment : un jeton rouge sur un gris, un marron ou un autre rouge.",
+        "Champs et eau : toujours à plat, un seul jeton."
+       ],
+       "figure": "img/rules/83ee6c2360a.webp"
+      },
+      {
+       "title": "Arbres",
+       "body": "Plus un arbre est haut, plus il rapporte. Un tronc sans feuillage ne vaut rien.",
+       "figure": "img/rules/f1d51c868fb.webp"
+      },
+      {
+       "title": "Montagnes",
+       "body": "Une montagne doit toucher au moins une autre montagne. Isolée, elle vaut 0.",
+       "figure": "img/rules/1c705b38529.webp"
+      },
+      {
+       "title": "Champs",
+       "body": "Chaque groupe d’au moins deux jetons jaunes rapporte 5 points, quelle que soit sa taille. Deux petits champs valent mieux qu’un grand.",
+       "figure": "img/rules/f271ce151ac.webp"
+      },
+      {
+       "title": "Bâtiments",
+       "body": "5 points par bâtiment entouré d’au moins trois couleurs différentes. On ne regarde que le jeton du dessus."
+      },
+      {
+       "title": "Eau : la rivière",
+       "body": "Seule votre plus longue rivière compte. Suivez-la d’un bout à l’autre par le plus court chemin et comptez ses jetons.",
+       "figure": "img/rules/bc0f5f9c806.webp"
+      },
+      {
+       "title": "Cartes Animal",
+       "body": "Chaque carte rapporte les points de son plus bas emplacement encore vide de cube. Sans aucun cube posé, elle vaut 0.",
+       "tip": "Dans Scoroo, touchez la valeur de chaque carte : la somme se fait toute seule."
+      },
+      {
+       "title": "Esprits de la nature",
+       "body": "Au départ, chacun reçoit deux cartes Esprit et en garde une. Son cube se pose comme celui d’un animal ; sans lui, l’Esprit ne rapporte rien. Ses points s’ajoutent à ceux des paysages."
+      },
+      {
+       "title": "Fin de la partie",
+       "body": "Quand le sac est vide au moment de remplir le plateau central, ou quand un joueur n’a plus que deux cases vides ou moins à la fin de son tour. On finit le tour de table.",
+       "tip": "En cas d’égalité, le plus de cubes Animal posés l’emporte. Encore égalité : la victoire est partagée."
+      },
+      {
+       "title": "Jouer seul",
+       "body": "Trois emplacements de jetons et trois cartes Animal. Le score se traduit en soleils : le premier à 40 points, le huitième à 160. La face A en ajoute un, et jouer sans Esprit en ajoute deux."
+      },
+      {
+       "title": "Mini-extension Pulse",
+       "body": "Elle ajoute des cartes Animal et ne change rien au comptage : jouez-la sans rien régler."
+      }
+     ]
+    },
+    {
+     "title": "Harmonies, face B",
+     "facts": {
+      "players": "1 à 4 joueurs",
+      "duration": "30 à 45 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Le jeu Harmonies"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "Chacun compose son paysage en empilant des jetons de bois, et y installe des animaux. Le plus de points à la fin gagne."
+      },
+      {
+       "title": "À votre tour",
+       "body": "Prenez les trois jetons d’un des cinq emplacements du plateau central et posez-les tous sur votre plateau.",
+       "points": [
+        "Vous pouvez aussi prendre une carte Animal, une seule par tour, quatre au plus devant vous.",
+        "Dès qu’un paysage correspond au dessin d’une de vos cartes, posez un de ses cubes dessus. Autant de cubes que vous voulez, à tout moment de votre tour.",
+        "Rien ne se pose sur un cube, et un jeton posé ne bouge plus."
+       ]
+      },
+      {
+       "title": "Empiler les jetons",
+       "body": "Trois jetons de haut au maximum, et pas n’importe comment.",
+       "points": [
+        "Arbre : un feuillage vert, seul ou sur un ou deux troncs marron.",
+        "Montagne : un à trois jetons gris.",
+        "Bâtiment : un jeton rouge sur un gris, un marron ou un autre rouge.",
+        "Champs et eau : toujours à plat, un seul jeton."
+       ],
+       "figure": "img/rules/83ee6c2360a.webp"
+      },
+      {
+       "title": "Arbres",
+       "body": "Plus un arbre est haut, plus il rapporte. Un tronc sans feuillage ne vaut rien.",
+       "figure": "img/rules/f1d51c868fb.webp"
+      },
+      {
+       "title": "Montagnes",
+       "body": "Une montagne doit toucher au moins une autre montagne. Isolée, elle vaut 0.",
+       "figure": "img/rules/1c705b38529.webp"
+      },
+      {
+       "title": "Champs",
+       "body": "Chaque groupe d’au moins deux jetons jaunes rapporte 5 points, quelle que soit sa taille. Deux petits champs valent mieux qu’un grand.",
+       "figure": "img/rules/f271ce151ac.webp"
+      },
+      {
+       "title": "Bâtiments",
+       "body": "5 points par bâtiment entouré d’au moins trois couleurs différentes. On ne regarde que le jeton du dessus."
+      },
+      {
+       "title": "Eau : les îles",
+       "body": "L’eau découpe votre plateau en îles. Chaque zone séparée des autres par l’eau rapporte 5 points, et il y en a toujours au moins une."
+      },
+      {
+       "title": "Cartes Animal",
+       "body": "Chaque carte rapporte les points de son plus bas emplacement encore vide de cube. Sans aucun cube posé, elle vaut 0.",
+       "tip": "Dans Scoroo, touchez la valeur de chaque carte : la somme se fait toute seule."
+      },
+      {
+       "title": "Esprits de la nature",
+       "body": "Au départ, chacun reçoit deux cartes Esprit et en garde une. Son cube se pose comme celui d’un animal ; sans lui, l’Esprit ne rapporte rien. Ses points s’ajoutent à ceux des paysages."
+      },
+      {
+       "title": "Fin de la partie",
+       "body": "Quand le sac est vide au moment de remplir le plateau central, ou quand un joueur n’a plus que deux cases vides ou moins à la fin de son tour. On finit le tour de table.",
+       "tip": "En cas d’égalité, le plus de cubes Animal posés l’emporte. Encore égalité : la victoire est partagée."
+      },
+      {
+       "title": "Jouer seul",
+       "body": "Trois emplacements de jetons et trois cartes Animal. Le score se traduit en soleils : le premier à 40 points, le huitième à 160. La face A en ajoute un, et jouer sans Esprit en ajoute deux."
+      },
+      {
+       "title": "Mini-extension Pulse",
+       "body": "Elle ajoute des cartes Animal et ne change rien au comptage : jouez-la sans rien régler."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, face C",
+     "facts": {
+      "players": "1 à 4 joueurs",
+      "duration": "30 à 45 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Le jeu Harmonies"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "Chacun compose son paysage en empilant des jetons de bois, et y installe des animaux. Le plus de points à la fin gagne."
+      },
+      {
+       "title": "À votre tour",
+       "body": "Prenez les trois jetons d’un des cinq emplacements du plateau central et posez-les tous sur votre plateau.",
+       "points": [
+        "Vous pouvez aussi prendre une carte Animal, une seule par tour, quatre au plus devant vous.",
+        "Dès qu’un paysage correspond au dessin d’une de vos cartes, posez un de ses cubes dessus. Autant de cubes que vous voulez, à tout moment de votre tour.",
+        "Rien ne se pose sur un cube, et un jeton posé ne bouge plus."
+       ]
+      },
+      {
+       "title": "Empiler les jetons",
+       "body": "Trois jetons de haut au maximum, et pas n’importe comment.",
+       "points": [
+        "Arbre : un feuillage vert, seul ou sur un ou deux troncs marron.",
+        "Montagne : un à trois jetons gris.",
+        "Bâtiment : un jeton rouge sur un gris, un marron ou un autre rouge.",
+        "Champs et eau : toujours à plat, un seul jeton."
+       ],
+       "figure": "img/rules/83ee6c2360a.webp"
+      },
+      {
+       "title": "Arbres",
+       "body": "Plus un arbre est haut, plus il rapporte. Un tronc sans feuillage ne vaut rien.",
+       "figure": "img/rules/f1d51c868fb.webp"
+      },
+      {
+       "title": "Montagnes",
+       "body": "Une montagne doit toucher au moins une autre montagne. Isolée, elle vaut 0.",
+       "figure": "img/rules/1c705b38529.webp"
+      },
+      {
+       "title": "Champs",
+       "body": "Chaque groupe d’au moins deux jetons jaunes rapporte 5 points, quelle que soit sa taille. Deux petits champs valent mieux qu’un grand.",
+       "figure": "img/rules/f271ce151ac.webp"
+      },
+      {
+       "title": "Bâtiments",
+       "body": "8 points par bâtiment entouré d’au moins quatre couleurs différentes. On ne regarde que le jeton du dessus."
+      },
+      {
+       "title": "Eau : la rivière",
+       "body": "Seule votre plus longue rivière compte. Suivez-la d’un bout à l’autre par le plus court chemin et comptez ses jetons.",
+       "figure": "img/rules/bc0f5f9c806.webp"
+      },
+      {
+       "title": "Face C (Crescendo)",
+       "body": "Le plateau n’a pas de case au centre, et les bâtiments sont plus exigeants, mais mieux payés."
+      },
+      {
+       "title": "Cartes Animal",
+       "body": "Chaque carte rapporte les points de son plus bas emplacement encore vide de cube. Sans aucun cube posé, elle vaut 0.",
+       "tip": "Dans Scoroo, touchez la valeur de chaque carte : la somme se fait toute seule."
+      },
+      {
+       "title": "Esprits de la nature",
+       "body": "Au départ, chacun reçoit deux cartes Esprit et en garde une. Son cube se pose comme celui d’un animal ; sans lui, l’Esprit ne rapporte rien. Ses points s’ajoutent à ceux des paysages."
+      },
+      {
+       "title": "Sanctuaires",
+       "body": "Autour de chaque sanctuaire complété, comptez 3 points par jeton voisin de l’une de ses deux couleurs. On ne regarde que le jeton du dessus."
+      },
+      {
+       "title": "Murmures",
+       "body": "Un cube Murmure rapporte 5 points s’il partage sa case avec le cube d’un animal ou d’un Esprit, et 2 points s’il est seul."
+      },
+      {
+       "title": "Fin de la partie",
+       "body": "Quand le sac est vide au moment de remplir le plateau central, ou quand un joueur n’a plus que deux cases vides ou moins à la fin de son tour. On finit le tour de table.",
+       "tip": "En cas d’égalité, le plus de cubes Animal posés l’emporte. Encore égalité : la victoire est partagée."
+      },
+      {
+       "title": "Jouer seul",
+       "body": "Trois emplacements de jetons et trois cartes Animal. Le score se traduit en soleils : le premier à 40 points, le huitième à 160. La face A en ajoute un, et jouer sans Esprit en ajoute deux."
+      },
+      {
+       "title": "Mini-extension Pulse",
+       "body": "Elle ajoute des cartes Animal et ne change rien au comptage : jouez-la sans rien régler."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, face D",
+     "facts": {
+      "players": "1 à 4 joueurs",
+      "duration": "30 à 45 min",
+      "level": 2,
+      "levelLabel": "Moyen",
+      "age": "Dès 10 ans",
+      "equipment": "Le jeu Harmonies"
+     },
+     "sections": [
+      {
+       "title": "L’essentiel",
+       "body": "Chacun compose son paysage en empilant des jetons de bois, et y installe des animaux. Le plus de points à la fin gagne."
+      },
+      {
+       "title": "À votre tour",
+       "body": "Prenez les trois jetons d’un des cinq emplacements du plateau central et posez-les tous sur votre plateau.",
+       "points": [
+        "Vous pouvez aussi prendre une carte Animal, une seule par tour, quatre au plus devant vous.",
+        "Dès qu’un paysage correspond au dessin d’une de vos cartes, posez un de ses cubes dessus. Autant de cubes que vous voulez, à tout moment de votre tour.",
+        "Rien ne se pose sur un cube, et un jeton posé ne bouge plus."
+       ]
+      },
+      {
+       "title": "Empiler les jetons",
+       "body": "Trois jetons de haut au maximum, et pas n’importe comment.",
+       "points": [
+        "Arbre : un feuillage vert, seul ou sur un ou deux troncs marron.",
+        "Montagne : un à trois jetons gris.",
+        "Bâtiment : un jeton rouge sur un gris, un marron ou un autre rouge.",
+        "Champs et eau : toujours à plat, un seul jeton."
+       ],
+       "figure": "img/rules/83ee6c2360a.webp"
+      },
+      {
+       "title": "Arbres",
+       "body": "Un arbre sur une case restée aride ne rapporte rien. Un tronc sans feuillage non plus.",
+       "figure": "img/rules/f855c29ca14.webp"
+      },
+      {
+       "title": "Montagnes",
+       "body": "Une montagne doit toucher au moins une autre montagne. Isolée, elle vaut 0.",
+       "figure": "img/rules/1c705b38529.webp"
+      },
+      {
+       "title": "Champs",
+       "body": "Chaque groupe d’au moins deux jetons jaunes rapporte 6 points, s’il touche au moins une case ordinaire. Deux petits champs valent mieux qu’un grand.",
+       "figure": "img/rules/6688cf06181.webp"
+      },
+      {
+       "title": "Bâtiments",
+       "body": "5 points par bâtiment entouré d’au moins trois couleurs différentes. On ne regarde que le jeton du dessus."
+      },
+      {
+       "title": "Eau : la rivière",
+       "body": "Seule votre plus longue rivière compte. Suivez-la d’un bout à l’autre par le plus court chemin et comptez ses jetons.",
+       "figure": "img/rules/bc0f5f9c806.webp"
+      },
+      {
+       "title": "Face D (Crescendo)",
+       "body": "Une case aride devient ordinaire dès qu’un jeton d’eau est posé à côté. Les arbres et les champs y gagnent."
+      },
+      {
+       "title": "Cartes Animal",
+       "body": "Chaque carte rapporte les points de son plus bas emplacement encore vide de cube. Sans aucun cube posé, elle vaut 0.",
+       "tip": "Dans Scoroo, touchez la valeur de chaque carte : la somme se fait toute seule."
+      },
+      {
+       "title": "Esprits de la nature",
+       "body": "Au départ, chacun reçoit deux cartes Esprit et en garde une. Son cube se pose comme celui d’un animal ; sans lui, l’Esprit ne rapporte rien. Ses points s’ajoutent à ceux des paysages."
+      },
+      {
+       "title": "Sanctuaires",
+       "body": "Autour de chaque sanctuaire complété, comptez 3 points par jeton voisin de l’une de ses deux couleurs. On ne regarde que le jeton du dessus."
+      },
+      {
+       "title": "Murmures",
+       "body": "Un cube Murmure rapporte 5 points s’il partage sa case avec le cube d’un animal ou d’un Esprit, et 2 points s’il est seul."
+      },
+      {
+       "title": "Fin de la partie",
+       "body": "Quand le sac est vide au moment de remplir le plateau central, ou quand un joueur n’a plus que deux cases vides ou moins à la fin de son tour. On finit le tour de table.",
+       "tip": "En cas d’égalité, le plus de cubes Animal posés l’emporte. Encore égalité : la victoire est partagée."
+      },
+      {
+       "title": "Jouer seul",
+       "body": "Trois emplacements de jetons et trois cartes Animal. Le score se traduit en soleils : le premier à 40 points, le huitième à 160. La face A en ajoute un, et jouer sans Esprit en ajoute deux."
+      },
+      {
+       "title": "Mini-extension Pulse",
+       "body": "Elle ajoute des cartes Animal et ne change rien au comptage : jouez-la sans rien régler."
+      }
+     ]
+    }
+   ]
+  },
   "qwixx": {
    "label": "Qwixx",
    "tagline": "Quatre couleurs, une feuille chacun",
@@ -1348,17 +1902,17 @@
       {
        "title": "Count down to 0",
        "body": "Everyone starts at 501. Each dart takes off its points; the first to land exactly on 0 wins.",
-       "figure": "img/rules/400fa809592.webp"
+       "figure": "img/rules/b8094e40115.webp"
       },
       {
        "title": "Doubles and triples",
        "body": "The outer ring counts double, the middle one triple. In the centre, the bull: 25, and 50 dead centre.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       },
       {
        "title": "Finishing",
        "body": "The last dart must be a double (or the bull). 40 left? Aim for double 20. Going below 0 or to 1 cancels the turn: that's a bust.",
-       "figure": "img/rules/50e1f0e390d.webp"
+       "figure": "img/rules/d16641918e1.webp"
       }
      ]
     },
@@ -1381,12 +1935,12 @@
       {
        "title": "Closing a number",
        "body": "You need 3 marks to close a number: a single gives 1, a double 2, a triple 3.",
-       "figure": "img/rules/38b8fff36a.webp"
+       "figure": "img/rules/f5bbcb73ed9.webp"
       },
       {
        "title": "Scoring points",
        "body": "Once you've closed a number, every hit on it scores its value as long as an opponent hasn't closed it. To win: close everything with at least as many points as the others.",
-       "figure": "img/rules/32590a948cf.webp"
+       "figure": "img/rules/2a2fce61256.webp"
       }
      ]
     },
@@ -1404,12 +1958,12 @@
       {
        "title": "Highest total",
        "body": "Over 10 turns of 3 darts, each dart scores its value. Highest total wins.",
-       "figure": "img/rules/ee0633e9840.webp"
+       "figure": "img/rules/7875974f445.webp"
       },
       {
        "title": "Doubles and triples",
        "body": "The outer ring counts double, the middle one triple. In the centre, the bull: 25, and 50 dead centre.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       }
      ]
     },
@@ -1427,12 +1981,12 @@
       {
        "title": "From 1 to 20",
        "body": "Hit 1, then 2, and so on up to 20. The first to finish wins.",
-       "figure": "img/rules/15452b4cf40.webp"
+       "figure": "img/rules/8f97f315e9b.webp"
       },
       {
        "title": "The bull to finish",
        "body": "After 20, you must hit the bull to finish.",
-       "figure": "img/rules/37d2d451e69.webp"
+       "figure": "img/rules/cbf06d18e07.webp"
       }
      ]
     },
@@ -1450,17 +2004,17 @@
       {
        "title": "Your number",
        "body": "Each player gets a random number, shown on their card.",
-       "figure": "img/rules/a396a7882f7.webp"
+       "figure": "img/rules/e521cbfc22f.webp"
       },
       {
        "title": "Charging up",
        "body": "Hit your number 3 times to become a killer: a single counts 1, a double 2, a triple 3.",
-       "figure": "img/rules/470fcbd1a45.webp"
+       "figure": "img/rules/6da45efa724.webp"
       },
       {
        "title": "Attacking",
        "body": "As a killer, each hit on an opponent's number takes a life from them, and hitting your own gives you one back (up to your starting lives). The last one standing wins.",
-       "figure": "img/rules/3fef91c7e65.webp"
+       "figure": "img/rules/b8660273699.webp"
       }
      ]
     },
@@ -1478,12 +2032,12 @@
       {
        "title": "One number per round",
        "body": "In round 1, only 1 counts; in round 2, 2, and so on. Single, double or triple: you score its value.",
-       "figure": "img/rules/6d29eb236f6.webp"
+       "figure": "img/rules/83ff44382da.webp"
       },
       {
        "title": "Shanghai!",
        "body": "Single, double and triple of the round's number in the same turn: that's a Shanghai, instant win. Otherwise, the best total at the end wins.",
-       "figure": "img/rules/4ef6f1102cd.webp"
+       "figure": "img/rules/13fe96af151.webp"
       }
      ]
     },
@@ -1501,12 +2055,12 @@
       {
        "title": "One target per round",
        "body": "Each round has its target: 20, 16, any double, 17, any triple, 18, 19 then the bull. Only darts that hit it score their value.",
-       "figure": "img/rules/14e2def68c8.webp"
+       "figure": "img/rules/e79eef12227.webp"
       },
       {
        "title": "Don't miss",
        "body": "No dart on the target during your turn? Your score is halved. Highest total at the end wins.",
-       "figure": "img/rules/6dbd6897344.webp"
+       "figure": "img/rules/80fe71aac30.webp"
       }
      ]
     },
@@ -1524,12 +2078,12 @@
       {
        "title": "One hole per round",
        "body": "On hole 1, aim at 1; on hole 2, at 2, and so on. Your best dart of the turn sets your score: triple 1 stroke, double 2, single 3, miss 5.",
-       "figure": "img/rules/6008d3b4413.webp"
+       "figure": "img/rules/0d8e867d1d6.webp"
       },
       {
        "title": "Fewest strokes",
        "body": "A triple ends the hole right away. After 9 holes, the lowest total wins.",
-       "figure": "img/rules/bde4505d99f.webp"
+       "figure": "img/rules/e646118896d.webp"
       }
      ]
     },
@@ -1547,27 +2101,27 @@
       {
        "title": "Your territory",
        "body": "Everyone starts with one number and 3 lives, in their colour on the board. If it falls, you are out.",
-       "figure": "img/rules/c994ab4891b.webp"
+       "figure": "img/rules/d0d1b5db5ca.webp"
       },
       {
        "title": "Expand",
        "body": "Aim at a number next to your territories, here the 9 or the 5 beside the 12: it becomes yours with 1 life for a single, 2 for a double, 3 for a treble. Hitting one of your territories gives it as many lives back (3 at most).",
-       "figure": "img/rules/061d040ba3f.webp"
+       "figure": "img/rules/d4c536e7d0d.webp"
       },
       {
        "title": "Attacking",
        "body": "An enemy territory next to yours loses 1 life per hit, 2 for a double, 3 for a triple. Emptied exactly, it becomes free again; with extra hits, it is yours with the surplus (at 1 life: a single frees it, a double takes it with 1 life, a triple with 2). If it was their starting number, the opponent is out.",
-       "figure": "img/rules/cdd1aba35c7.webp"
+       "figure": "img/rules/81dae93f331.webp"
       },
       {
        "title": "The bull",
        "body": "The bull has 2 lives at most: the 25 is worth 1, the centre (50) is worth 2. It is taken and attacked like a territory. Whoever holds it can aim at any number.",
-       "figure": "img/rules/0276628a26d.webp"
+       "figure": "img/rules/0547c31c4e.webp"
       },
       {
        "title": "Winning",
        "body": "The last player standing wins. With a time limit, the highest score wins: the lives of all your territories added up (on a tie, the most territories).",
-       "figure": "img/rules/f541c6e45c7.webp"
+       "figure": "img/rules/d9f2f91be3a.webp"
       }
      ]
     }
@@ -2520,6 +3074,199 @@
     }
    ]
   },
+  "dwarfKing": {
+   "label": "The Dwarf King",
+   "tagline": "7 hands, a new quest every time",
+   "variants": [
+    {
+     "title": "The Dwarf King",
+     "facts": {
+      "players": "3 to 5 players",
+      "duration": "30 to 40 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "The Dwarf King game (cards and Quest tiles)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "3 to 5 players, over 7 hands. A trick-taking game where the goal changes every hand: a quest says what earns crowns and what costs them. After the 7th hand, whoever has the most crowns becomes the Dwarf King."
+      },
+      {
+       "title": "One quest per hand",
+       "body": "At the start of each hand, a Quest tile is turned over. It says how to score crowns during that hand, for example:",
+       "points": [
+        "+2 crowns for each of the last four tricks;",
+        "+1 crown per knight collected, −1 per dwarf;",
+        "+2 crowns per trick in your longest run of tricks won in a row."
+       ]
+      },
+      {
+       "title": "The tricks",
+       "body": "Follow the suit led if you can; the highest card of that suit wins the trick, unless a special card says otherwise. Read the special cards carefully: they change a trick, or the whole hand.",
+       "tip": "The game itself says who deals and who leads: Scoroo only counts the crowns."
+      },
+      {
+       "title": "Scoring",
+       "body": "At the end of the hand, everyone counts their crowns according to the quest, sometimes negative, and enters them in Scoroo. Totals add up hand after hand."
+      }
+     ]
+    }
+   ]
+  },
+  "phase10": {
+   "label": "Phase 10",
+   "tagline": "Ten phases to complete, one after another",
+   "variants": [
+    {
+     "title": "Phase 10",
+     "facts": {
+      "players": "2 to 6 players",
+      "duration": "45 to 60 min",
+      "level": 1,
+      "levelLabel": "Easy",
+      "age": "Ages 7+",
+      "equipment": "The Phase 10 game (108 cards)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "2 to 6 players, 10 cards each. There are 10 phases to complete, always in order: you only move on once you have laid yours down. The first to complete phase 10 wins; if several do it in the same round, the lowest total wins."
+      },
+      {
+       "title": "The phases",
+       "body": "A set: cards of the same number. A run: cards in sequence, in any colours.",
+       "figure": "img/rules/a9343ac9b49.webp"
+      },
+      {
+       "title": "On your turn",
+       "body": "Draw a card, from the deck or the discard pile, then end by discarding one. In between:",
+       "points": [
+        "lay down your phase, all at once and only once per round;",
+        "once your phase is down, add to the combinations on the table, yours or anyone else’s."
+       ]
+      },
+      {
+       "title": "Wild and Skip cards",
+       "body": "A Wild replaces any card. Discard a Skip at the end of your turn: choose a player, who misses their next turn.",
+       "figure": "img/rules/e9e1092fe76.webp"
+      },
+      {
+       "title": "End of round",
+       "body": "As soon as a player has no cards left, the round ends and they score 0. The others count what is left in their hand:",
+       "tip": "Phase laid down: you try the next one in the following round. If not, you try the same one again. Scoroo remembers where everyone is.",
+       "figure": "img/rules/d45d7322b8e.webp"
+      }
+     ]
+    }
+   ]
+  },
+  "barbu": {
+   "label": "Barbu",
+   "tagline": "One contract per round, and beware the king of hearts",
+   "variants": [
+    {
+     "title": "French Barbu",
+     "facts": {
+      "players": "3 to 8 players",
+      "duration": "45 to 90 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "A 32-card deck (52 cards with 5 or more players)"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "The Barbu, “the bearded one”, is the king of hearts: the card nobody wants. With 3 to 8 players, you play tricks, but every round has its contract, usually something to avoid. At the end, the highest total wins.",
+       "figure": "img/rules/903070c045c.webp"
+      },
+      {
+       "title": "Calling a contract",
+       "body": "One player looks at their cards and picks the contract for the round; next time it’s the player on their left. Everyone has to call every contract once: don’t save the hardest ones for last.",
+       "tip": "In Scoroo, “Contracts” shows what each one is worth and which are still to be called."
+      },
+      {
+       "title": "Playing the tricks",
+       "body": "The player who calls leads. You must follow suit; if you can’t, discard whatever you like. The highest card of the suit led wins the trick, and its owner leads the next one. No trumps, except in the contract of that name.",
+       "points": [
+        "Everyone gets the same number of cards; the lowest spare ones are set aside.",
+        "In the Hearts and Barbu contracts, leading a heart is often forbidden while you still hold anything else. Agree on it beforehand.",
+        "Not being able to follow suit is a stroke of luck: it’s your chance to give someone a queen or the Barbu."
+       ]
+      },
+      {
+       "title": "The contracts",
+       "body": "",
+       "tip": "Taking everything pays off: whoever takes every trick, every heart or every queen in a contract scores 40 points instead of losing any.",
+       "figure": "img/rules/93baaced658.webp"
+      },
+      {
+       "title": "Dominoes",
+       "body": "No tricks here: cards are laid on the table, as in dominoes. The player who calls picks the starting rank and lays one, a jack for example. Then everyone plays a card next to another of its suit, up or down, or opens a new suit with the starting rank. Can’t play? Pass. Only the order in which players run out of cards counts.",
+       "figure": "img/rules/06bd93857ba.webp",
+       "caption": "Extend the line at either end, or open another one"
+      },
+      {
+       "title": "Salad",
+       "body": "All the penalties in a single round: the queen of hearts costs you as a queen and as a heart. Better call it with a very low hand."
+      }
+     ]
+    },
+    {
+     "title": "Club Barbu",
+     "facts": {
+      "players": "4 players",
+      "duration": "60 to 120 min",
+      "level": 3,
+      "levelLabel": "Hard",
+      "age": "Ages 12+",
+      "equipment": "A 52-card deck"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "The Barbu, “the bearded one”, is the king of hearts: the card nobody wants. With 4 players and 52 cards, you play tricks as in whist, but every round has its contract, usually something to avoid. At the end, the highest total wins.",
+       "figure": "img/rules/903070c045c.webp"
+      },
+      {
+       "title": "Calling a contract",
+       "body": "One player looks at their cards and picks the contract for the round; next time it’s the player on their left. Everyone has to call every contract once: don’t save the hardest ones for last.",
+       "tip": "In Scoroo, “Contracts” shows what each one is worth and which are still to be called."
+      },
+      {
+       "title": "Playing the tricks",
+       "body": "The player who calls leads. You must follow suit; if you can’t, discard whatever you like. The highest card of the suit led wins the trick, and its owner leads the next one. No trumps, except in the contract of that name.",
+       "points": [
+        "Everyone gets the same number of cards; the lowest spare ones are set aside.",
+        "In the Hearts and Barbu contracts, leading a heart is often forbidden while you still hold anything else. Agree on it beforehand.",
+        "Not being able to follow suit is a stroke of luck: it’s your chance to give someone a queen or the Barbu."
+       ]
+      },
+      {
+       "title": "The contracts",
+       "body": "",
+       "figure": "img/rules/4123e50d246.webp"
+      },
+      {
+       "title": "Dominoes",
+       "body": "No tricks here: cards are laid on the table, as in dominoes. The player who calls picks the starting rank and lays one, a jack for example. Then everyone plays a card next to another of its suit, up or down, or opens a new suit with the starting rank. Can’t play? Pass. Only the order in which players run out of cards counts.",
+       "figure": "img/rules/06bd93857ba.webp",
+       "caption": "Extend the line at either end, or open another one"
+      },
+      {
+       "title": "Doubling",
+       "body": "Before the first card, anyone may double one or more players: they bet they’ll do better. At the end of the round, the difference between their two scores is added to the better one and taken from the other. If the doubled player redoubles, the difference counts twice.",
+       "points": [
+        "In contracts where you score points, only the player who calls can be doubled.",
+        "Example: Léa doubled Tom. Léa gets −6, Tom −20: the difference is 14. Léa ends up with +8 and Tom with −34."
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "scrabble": {
    "label": "Scrabble",
    "tagline": "Word by word, letters left at the end",
@@ -2605,6 +3352,367 @@
     }
    ]
   },
+  "harmonies": {
+   "label": "Harmonies",
+   "tagline": "Landscapes and animals, scored for you",
+   "variants": [
+    {
+     "title": "Harmonies, side A",
+     "facts": {
+      "players": "1 to 4 players",
+      "duration": "30 to 45 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "The Harmonies game"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "Everyone builds a landscape by stacking wooden tokens and settles animals in it. Most points at the end wins."
+      },
+      {
+       "title": "On your turn",
+       "body": "Take the three tokens from one of the five spaces on the central board and place them all on your own board.",
+       "points": [
+        "You may also take an Animal card: one per turn, four at most in front of you.",
+        "As soon as a landscape matches the pattern on one of your cards, place one of its cubes there. As many cubes as you like, at any time during your turn.",
+        "Nothing goes on top of a cube, and a placed token never moves."
+       ]
+      },
+      {
+       "title": "Stacking tokens",
+       "body": "Three tokens high at most, and not in just any order.",
+       "points": [
+        "Tree: green foliage, on its own or on one or two brown trunks.",
+        "Mountain: one to three grey tokens.",
+        "Building: a red token on a grey, a brown or another red one.",
+        "Fields and water: always flat, a single token."
+       ],
+       "figure": "img/rules/975b5459253.webp"
+      },
+      {
+       "title": "Trees",
+       "body": "The taller the tree, the more it scores. A trunk without foliage is worth nothing.",
+       "figure": "img/rules/f1d51c868fb.webp"
+      },
+      {
+       "title": "Mountains",
+       "body": "A mountain must touch at least one other mountain. On its own, it scores 0.",
+       "figure": "img/rules/1c705b38529.webp"
+      },
+      {
+       "title": "Fields",
+       "body": "Each group of at least two yellow tokens scores 5 points, whatever its size. Two small fields beat one big one.",
+       "figure": "img/rules/9a335df11b9.webp"
+      },
+      {
+       "title": "Buildings",
+       "body": "5 points per building surrounded by at least three different colours. Only the top token counts."
+      },
+      {
+       "title": "Water: the river",
+       "body": "Only your longest river counts. Follow it from end to end by the shortest path and count its tokens.",
+       "figure": "img/rules/4d3aadbd4a5.webp"
+      },
+      {
+       "title": "Animal cards",
+       "body": "Each card scores the points shown on its lowest slot that no longer has a cube. With no cube placed, it is worth 0.",
+       "tip": "In Scoroo, tap the value of each card: it adds them up for you."
+      },
+      {
+       "title": "Nature’s Spirits",
+       "body": "At the start, everyone gets two Spirit cards and keeps one. Its cube is placed like an animal’s; without it, the Spirit scores nothing. Its points come on top of the landscapes."
+      },
+      {
+       "title": "End of the game",
+       "body": "When the bag is empty as you refill the central board, or when a player has two or fewer empty spaces at the end of their turn. Finish the round.",
+       "tip": "If tied, whoever placed the most Animal cubes wins. Still tied: the win is shared."
+      },
+      {
+       "title": "Playing solo",
+       "body": "Three token spaces and three Animal cards. Your score turns into suns: the first at 40 points, the eighth at 160. Side A adds one, and playing without a Spirit adds two."
+      },
+      {
+       "title": "Pulse mini-expansion",
+       "body": "It adds Animal cards and changes nothing about scoring: play it without setting anything."
+      }
+     ]
+    },
+    {
+     "title": "Harmonies, side B",
+     "facts": {
+      "players": "1 to 4 players",
+      "duration": "30 to 45 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "The Harmonies game"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "Everyone builds a landscape by stacking wooden tokens and settles animals in it. Most points at the end wins."
+      },
+      {
+       "title": "On your turn",
+       "body": "Take the three tokens from one of the five spaces on the central board and place them all on your own board.",
+       "points": [
+        "You may also take an Animal card: one per turn, four at most in front of you.",
+        "As soon as a landscape matches the pattern on one of your cards, place one of its cubes there. As many cubes as you like, at any time during your turn.",
+        "Nothing goes on top of a cube, and a placed token never moves."
+       ]
+      },
+      {
+       "title": "Stacking tokens",
+       "body": "Three tokens high at most, and not in just any order.",
+       "points": [
+        "Tree: green foliage, on its own or on one or two brown trunks.",
+        "Mountain: one to three grey tokens.",
+        "Building: a red token on a grey, a brown or another red one.",
+        "Fields and water: always flat, a single token."
+       ],
+       "figure": "img/rules/975b5459253.webp"
+      },
+      {
+       "title": "Trees",
+       "body": "The taller the tree, the more it scores. A trunk without foliage is worth nothing.",
+       "figure": "img/rules/f1d51c868fb.webp"
+      },
+      {
+       "title": "Mountains",
+       "body": "A mountain must touch at least one other mountain. On its own, it scores 0.",
+       "figure": "img/rules/1c705b38529.webp"
+      },
+      {
+       "title": "Fields",
+       "body": "Each group of at least two yellow tokens scores 5 points, whatever its size. Two small fields beat one big one.",
+       "figure": "img/rules/9a335df11b9.webp"
+      },
+      {
+       "title": "Buildings",
+       "body": "5 points per building surrounded by at least three different colours. Only the top token counts."
+      },
+      {
+       "title": "Water: islands",
+       "body": "Water splits your board into islands. Each area cut off from the others by water scores 5 points, and there is always at least one."
+      },
+      {
+       "title": "Animal cards",
+       "body": "Each card scores the points shown on its lowest slot that no longer has a cube. With no cube placed, it is worth 0.",
+       "tip": "In Scoroo, tap the value of each card: it adds them up for you."
+      },
+      {
+       "title": "Nature’s Spirits",
+       "body": "At the start, everyone gets two Spirit cards and keeps one. Its cube is placed like an animal’s; without it, the Spirit scores nothing. Its points come on top of the landscapes."
+      },
+      {
+       "title": "End of the game",
+       "body": "When the bag is empty as you refill the central board, or when a player has two or fewer empty spaces at the end of their turn. Finish the round.",
+       "tip": "If tied, whoever placed the most Animal cubes wins. Still tied: the win is shared."
+      },
+      {
+       "title": "Playing solo",
+       "body": "Three token spaces and three Animal cards. Your score turns into suns: the first at 40 points, the eighth at 160. Side A adds one, and playing without a Spirit adds two."
+      },
+      {
+       "title": "Pulse mini-expansion",
+       "body": "It adds Animal cards and changes nothing about scoring: play it without setting anything."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, side C",
+     "facts": {
+      "players": "1 to 4 players",
+      "duration": "30 to 45 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "The Harmonies game"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "Everyone builds a landscape by stacking wooden tokens and settles animals in it. Most points at the end wins."
+      },
+      {
+       "title": "On your turn",
+       "body": "Take the three tokens from one of the five spaces on the central board and place them all on your own board.",
+       "points": [
+        "You may also take an Animal card: one per turn, four at most in front of you.",
+        "As soon as a landscape matches the pattern on one of your cards, place one of its cubes there. As many cubes as you like, at any time during your turn.",
+        "Nothing goes on top of a cube, and a placed token never moves."
+       ]
+      },
+      {
+       "title": "Stacking tokens",
+       "body": "Three tokens high at most, and not in just any order.",
+       "points": [
+        "Tree: green foliage, on its own or on one or two brown trunks.",
+        "Mountain: one to three grey tokens.",
+        "Building: a red token on a grey, a brown or another red one.",
+        "Fields and water: always flat, a single token."
+       ],
+       "figure": "img/rules/975b5459253.webp"
+      },
+      {
+       "title": "Trees",
+       "body": "The taller the tree, the more it scores. A trunk without foliage is worth nothing.",
+       "figure": "img/rules/f1d51c868fb.webp"
+      },
+      {
+       "title": "Mountains",
+       "body": "A mountain must touch at least one other mountain. On its own, it scores 0.",
+       "figure": "img/rules/1c705b38529.webp"
+      },
+      {
+       "title": "Fields",
+       "body": "Each group of at least two yellow tokens scores 5 points, whatever its size. Two small fields beat one big one.",
+       "figure": "img/rules/9a335df11b9.webp"
+      },
+      {
+       "title": "Buildings",
+       "body": "8 points per building surrounded by at least four different colours. Only the top token counts."
+      },
+      {
+       "title": "Water: the river",
+       "body": "Only your longest river counts. Follow it from end to end by the shortest path and count its tokens.",
+       "figure": "img/rules/4d3aadbd4a5.webp"
+      },
+      {
+       "title": "Side C (Crescendo)",
+       "body": "The board has no centre space, and buildings are harder to score but worth more."
+      },
+      {
+       "title": "Animal cards",
+       "body": "Each card scores the points shown on its lowest slot that no longer has a cube. With no cube placed, it is worth 0.",
+       "tip": "In Scoroo, tap the value of each card: it adds them up for you."
+      },
+      {
+       "title": "Nature’s Spirits",
+       "body": "At the start, everyone gets two Spirit cards and keeps one. Its cube is placed like an animal’s; without it, the Spirit scores nothing. Its points come on top of the landscapes."
+      },
+      {
+       "title": "Sanctuaries",
+       "body": "Around each completed sanctuary, count 3 points per neighbouring token in one of its two colours. Only the top token counts."
+      },
+      {
+       "title": "Whispers",
+       "body": "A Whisper cube scores 5 points if it shares its space with an animal or Spirit cube, and 2 points if it is alone."
+      },
+      {
+       "title": "End of the game",
+       "body": "When the bag is empty as you refill the central board, or when a player has two or fewer empty spaces at the end of their turn. Finish the round.",
+       "tip": "If tied, whoever placed the most Animal cubes wins. Still tied: the win is shared."
+      },
+      {
+       "title": "Playing solo",
+       "body": "Three token spaces and three Animal cards. Your score turns into suns: the first at 40 points, the eighth at 160. Side A adds one, and playing without a Spirit adds two."
+      },
+      {
+       "title": "Pulse mini-expansion",
+       "body": "It adds Animal cards and changes nothing about scoring: play it without setting anything."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, side D",
+     "facts": {
+      "players": "1 to 4 players",
+      "duration": "30 to 45 min",
+      "level": 2,
+      "levelLabel": "Medium",
+      "age": "Ages 10+",
+      "equipment": "The Harmonies game"
+     },
+     "sections": [
+      {
+       "title": "The basics",
+       "body": "Everyone builds a landscape by stacking wooden tokens and settles animals in it. Most points at the end wins."
+      },
+      {
+       "title": "On your turn",
+       "body": "Take the three tokens from one of the five spaces on the central board and place them all on your own board.",
+       "points": [
+        "You may also take an Animal card: one per turn, four at most in front of you.",
+        "As soon as a landscape matches the pattern on one of your cards, place one of its cubes there. As many cubes as you like, at any time during your turn.",
+        "Nothing goes on top of a cube, and a placed token never moves."
+       ]
+      },
+      {
+       "title": "Stacking tokens",
+       "body": "Three tokens high at most, and not in just any order.",
+       "points": [
+        "Tree: green foliage, on its own or on one or two brown trunks.",
+        "Mountain: one to three grey tokens.",
+        "Building: a red token on a grey, a brown or another red one.",
+        "Fields and water: always flat, a single token."
+       ],
+       "figure": "img/rules/975b5459253.webp"
+      },
+      {
+       "title": "Trees",
+       "body": "A tree on a space that is still arid scores nothing. Neither does a trunk without foliage.",
+       "figure": "img/rules/f855c29ca14.webp"
+      },
+      {
+       "title": "Mountains",
+       "body": "A mountain must touch at least one other mountain. On its own, it scores 0.",
+       "figure": "img/rules/1c705b38529.webp"
+      },
+      {
+       "title": "Fields",
+       "body": "Each group of at least two yellow tokens scores 6 points if at least one of them is on an ordinary space. Two small fields beat one big one.",
+       "figure": "img/rules/22978aac192.webp"
+      },
+      {
+       "title": "Buildings",
+       "body": "5 points per building surrounded by at least three different colours. Only the top token counts."
+      },
+      {
+       "title": "Water: the river",
+       "body": "Only your longest river counts. Follow it from end to end by the shortest path and count its tokens.",
+       "figure": "img/rules/4d3aadbd4a5.webp"
+      },
+      {
+       "title": "Side D (Crescendo)",
+       "body": "An arid space becomes ordinary as soon as a water token is placed next to it. Trees and fields are worth more."
+      },
+      {
+       "title": "Animal cards",
+       "body": "Each card scores the points shown on its lowest slot that no longer has a cube. With no cube placed, it is worth 0.",
+       "tip": "In Scoroo, tap the value of each card: it adds them up for you."
+      },
+      {
+       "title": "Nature’s Spirits",
+       "body": "At the start, everyone gets two Spirit cards and keeps one. Its cube is placed like an animal’s; without it, the Spirit scores nothing. Its points come on top of the landscapes."
+      },
+      {
+       "title": "Sanctuaries",
+       "body": "Around each completed sanctuary, count 3 points per neighbouring token in one of its two colours. Only the top token counts."
+      },
+      {
+       "title": "Whispers",
+       "body": "A Whisper cube scores 5 points if it shares its space with an animal or Spirit cube, and 2 points if it is alone."
+      },
+      {
+       "title": "End of the game",
+       "body": "When the bag is empty as you refill the central board, or when a player has two or fewer empty spaces at the end of their turn. Finish the round.",
+       "tip": "If tied, whoever placed the most Animal cubes wins. Still tied: the win is shared."
+      },
+      {
+       "title": "Playing solo",
+       "body": "Three token spaces and three Animal cards. Your score turns into suns: the first at 40 points, the eighth at 160. Side A adds one, and playing without a Spirit adds two."
+      },
+      {
+       "title": "Pulse mini-expansion",
+       "body": "It adds Animal cards and changes nothing about scoring: play it without setting anything."
+      }
+     ]
+    }
+   ]
+  },
   "qwixx": {
    "label": "Qwixx",
    "tagline": "Four colours, a sheet each",
@@ -2678,17 +3786,17 @@
       {
        "title": "Bajar a 0",
        "body": "Todos empiezan en 501. Cada dardo resta sus puntos; gana el primero que llegue justo a 0.",
-       "figure": "img/rules/400fa809592.webp"
+       "figure": "img/rules/b8094e40115.webp"
       },
       {
        "title": "Dobles y triples",
        "body": "El anillo exterior cuenta doble y el del medio, triple. En el centro, el bull: 25, y 50 en pleno centro.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       },
       {
        "title": "Terminar la partida",
        "body": "El último dardo debe ser un doble (o el bull). ¿Te quedan 40? Apunta al doble 20. Si bajas de 0 o te quedas en 1, se anula el turno: es un bust.",
-       "figure": "img/rules/50e1f0e390d.webp"
+       "figure": "img/rules/d16641918e1.webp"
       }
      ]
     },
@@ -2711,12 +3819,12 @@
       {
        "title": "Cerrar un número",
        "body": "Hacen falta 3 marcas para cerrar un número: un simple da 1, un doble 2, un triple 3.",
-       "figure": "img/rules/38b8fff36a.webp"
+       "figure": "img/rules/f5bbcb73ed9.webp"
       },
       {
        "title": "Sumar puntos",
        "body": "Cuando cierras un número, cada impacto en él suma su valor mientras algún rival no lo haya cerrado. Para ganar: ciérralo todo con al menos tantos puntos como los demás.",
-       "figure": "img/rules/32590a948cf.webp"
+       "figure": "img/rules/2a2fce61256.webp"
       }
      ]
     },
@@ -2734,12 +3842,12 @@
       {
        "title": "El total más alto",
        "body": "En 10 turnos de 3 dardos, cada dardo suma su valor. Gana el total más alto.",
-       "figure": "img/rules/ee0633e9840.webp"
+       "figure": "img/rules/7875974f445.webp"
       },
       {
        "title": "Dobles y triples",
        "body": "El anillo exterior cuenta doble y el del medio, triple. En el centro, el bull: 25, y 50 en pleno centro.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       }
      ]
     },
@@ -2757,12 +3865,12 @@
       {
        "title": "Del 1 al 20",
        "body": "Acierta en el 1, luego en el 2, y así hasta el 20. Gana el primero en terminar.",
-       "figure": "img/rules/15452b4cf40.webp"
+       "figure": "img/rules/8f97f315e9b.webp"
       },
       {
        "title": "El bull para terminar",
        "body": "Después del 20, hay que acertar en el bull para terminar.",
-       "figure": "img/rules/37d2d451e69.webp"
+       "figure": "img/rules/cbf06d18e07.webp"
       }
      ]
     },
@@ -2780,17 +3888,17 @@
       {
        "title": "Tu número",
        "body": "Cada jugador recibe un número al azar, que aparece en su tarjeta.",
-       "figure": "img/rules/a396a7882f7.webp"
+       "figure": "img/rules/e521cbfc22f.webp"
       },
       {
        "title": "Cargarse",
        "body": "Acierta 3 veces en tu número para ser killer: un simple cuenta 1, un doble 2, un triple 3.",
-       "figure": "img/rules/470fcbd1a45.webp"
+       "figure": "img/rules/6da45efa724.webp"
       },
       {
        "title": "Atacar",
        "body": "Como killer, cada impacto en el número de un rival le quita una vida, y acertar en el tuyo te devuelve una (sin pasar de tus vidas iniciales). Gana el último que quede vivo.",
-       "figure": "img/rules/3fef91c7e65.webp"
+       "figure": "img/rules/b8660273699.webp"
       }
      ]
     },
@@ -2808,12 +3916,12 @@
       {
        "title": "Un número por ronda",
        "body": "En la ronda 1 solo cuenta el 1; en la ronda 2, el 2, etc. Simple, doble o triple: sumas su valor.",
-       "figure": "img/rules/6d29eb236f6.webp"
+       "figure": "img/rules/83ff44382da.webp"
       },
       {
        "title": "¡Shanghai!",
        "body": "Simple, doble y triple del número de la ronda en el mismo turno: es un Shanghai, victoria inmediata. Si no, gana el mejor total al final.",
-       "figure": "img/rules/4ef6f1102cd.webp"
+       "figure": "img/rules/13fe96af151.webp"
       }
      ]
     },
@@ -2831,12 +3939,12 @@
       {
        "title": "Un objetivo por ronda",
        "body": "Cada ronda tiene su objetivo: 20, 16, un doble, 17, un triple, 18, 19 y luego el bull. Solo suman los dardos que lo aciertan.",
-       "figure": "img/rules/14e2def68c8.webp"
+       "figure": "img/rules/e79eef12227.webp"
       },
       {
        "title": "No fallar",
        "body": "¿Ningún dardo en el objetivo durante tu turno? Tu puntuación se divide entre 2. Gana el total más alto al final.",
-       "figure": "img/rules/6dbd6897344.webp"
+       "figure": "img/rules/80fe71aac30.webp"
       }
      ]
     },
@@ -2854,12 +3962,12 @@
       {
        "title": "Un hoyo por ronda",
        "body": "En el hoyo 1, apunta al 1; en el hoyo 2, al 2, etc. Tu mejor dardo del turno marca tu puntuación: triple 1 golpe, doble 2, simple 3, fuera 5.",
-       "figure": "img/rules/6008d3b4413.webp"
+       "figure": "img/rules/0d8e867d1d6.webp"
       },
       {
        "title": "Menos golpes",
        "body": "Un triple termina el hoyo al instante. Tras 9 hoyos, gana el total más bajo.",
-       "figure": "img/rules/bde4505d99f.webp"
+       "figure": "img/rules/e646118896d.webp"
       }
      ]
     },
@@ -2877,27 +3985,27 @@
       {
        "title": "Tu territorio",
        "body": "Cada uno empieza con un número y 3 vidas, de su color en la diana. Si cae, quedas eliminado.",
-       "figure": "img/rules/c994ab4891b.webp"
+       "figure": "img/rules/d0d1b5db5ca.webp"
       },
       {
        "title": "Ampliarse",
        "body": "Apunta a un número vecino de tus territorios, aquí el 9 o el 5 junto al 12: pasa a ser tuyo con 1 vida en simple, 2 en doble y 3 en triple. Acertar uno de tus territorios le devuelve otras tantas vidas (3 como máximo).",
-       "figure": "img/rules/061d040ba3f.webp"
+       "figure": "img/rules/d4c536e7d0d.webp"
       },
       {
        "title": "Atacar",
        "body": "Un territorio rival vecino de los tuyos pierde 1 vida por impacto, 2 con un doble, 3 con un triple. Vaciado justo, vuelve a quedar libre; con impactos de sobra, pasa a ser tuyo con ese excedente (con 1 vida: el simple lo libera, el doble lo gana con 1 vida, el triple con 2). Si era su número de salida, el rival queda eliminado.",
-       "figure": "img/rules/cdd1aba35c7.webp"
+       "figure": "img/rules/81dae93f331.webp"
       },
       {
        "title": "El bull",
        "body": "El bull tiene 2 vidas como máximo: el 25 vale 1, el centro (50) vale 2. Se gana y se ataca como un territorio. Quien lo tiene puede apuntar a cualquier número.",
-       "figure": "img/rules/0276628a26d.webp"
+       "figure": "img/rules/0547c31c4e.webp"
       },
       {
        "title": "La victoria",
        "body": "Gana el último jugador en pie. Con tiempo limitado, gana la mayor puntuación: las vidas de todos tus territorios sumadas (en caso de empate, más territorios).",
-       "figure": "img/rules/f541c6e45c7.webp"
+       "figure": "img/rules/d9f2f91be3a.webp"
       }
      ]
     }
@@ -3850,6 +4958,199 @@
     }
    ]
   },
+  "dwarfKing": {
+   "label": "El Rey de los Enanos",
+   "tagline": "7 manos, una nueva misión cada vez",
+   "variants": [
+    {
+     "title": "El Rey de los Enanos",
+     "facts": {
+      "players": "3 a 5 jugadores",
+      "duration": "30 a 40 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "El juego El Rey de los Enanos (cartas y losetas de Misión)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "De 3 a 5 jugadores, en 7 manos. Un juego de bazas en el que el objetivo cambia en cada mano: una misión dice qué da coronas y qué las quita. Tras la 7.ª mano, quien tenga más coronas se convierte en el Rey de los Enanos."
+      },
+      {
+       "title": "Una misión por mano",
+       "body": "Al principio de cada mano se gira una loseta de Misión. Indica cómo ganar coronas en esa mano, por ejemplo:",
+       "points": [
+        "+2 coronas por cada una de las cuatro últimas bazas;",
+        "+1 corona por caballero recogido, −1 por enano;",
+        "+2 coronas por baza en tu racha más larga de bazas ganadas seguidas."
+       ]
+      },
+      {
+       "title": "Las bazas",
+       "body": "Sigue el palo pedido si puedes; la carta más alta de ese palo gana la baza, salvo que una carta especial diga lo contrario. Lee bien las cartas especiales: cambian una baza o toda la mano.",
+       "tip": "El propio juego indica quién reparte y quién empieza: Scoroo solo cuenta las coronas."
+      },
+      {
+       "title": "Puntuar",
+       "body": "Al final de la mano, cada uno cuenta sus coronas según la misión, a veces en negativo, y las anota en Scoroo. Los totales se suman mano tras mano."
+      }
+     ]
+    }
+   ]
+  },
+  "phase10": {
+   "label": "Phase 10",
+   "tagline": "Diez fases que superar, una tras otra",
+   "variants": [
+    {
+     "title": "Phase 10",
+     "facts": {
+      "players": "2 a 6 jugadores",
+      "duration": "45 a 60 min",
+      "level": 1,
+      "levelLabel": "Fácil",
+      "age": "Desde 7 años",
+      "equipment": "El juego Phase 10 (108 cartas)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "De 2 a 6 jugadores, 10 cartas cada uno. Hay 10 fases que superar, siempre en orden: solo pasas a la siguiente cuando has bajado la tuya. Gana el primero en superar la fase 10; si son varios en la misma ronda, gana el total más bajo."
+      },
+      {
+       "title": "Las fases",
+       "body": "Un grupo: cartas del mismo número. Una escalera: cartas consecutivas, de cualquier color.",
+       "figure": "img/rules/e33b5efc98.webp"
+      },
+      {
+       "title": "En tu turno",
+       "body": "Roba una carta, del mazo o del descarte, y termina tirando una. Entre medias:",
+       "points": [
+        "baja tu fase, de una sola vez y solo una vez por ronda;",
+        "con tu fase ya bajada, completa las combinaciones de la mesa, tuyas o de los demás."
+       ]
+      },
+      {
+       "title": "Comodines y cartas de salto",
+       "body": "El comodín sustituye a cualquier carta. La carta de salto se tira al final de tu turno: elige a un jugador, que pierde el suyo.",
+       "figure": "img/rules/e9e1092fe76.webp"
+      },
+      {
+       "title": "Fin de la ronda",
+       "body": "En cuanto un jugador se queda sin cartas, la ronda termina y anota 0. Los demás cuentan lo que les queda en la mano:",
+       "tip": "Fase bajada: en la siguiente ronda intentas la próxima. Si no, repites la misma. Scoroo recuerda por dónde va cada uno.",
+       "figure": "img/rules/c467e5c3e41.webp"
+      }
+     ]
+    }
+   ]
+  },
+  "barbu": {
+   "label": "Barbu",
+   "tagline": "Un contrato por ronda, y ojo con el rey de corazones",
+   "variants": [
+    {
+     "title": "Barbu clásico",
+     "facts": {
+      "players": "3 a 8 jugadores",
+      "duration": "45 a 90 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "Una baraja de 32 cartas (52 a partir de 5 jugadores)"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "El Barbu, «el barbudo», es el rey de corazones: la carta que nadie quiere. De 3 a 8 jugadores se juegan bazas, pero cada ronda tiene su contrato, casi siempre algo que evitar. Al final gana el total más alto.",
+       "figure": "img/rules/4000993d33.webp"
+      },
+      {
+       "title": "Anunciar un contrato",
+       "body": "Un jugador mira sus cartas y elige el contrato de la ronda; la vez siguiente le toca al de su izquierda. Cada uno debe anunciar todos los contratos una vez: no dejes los más difíciles para el final.",
+       "tip": "En Scoroo, «Contratos» recuerda cuánto vale cada uno y cuáles quedan por anunciar."
+      },
+      {
+       "title": "Jugar las bazas",
+       "body": "Sale quien anuncia. Hay que asistir al palo; si no se puede, se descarta lo que se quiera. La carta más alta del palo de salida gana la baza, y su dueño sale en la siguiente. No hay triunfo, salvo en el contrato del mismo nombre.",
+       "points": [
+        "Se reparten las mismas cartas a cada uno; las más bajas que sobran se apartan.",
+        "En los contratos Corazones y Barbu, a menudo no se puede salir de corazón mientras quede otra cosa en la mano. Acordadlo antes.",
+        "No poder asistir es una suerte: es el momento de darle a otro una dama o el Barbu."
+       ]
+      },
+      {
+       "title": "Los contratos",
+       "body": "",
+       "tip": "Llevárselo todo tiene premio: quien se queda con todas las bazas, todos los corazones o todas las damas del contrato gana 40 puntos en vez de perderlos.",
+       "figure": "img/rules/b2cec77f37f.webp"
+      },
+      {
+       "title": "El Dominó",
+       "body": "Aquí no hay bazas: las cartas se ponen en la mesa, como en el dominó. Quien anuncia elige el valor inicial y pone una carta, por ejemplo la jota. Después, cada uno pone una carta junto a otra de su palo, hacia arriba o hacia abajo, o abre otro palo con el valor inicial. ¿No puedes jugar? Pasas. Solo cuenta el orden en que cada uno se queda sin cartas.",
+       "figure": "img/rules/08319ee7b07.webp",
+       "caption": "Se sigue la línea por los dos lados o se abre otra"
+      },
+      {
+       "title": "La Ensalada",
+       "body": "Todas las penalizaciones en una sola ronda: la dama de corazones cuesta como dama y como corazón. Mejor anunciarla con cartas muy bajas."
+      }
+     ]
+    },
+    {
+     "title": "Barbu de club",
+     "facts": {
+      "players": "4 jugadores",
+      "duration": "60 a 120 min",
+      "level": 3,
+      "levelLabel": "Difícil",
+      "age": "Desde 12 años",
+      "equipment": "Una baraja de 52 cartas"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "El Barbu, «el barbudo», es el rey de corazones: la carta que nadie quiere. Con 4 jugadores y 52 cartas se juegan bazas como en el whist, pero cada ronda tiene su contrato, casi siempre algo que evitar. Al final gana el total más alto.",
+       "figure": "img/rules/4000993d33.webp"
+      },
+      {
+       "title": "Anunciar un contrato",
+       "body": "Un jugador mira sus cartas y elige el contrato de la ronda; la vez siguiente le toca al de su izquierda. Cada uno debe anunciar todos los contratos una vez: no dejes los más difíciles para el final.",
+       "tip": "En Scoroo, «Contratos» recuerda cuánto vale cada uno y cuáles quedan por anunciar."
+      },
+      {
+       "title": "Jugar las bazas",
+       "body": "Sale quien anuncia. Hay que asistir al palo; si no se puede, se descarta lo que se quiera. La carta más alta del palo de salida gana la baza, y su dueño sale en la siguiente. No hay triunfo, salvo en el contrato del mismo nombre.",
+       "points": [
+        "Se reparten las mismas cartas a cada uno; las más bajas que sobran se apartan.",
+        "En los contratos Corazones y Barbu, a menudo no se puede salir de corazón mientras quede otra cosa en la mano. Acordadlo antes.",
+        "No poder asistir es una suerte: es el momento de darle a otro una dama o el Barbu."
+       ]
+      },
+      {
+       "title": "Los contratos",
+       "body": "",
+       "figure": "img/rules/13a604f428d.webp"
+      },
+      {
+       "title": "El Dominó",
+       "body": "Aquí no hay bazas: las cartas se ponen en la mesa, como en el dominó. Quien anuncia elige el valor inicial y pone una carta, por ejemplo la jota. Después, cada uno pone una carta junto a otra de su palo, hacia arriba o hacia abajo, o abre otro palo con el valor inicial. ¿No puedes jugar? Pasas. Solo cuenta el orden en que cada uno se queda sin cartas.",
+       "figure": "img/rules/08319ee7b07.webp",
+       "caption": "Se sigue la línea por los dos lados o se abre otra"
+      },
+      {
+       "title": "Los contras",
+       "body": "Antes de la primera carta, cada uno puede contrar a uno o varios jugadores: apuesta a que lo hará mejor. Al final de la ronda, la diferencia entre sus dos puntuaciones se suma al mejor y se resta al otro. Si el contrado recontra, la diferencia cuenta el doble.",
+       "points": [
+        "En los contratos en los que se ganan puntos, solo se contra a quien anuncia.",
+        "Ejemplo: Léa ha contrado a Tom. Léa hace −6 y Tom −20: la diferencia es 14. Léa acaba con +8 y Tom con −34."
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "scrabble": {
    "label": "Scrabble",
    "tagline": "Palabra a palabra, letras restantes al final",
@@ -3935,6 +5236,367 @@
     }
    ]
   },
+  "harmonies": {
+   "label": "Harmonies",
+   "tagline": "Paisajes y animales, contados por ti",
+   "variants": [
+    {
+     "title": "Harmonies, cara A",
+     "facts": {
+      "players": "1 a 4 jugadores",
+      "duration": "30 a 45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "El juego Harmonies"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "Cada uno compone su paisaje apilando fichas de madera e instala animales en él. Gana quien tenga más puntos al final."
+      },
+      {
+       "title": "En tu turno",
+       "body": "Coge las tres fichas de uno de los cinco espacios del tablero central y colócalas todas en tu tablero.",
+       "points": [
+        "También puedes coger una carta de Animal: una por turno, cuatro como máximo delante de ti.",
+        "En cuanto un paisaje coincida con el dibujo de una de tus cartas, coloca encima uno de sus cubos. Tantos cubos como quieras, en cualquier momento de tu turno.",
+        "Nada se coloca sobre un cubo, y una ficha colocada ya no se mueve."
+       ]
+      },
+      {
+       "title": "Apilar las fichas",
+       "body": "Tres fichas de altura como máximo, y no de cualquier manera.",
+       "points": [
+        "Árbol: un follaje verde, solo o sobre uno o dos troncos marrones.",
+        "Montaña: de una a tres fichas grises.",
+        "Edificio: una ficha roja sobre una gris, una marrón u otra roja.",
+        "Campos y agua: siempre a ras, una sola ficha."
+       ],
+       "figure": "img/rules/be1d988c406.webp"
+      },
+      {
+       "title": "Árboles",
+       "body": "Cuanto más alto es un árbol, más puntos da. Un tronco sin follaje no vale nada.",
+       "figure": "img/rules/9184b179968.webp"
+      },
+      {
+       "title": "Montañas",
+       "body": "Una montaña debe tocar al menos otra montaña. Aislada, vale 0.",
+       "figure": "img/rules/ff1ade90580.webp"
+      },
+      {
+       "title": "Campos",
+       "body": "Cada grupo de al menos dos fichas amarillas da 5 puntos, sea cual sea su tamaño. Dos campos pequeños valen más que uno grande.",
+       "figure": "img/rules/ee3434d21e1.webp"
+      },
+      {
+       "title": "Edificios",
+       "body": "5 puntos por edificio rodeado de al menos tres colores distintos. Solo cuenta la ficha de arriba."
+      },
+      {
+       "title": "Agua: el río",
+       "body": "Solo cuenta tu río más largo. Síguelo de punta a punta por el camino más corto y cuenta sus fichas.",
+       "figure": "img/rules/98ffeb9241e.webp"
+      },
+      {
+       "title": "Cartas de Animal",
+       "body": "Cada carta da los puntos de su espacio más bajo ya sin cubo. Si no has colocado ningún cubo, vale 0.",
+       "tip": "En Scoroo, toca el valor de cada carta: la suma se hace sola."
+      },
+      {
+       "title": "Espíritus de la naturaleza",
+       "body": "Al empezar, cada uno recibe dos cartas de Espíritu y se queda una. Su cubo se coloca como el de un animal; sin él, el Espíritu no da nada. Sus puntos se suman a los de los paisajes."
+      },
+      {
+       "title": "Fin de la partida",
+       "body": "Cuando la bolsa está vacía al rellenar el tablero central, o cuando a un jugador le quedan dos casillas vacías o menos al final de su turno. Se termina la ronda.",
+       "tip": "En caso de empate, gana quien haya colocado más cubos de Animal. Si sigue el empate, la victoria se comparte."
+      },
+      {
+       "title": "Jugar en solitario",
+       "body": "Tres espacios de fichas y tres cartas de Animal. La puntuación se traduce en soles: el primero con 40 puntos, el octavo con 160. La cara A añade uno, y jugar sin Espíritu añade dos."
+      },
+      {
+       "title": "Miniexpansión Pulse",
+       "body": "Añade cartas de Animal y no cambia nada en el recuento: juégala sin ajustar nada."
+      }
+     ]
+    },
+    {
+     "title": "Harmonies, cara B",
+     "facts": {
+      "players": "1 a 4 jugadores",
+      "duration": "30 a 45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "El juego Harmonies"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "Cada uno compone su paisaje apilando fichas de madera e instala animales en él. Gana quien tenga más puntos al final."
+      },
+      {
+       "title": "En tu turno",
+       "body": "Coge las tres fichas de uno de los cinco espacios del tablero central y colócalas todas en tu tablero.",
+       "points": [
+        "También puedes coger una carta de Animal: una por turno, cuatro como máximo delante de ti.",
+        "En cuanto un paisaje coincida con el dibujo de una de tus cartas, coloca encima uno de sus cubos. Tantos cubos como quieras, en cualquier momento de tu turno.",
+        "Nada se coloca sobre un cubo, y una ficha colocada ya no se mueve."
+       ]
+      },
+      {
+       "title": "Apilar las fichas",
+       "body": "Tres fichas de altura como máximo, y no de cualquier manera.",
+       "points": [
+        "Árbol: un follaje verde, solo o sobre uno o dos troncos marrones.",
+        "Montaña: de una a tres fichas grises.",
+        "Edificio: una ficha roja sobre una gris, una marrón u otra roja.",
+        "Campos y agua: siempre a ras, una sola ficha."
+       ],
+       "figure": "img/rules/be1d988c406.webp"
+      },
+      {
+       "title": "Árboles",
+       "body": "Cuanto más alto es un árbol, más puntos da. Un tronco sin follaje no vale nada.",
+       "figure": "img/rules/9184b179968.webp"
+      },
+      {
+       "title": "Montañas",
+       "body": "Una montaña debe tocar al menos otra montaña. Aislada, vale 0.",
+       "figure": "img/rules/ff1ade90580.webp"
+      },
+      {
+       "title": "Campos",
+       "body": "Cada grupo de al menos dos fichas amarillas da 5 puntos, sea cual sea su tamaño. Dos campos pequeños valen más que uno grande.",
+       "figure": "img/rules/ee3434d21e1.webp"
+      },
+      {
+       "title": "Edificios",
+       "body": "5 puntos por edificio rodeado de al menos tres colores distintos. Solo cuenta la ficha de arriba."
+      },
+      {
+       "title": "Agua: las islas",
+       "body": "El agua divide tu tablero en islas. Cada zona separada de las demás por el agua da 5 puntos, y siempre hay al menos una."
+      },
+      {
+       "title": "Cartas de Animal",
+       "body": "Cada carta da los puntos de su espacio más bajo ya sin cubo. Si no has colocado ningún cubo, vale 0.",
+       "tip": "En Scoroo, toca el valor de cada carta: la suma se hace sola."
+      },
+      {
+       "title": "Espíritus de la naturaleza",
+       "body": "Al empezar, cada uno recibe dos cartas de Espíritu y se queda una. Su cubo se coloca como el de un animal; sin él, el Espíritu no da nada. Sus puntos se suman a los de los paisajes."
+      },
+      {
+       "title": "Fin de la partida",
+       "body": "Cuando la bolsa está vacía al rellenar el tablero central, o cuando a un jugador le quedan dos casillas vacías o menos al final de su turno. Se termina la ronda.",
+       "tip": "En caso de empate, gana quien haya colocado más cubos de Animal. Si sigue el empate, la victoria se comparte."
+      },
+      {
+       "title": "Jugar en solitario",
+       "body": "Tres espacios de fichas y tres cartas de Animal. La puntuación se traduce en soles: el primero con 40 puntos, el octavo con 160. La cara A añade uno, y jugar sin Espíritu añade dos."
+      },
+      {
+       "title": "Miniexpansión Pulse",
+       "body": "Añade cartas de Animal y no cambia nada en el recuento: juégala sin ajustar nada."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, cara C",
+     "facts": {
+      "players": "1 a 4 jugadores",
+      "duration": "30 a 45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "El juego Harmonies"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "Cada uno compone su paisaje apilando fichas de madera e instala animales en él. Gana quien tenga más puntos al final."
+      },
+      {
+       "title": "En tu turno",
+       "body": "Coge las tres fichas de uno de los cinco espacios del tablero central y colócalas todas en tu tablero.",
+       "points": [
+        "También puedes coger una carta de Animal: una por turno, cuatro como máximo delante de ti.",
+        "En cuanto un paisaje coincida con el dibujo de una de tus cartas, coloca encima uno de sus cubos. Tantos cubos como quieras, en cualquier momento de tu turno.",
+        "Nada se coloca sobre un cubo, y una ficha colocada ya no se mueve."
+       ]
+      },
+      {
+       "title": "Apilar las fichas",
+       "body": "Tres fichas de altura como máximo, y no de cualquier manera.",
+       "points": [
+        "Árbol: un follaje verde, solo o sobre uno o dos troncos marrones.",
+        "Montaña: de una a tres fichas grises.",
+        "Edificio: una ficha roja sobre una gris, una marrón u otra roja.",
+        "Campos y agua: siempre a ras, una sola ficha."
+       ],
+       "figure": "img/rules/be1d988c406.webp"
+      },
+      {
+       "title": "Árboles",
+       "body": "Cuanto más alto es un árbol, más puntos da. Un tronco sin follaje no vale nada.",
+       "figure": "img/rules/9184b179968.webp"
+      },
+      {
+       "title": "Montañas",
+       "body": "Una montaña debe tocar al menos otra montaña. Aislada, vale 0.",
+       "figure": "img/rules/ff1ade90580.webp"
+      },
+      {
+       "title": "Campos",
+       "body": "Cada grupo de al menos dos fichas amarillas da 5 puntos, sea cual sea su tamaño. Dos campos pequeños valen más que uno grande.",
+       "figure": "img/rules/ee3434d21e1.webp"
+      },
+      {
+       "title": "Edificios",
+       "body": "8 puntos por edificio rodeado de al menos cuatro colores distintos. Solo cuenta la ficha de arriba."
+      },
+      {
+       "title": "Agua: el río",
+       "body": "Solo cuenta tu río más largo. Síguelo de punta a punta por el camino más corto y cuenta sus fichas.",
+       "figure": "img/rules/98ffeb9241e.webp"
+      },
+      {
+       "title": "Cara C (Crescendo)",
+       "body": "El tablero no tiene casilla central, y los edificios son más exigentes, pero dan más puntos."
+      },
+      {
+       "title": "Cartas de Animal",
+       "body": "Cada carta da los puntos de su espacio más bajo ya sin cubo. Si no has colocado ningún cubo, vale 0.",
+       "tip": "En Scoroo, toca el valor de cada carta: la suma se hace sola."
+      },
+      {
+       "title": "Espíritus de la naturaleza",
+       "body": "Al empezar, cada uno recibe dos cartas de Espíritu y se queda una. Su cubo se coloca como el de un animal; sin él, el Espíritu no da nada. Sus puntos se suman a los de los paisajes."
+      },
+      {
+       "title": "Santuarios",
+       "body": "Alrededor de cada santuario completado, cuenta 3 puntos por ficha vecina de uno de sus dos colores. Solo cuenta la ficha de arriba."
+      },
+      {
+       "title": "Susurros",
+       "body": "Un cubo de Susurro da 5 puntos si comparte casilla con el cubo de un animal o de un Espíritu, y 2 puntos si está solo."
+      },
+      {
+       "title": "Fin de la partida",
+       "body": "Cuando la bolsa está vacía al rellenar el tablero central, o cuando a un jugador le quedan dos casillas vacías o menos al final de su turno. Se termina la ronda.",
+       "tip": "En caso de empate, gana quien haya colocado más cubos de Animal. Si sigue el empate, la victoria se comparte."
+      },
+      {
+       "title": "Jugar en solitario",
+       "body": "Tres espacios de fichas y tres cartas de Animal. La puntuación se traduce en soles: el primero con 40 puntos, el octavo con 160. La cara A añade uno, y jugar sin Espíritu añade dos."
+      },
+      {
+       "title": "Miniexpansión Pulse",
+       "body": "Añade cartas de Animal y no cambia nada en el recuento: juégala sin ajustar nada."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, cara D",
+     "facts": {
+      "players": "1 a 4 jugadores",
+      "duration": "30 a 45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Desde 10 años",
+      "equipment": "El juego Harmonies"
+     },
+     "sections": [
+      {
+       "title": "Lo esencial",
+       "body": "Cada uno compone su paisaje apilando fichas de madera e instala animales en él. Gana quien tenga más puntos al final."
+      },
+      {
+       "title": "En tu turno",
+       "body": "Coge las tres fichas de uno de los cinco espacios del tablero central y colócalas todas en tu tablero.",
+       "points": [
+        "También puedes coger una carta de Animal: una por turno, cuatro como máximo delante de ti.",
+        "En cuanto un paisaje coincida con el dibujo de una de tus cartas, coloca encima uno de sus cubos. Tantos cubos como quieras, en cualquier momento de tu turno.",
+        "Nada se coloca sobre un cubo, y una ficha colocada ya no se mueve."
+       ]
+      },
+      {
+       "title": "Apilar las fichas",
+       "body": "Tres fichas de altura como máximo, y no de cualquier manera.",
+       "points": [
+        "Árbol: un follaje verde, solo o sobre uno o dos troncos marrones.",
+        "Montaña: de una a tres fichas grises.",
+        "Edificio: una ficha roja sobre una gris, una marrón u otra roja.",
+        "Campos y agua: siempre a ras, una sola ficha."
+       ],
+       "figure": "img/rules/be1d988c406.webp"
+      },
+      {
+       "title": "Árboles",
+       "body": "Un árbol en una casilla que sigue árida no da nada. Un tronco sin follaje tampoco.",
+       "figure": "img/rules/cb6688619fa.webp"
+      },
+      {
+       "title": "Montañas",
+       "body": "Una montaña debe tocar al menos otra montaña. Aislada, vale 0.",
+       "figure": "img/rules/ff1ade90580.webp"
+      },
+      {
+       "title": "Campos",
+       "body": "Cada grupo de al menos dos fichas amarillas da 6 puntos si al menos una está en una casilla normal. Dos campos pequeños valen más que uno grande.",
+       "figure": "img/rules/d10ff47e1c3.webp"
+      },
+      {
+       "title": "Edificios",
+       "body": "5 puntos por edificio rodeado de al menos tres colores distintos. Solo cuenta la ficha de arriba."
+      },
+      {
+       "title": "Agua: el río",
+       "body": "Solo cuenta tu río más largo. Síguelo de punta a punta por el camino más corto y cuenta sus fichas.",
+       "figure": "img/rules/98ffeb9241e.webp"
+      },
+      {
+       "title": "Cara D (Crescendo)",
+       "body": "Una casilla árida pasa a ser normal en cuanto hay una ficha de agua al lado. Los árboles y los campos valen más."
+      },
+      {
+       "title": "Cartas de Animal",
+       "body": "Cada carta da los puntos de su espacio más bajo ya sin cubo. Si no has colocado ningún cubo, vale 0.",
+       "tip": "En Scoroo, toca el valor de cada carta: la suma se hace sola."
+      },
+      {
+       "title": "Espíritus de la naturaleza",
+       "body": "Al empezar, cada uno recibe dos cartas de Espíritu y se queda una. Su cubo se coloca como el de un animal; sin él, el Espíritu no da nada. Sus puntos se suman a los de los paisajes."
+      },
+      {
+       "title": "Santuarios",
+       "body": "Alrededor de cada santuario completado, cuenta 3 puntos por ficha vecina de uno de sus dos colores. Solo cuenta la ficha de arriba."
+      },
+      {
+       "title": "Susurros",
+       "body": "Un cubo de Susurro da 5 puntos si comparte casilla con el cubo de un animal o de un Espíritu, y 2 puntos si está solo."
+      },
+      {
+       "title": "Fin de la partida",
+       "body": "Cuando la bolsa está vacía al rellenar el tablero central, o cuando a un jugador le quedan dos casillas vacías o menos al final de su turno. Se termina la ronda.",
+       "tip": "En caso de empate, gana quien haya colocado más cubos de Animal. Si sigue el empate, la victoria se comparte."
+      },
+      {
+       "title": "Jugar en solitario",
+       "body": "Tres espacios de fichas y tres cartas de Animal. La puntuación se traduce en soles: el primero con 40 puntos, el octavo con 160. La cara A añade uno, y jugar sin Espíritu añade dos."
+      },
+      {
+       "title": "Miniexpansión Pulse",
+       "body": "Añade cartas de Animal y no cambia nada en el recuento: juégala sin ajustar nada."
+      }
+     ]
+    }
+   ]
+  },
   "qwixx": {
    "label": "Qwixx",
    "tagline": "Cuatro colores, una hoja cada uno",
@@ -4008,17 +5670,17 @@
       {
        "title": "Runter auf 0",
        "body": "Jeder startet bei 501. Jeder Dart zieht seine Punkte ab; wer zuerst genau 0 erreicht, gewinnt.",
-       "figure": "img/rules/400fa809592.webp"
+       "figure": "img/rules/b8094e40115.webp"
       },
       {
        "title": "Doubles und Triples",
        "body": "Der äußere Ring zählt doppelt, der mittlere dreifach. In der Mitte das Bull: 25, und 50 im Bullseye.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       },
       {
        "title": "Auschecken",
        "body": "Der letzte Dart muss ein Doppel sein (oder Bull). 40 Rest? Ziel auf Doppel 20. Unter 0 oder auf 1 zählt die Aufnahme nicht: überworfen.",
-       "figure": "img/rules/50e1f0e390d.webp"
+       "figure": "img/rules/d16641918e1.webp"
       }
      ]
     },
@@ -4041,12 +5703,12 @@
       {
        "title": "Zahl schließen",
        "body": "Eine Zahl braucht 3 Treffer zum Schließen: Single zählt 1, Doppel 2, Triple 3.",
-       "figure": "img/rules/38b8fff36a.webp"
+       "figure": "img/rules/f5bbcb73ed9.webp"
       },
       {
        "title": "Punkte machen",
        "body": "Ist deine Zahl geschlossen, bringt jeder Treffer ihren Wert, solange ein Gegner sie nicht geschlossen hat. Zum Sieg: alles schließen, mit mindestens so vielen Punkten wie die anderen.",
-       "figure": "img/rules/32590a948cf.webp"
+       "figure": "img/rules/2a2fce61256.webp"
       }
      ]
     },
@@ -4064,12 +5726,12 @@
       {
        "title": "Die höchste Summe",
        "body": "In 10 Aufnahmen mit 3 Darts zählt jeder Dart seinen Wert. Die höchste Summe gewinnt.",
-       "figure": "img/rules/ee0633e9840.webp"
+       "figure": "img/rules/7875974f445.webp"
       },
       {
        "title": "Doubles und Triples",
        "body": "Der äußere Ring zählt doppelt, der mittlere dreifach. In der Mitte das Bull: 25, und 50 im Bullseye.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       }
      ]
     },
@@ -4087,12 +5749,12 @@
       {
        "title": "Von 1 bis 20",
        "body": "Triff die 1, dann die 2 und so weiter bis 20. Wer zuerst fertig ist, gewinnt.",
-       "figure": "img/rules/15452b4cf40.webp"
+       "figure": "img/rules/8f97f315e9b.webp"
       },
       {
        "title": "Bull zum Schluss",
        "body": "Nach der 20 musst du das Bull treffen.",
-       "figure": "img/rules/37d2d451e69.webp"
+       "figure": "img/rules/cbf06d18e07.webp"
       }
      ]
     },
@@ -4110,17 +5772,17 @@
       {
        "title": "Deine Zahl",
        "body": "Jeder bekommt eine zufällige Zahl, die auf seiner Karte steht.",
-       "figure": "img/rules/a396a7882f7.webp"
+       "figure": "img/rules/e521cbfc22f.webp"
       },
       {
        "title": "Aufladen",
        "body": "Triff 3-mal deine Zahl, um Killer zu werden: Single zählt 1, Doppel 2, Triple 3.",
-       "figure": "img/rules/470fcbd1a45.webp"
+       "figure": "img/rules/6da45efa724.webp"
       },
       {
        "title": "Angreifen",
        "body": "Als Killer kostet jeder Treffer auf die Zahl eines Gegners ihn ein Leben, ein Treffer auf deine eigene gibt dir eins zurück (bis zu deinen Startleben). Wer zuletzt übrig ist, gewinnt.",
-       "figure": "img/rules/3fef91c7e65.webp"
+       "figure": "img/rules/b8660273699.webp"
       }
      ]
     },
@@ -4138,12 +5800,12 @@
       {
        "title": "Eine Zahl pro Runde",
        "body": "In Runde 1 zählt nur die 1, in Runde 2 die 2 usw. Single, Doppel oder Triple: Du bekommst den Wert.",
-       "figure": "img/rules/6d29eb236f6.webp"
+       "figure": "img/rules/83ff44382da.webp"
       },
       {
        "title": "Shanghai!",
        "body": "Single, Doppel und Triple der Rundenzahl in einer Aufnahme: Shanghai, sofortiger Sieg. Sonst gewinnt die beste Summe am Ende.",
-       "figure": "img/rules/4ef6f1102cd.webp"
+       "figure": "img/rules/13fe96af151.webp"
       }
      ]
     },
@@ -4161,12 +5823,12 @@
       {
        "title": "Ein Ziel pro Runde",
        "body": "Jede Runde hat ihr Ziel: 20, 16, ein Doppel, 17, ein Triple, 18, 19, dann Bull. Nur Darts, die es treffen, zählen ihren Wert.",
-       "figure": "img/rules/14e2def68c8.webp"
+       "figure": "img/rules/e79eef12227.webp"
       },
       {
        "title": "Nicht verfehlen",
        "body": "Kein Dart im Ziel in deiner Aufnahme? Deine Punkte werden halbiert. Die höchste Summe am Ende gewinnt.",
-       "figure": "img/rules/6dbd6897344.webp"
+       "figure": "img/rules/80fe71aac30.webp"
       }
      ]
     },
@@ -4184,12 +5846,12 @@
       {
        "title": "Ein Loch pro Runde",
        "body": "Bei Loch 1 zielst du auf die 1, bei Loch 2 auf die 2 usw. Dein bester Dart der Aufnahme zählt: Triple 1 Schlag, Doppel 2, Single 3, daneben 5.",
-       "figure": "img/rules/6008d3b4413.webp"
+       "figure": "img/rules/0d8e867d1d6.webp"
       },
       {
        "title": "Wenigste Schläge",
        "body": "Ein Triple beendet das Loch sofort. Nach 9 Löchern gewinnt die niedrigste Summe.",
-       "figure": "img/rules/bde4505d99f.webp"
+       "figure": "img/rules/e646118896d.webp"
       }
      ]
     },
@@ -4207,27 +5869,27 @@
       {
        "title": "Dein Gebiet",
        "body": "Jeder startet mit einer Zahl und 3 Leben, in seiner Farbe auf der Scheibe. Fällt sie, bist du raus.",
-       "figure": "img/rules/c994ab4891b.webp"
+       "figure": "img/rules/d0d1b5db5ca.webp"
       },
       {
        "title": "Erweitern",
        "body": "Ziel auf eine Zahl neben deinen Gebieten, hier die 9 oder die 5 neben der 12: Sie gehört dir mit 1 Leben beim Single, 2 beim Double, 3 beim Triple. Ein Treffer auf eigenes Gebiet gibt ebenso viele Leben zurück (höchstens 3).",
-       "figure": "img/rules/061d040ba3f.webp"
+       "figure": "img/rules/d4c536e7d0d.webp"
       },
       {
        "title": "Angreifen",
        "body": "Ein gegnerisches Gebiet neben deinen verliert 1 Leben pro Treffer, 2 beim Double, 3 beim Triple. Genau geleert, wird es wieder frei; mit überzähligen Treffern gehört es dir mit diesem Überschuss (bei 1 Leben: das Single macht es frei, das Double erobert es mit 1 Leben, das Triple mit 2). War es seine Startzahl, scheidet der Gegner aus.",
-       "figure": "img/rules/cdd1aba35c7.webp"
+       "figure": "img/rules/81dae93f331.webp"
       },
       {
        "title": "Das Bull",
        "body": "Das Bull hat höchstens 2 Leben: die 25 zählt 1, die Mitte (50) zählt 2. Es wird wie ein Gebiet erobert und angegriffen. Wer es hält, darf auf jede Zahl zielen.",
-       "figure": "img/rules/0276628a26d.webp"
+       "figure": "img/rules/0547c31c4e.webp"
       },
       {
        "title": "Der Sieg",
        "body": "Der letzte Spieler im Spiel gewinnt. Mit Zeitlimit gewinnt die höchste Punktzahl: die Leben aller deiner Gebiete zusammengezählt (bei Gleichstand die meisten Gebiete).",
-       "figure": "img/rules/f541c6e45c7.webp"
+       "figure": "img/rules/d9f2f91be3a.webp"
       }
      ]
     }
@@ -5180,6 +6842,199 @@
     }
    ]
   },
+  "dwarfKing": {
+   "label": "Der Zwergenkönig",
+   "tagline": "7 Runden, jedes Mal ein neuer Auftrag",
+   "variants": [
+    {
+     "title": "Der Zwergenkönig",
+     "facts": {
+      "players": "3 bis 5 Spieler",
+      "duration": "30 bis 40 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Das Spiel Der Zwergenkönig (Karten und Auftragsplättchen)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "3 bis 5 Spieler, über 7 Runden. Ein Stichspiel, bei dem sich das Ziel jede Runde ändert: Ein Auftrag sagt, was Kronen bringt und was sie kostet. Nach der 7. Runde wird, wer die meisten Kronen hat, zum Zwergenkönig."
+      },
+      {
+       "title": "Ein Auftrag pro Runde",
+       "body": "Zu Beginn jeder Runde wird ein Auftragsplättchen aufgedeckt. Es sagt, wie man in dieser Runde Kronen bekommt, zum Beispiel:",
+       "points": [
+        "+2 Kronen für jeden der letzten vier Stiche;",
+        "+1 Krone pro gesammeltem Ritter, −1 pro Zwerg;",
+        "+2 Kronen pro Stich in deiner längsten Serie von Stichen in Folge."
+       ]
+      },
+      {
+       "title": "Die Stiche",
+       "body": "Bediene die ausgespielte Farbe, wenn du kannst; die höchste Karte dieser Farbe gewinnt den Stich, außer eine Sonderkarte bestimmt etwas anderes. Lies die Sonderkarten genau: Sie ändern einen Stich oder die ganze Runde.",
+       "tip": "Das Spiel selbst sagt, wer gibt und wer beginnt: Scoroo zählt nur die Kronen."
+      },
+      {
+       "title": "Zählen",
+       "body": "Am Ende der Runde zählt jeder seine Kronen nach dem Auftrag, manchmal ins Minus, und trägt sie in Scoroo ein. Die Summen werden Runde für Runde addiert."
+      }
+     ]
+    }
+   ]
+  },
+  "phase10": {
+   "label": "Phase 10",
+   "tagline": "Zehn Phasen, eine nach der anderen",
+   "variants": [
+    {
+     "title": "Phase 10",
+     "facts": {
+      "players": "2 bis 6 Spieler",
+      "duration": "45 bis 60 Min.",
+      "level": 1,
+      "levelLabel": "Leicht",
+      "age": "Ab 7 Jahren",
+      "equipment": "Das Spiel Phase 10 (108 Karten)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "2 bis 6 Spieler, je 10 Karten. Es gibt 10 Phasen, immer der Reihe nach: Erst wenn du deine Phase ausgelegt hast, geht es zur nächsten. Wer Phase 10 zuerst schafft, gewinnt; bei mehreren in derselben Runde entscheidet die niedrigste Punktzahl."
+      },
+      {
+       "title": "Die Phasen",
+       "body": "Ein Satz: Karten mit gleicher Zahl. Eine Folge: aufeinanderfolgende Zahlen in beliebigen Farben.",
+       "figure": "img/rules/6a859d405b7.webp"
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Zieh eine Karte vom Stapel oder von der Ablage und wirf am Ende eine ab. Dazwischen:",
+       "points": [
+        "leg deine Phase aus, auf einmal und nur einmal pro Runde;",
+        "liegt deine Phase, darfst du an alle Kombinationen auf dem Tisch anlegen, eigene wie fremde."
+       ]
+      },
+      {
+       "title": "Joker und Aussetzen-Karten",
+       "body": "Der Joker ersetzt jede Karte. Die Aussetzen-Karte wirfst du am Ende deines Zuges ab: Wähle, wer aussetzen muss.",
+       "figure": "img/rules/e9e1092fe76.webp"
+      },
+      {
+       "title": "Rundenende",
+       "body": "Sobald jemand keine Karten mehr hat, endet die Runde: 0 Punkte. Die anderen zählen ihre restlichen Karten:",
+       "tip": "Phase ausgelegt: In der nächsten Runde kommt die folgende. Sonst versuchst du dieselbe noch einmal. Scoroo merkt sich, wo jeder steht.",
+       "figure": "img/rules/9d6b9707ea8.webp"
+      }
+     ]
+    }
+   ]
+  },
+  "barbu": {
+   "label": "Barbu",
+   "tagline": "Jede Runde ein Kontrakt, und Vorsicht vor dem Herzkönig",
+   "variants": [
+    {
+     "title": "Klassischer Barbu",
+     "facts": {
+      "players": "3 bis 8 Spieler",
+      "duration": "45 bis 90 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Ein Blatt mit 32 Karten (52 ab 5 Spielern)"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "Der Barbu, „der Bärtige“, ist der Herzkönig: die Karte, die niemand will. Zu 3 bis 8 spielt ihr Stiche, aber jede Runde hat ihren Kontrakt, meist etwas, das man vermeiden soll. Am Ende gewinnt die höchste Summe.",
+       "figure": "img/rules/0fb19d0c1e8.webp"
+      },
+      {
+       "title": "Einen Kontrakt ansagen",
+       "body": "Ein Spieler sieht sich seine Karten an und wählt den Kontrakt der Runde; beim nächsten Mal ist der linke Nachbar dran. Jeder muss jeden Kontrakt einmal ansagen: Heb dir die schwersten nicht bis zum Schluss auf.",
+       "tip": "In Scoroo zeigt „Kontrakte“, was jeder wert ist und welche noch offen sind."
+      },
+      {
+       "title": "Stiche spielen",
+       "body": "Wer ansagt, spielt aus. Farbe muss bedient werden; wer nicht kann, wirft ab, was er will. Die höchste Karte der ausgespielten Farbe gewinnt den Stich, und ihr Besitzer spielt als Nächster aus. Kein Trumpf, außer im gleichnamigen Kontrakt.",
+       "points": [
+        "Alle bekommen gleich viele Karten; die niedrigsten überzähligen kommen weg.",
+        "Bei den Kontrakten Herzen und Barbu darf man oft kein Herz ausspielen, solange man noch etwas anderes hat. Sprecht euch vorher ab.",
+        "Nicht bedienen zu können ist ein Glück: Jetzt kannst du den anderen eine Dame oder den Barbu geben."
+       ]
+      },
+      {
+       "title": "Die Kontrakte",
+       "body": "",
+       "tip": "Alles zu nehmen lohnt sich: Wer in einem Kontrakt alle Stiche, alle Herzen oder alle Damen nimmt, gewinnt 40 Punkte, statt welche zu verlieren.",
+       "figure": "img/rules/d14f85331a.webp"
+      },
+      {
+       "title": "Das Domino",
+       "body": "Hier gibt es keine Stiche: Die Karten werden wie beim Domino auf den Tisch gelegt. Wer ansagt, wählt den Startwert und legt eine solche Karte, zum Beispiel einen Buben. Danach legt jeder eine Karte an eine andere ihrer Farbe an, nach oben oder unten, oder eröffnet eine neue Farbe mit dem Startwert. Geht nichts? Dann passt du. Es zählt nur, in welcher Reihenfolge ihr eure Karten loswerdet.",
+       "figure": "img/rules/29d6ec96855.webp",
+       "caption": "Die Reihe an beiden Enden verlängern oder eine neue eröffnen"
+      },
+      {
+       "title": "Der Salat",
+       "body": "Alle Strafen in einer einzigen Runde: Die Herzdame kostet als Dame und als Herz. Sag ihn am besten mit sehr niedrigen Karten an."
+      }
+     ]
+    },
+    {
+     "title": "Club-Barbu",
+     "facts": {
+      "players": "4 Spieler",
+      "duration": "60 bis 120 Min.",
+      "level": 3,
+      "levelLabel": "Schwer",
+      "age": "Ab 12 Jahren",
+      "equipment": "Ein Blatt mit 52 Karten"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "Der Barbu, „der Bärtige“, ist der Herzkönig: die Karte, die niemand will. Zu viert und mit 52 Karten spielt ihr Stiche wie beim Whist, aber jede Runde hat ihren Kontrakt, meist etwas, das man vermeiden soll. Am Ende gewinnt die höchste Summe.",
+       "figure": "img/rules/0fb19d0c1e8.webp"
+      },
+      {
+       "title": "Einen Kontrakt ansagen",
+       "body": "Ein Spieler sieht sich seine Karten an und wählt den Kontrakt der Runde; beim nächsten Mal ist der linke Nachbar dran. Jeder muss jeden Kontrakt einmal ansagen: Heb dir die schwersten nicht bis zum Schluss auf.",
+       "tip": "In Scoroo zeigt „Kontrakte“, was jeder wert ist und welche noch offen sind."
+      },
+      {
+       "title": "Stiche spielen",
+       "body": "Wer ansagt, spielt aus. Farbe muss bedient werden; wer nicht kann, wirft ab, was er will. Die höchste Karte der ausgespielten Farbe gewinnt den Stich, und ihr Besitzer spielt als Nächster aus. Kein Trumpf, außer im gleichnamigen Kontrakt.",
+       "points": [
+        "Alle bekommen gleich viele Karten; die niedrigsten überzähligen kommen weg.",
+        "Bei den Kontrakten Herzen und Barbu darf man oft kein Herz ausspielen, solange man noch etwas anderes hat. Sprecht euch vorher ab.",
+        "Nicht bedienen zu können ist ein Glück: Jetzt kannst du den anderen eine Dame oder den Barbu geben."
+       ]
+      },
+      {
+       "title": "Die Kontrakte",
+       "body": "",
+       "figure": "img/rules/46787dee123.webp"
+      },
+      {
+       "title": "Das Domino",
+       "body": "Hier gibt es keine Stiche: Die Karten werden wie beim Domino auf den Tisch gelegt. Wer ansagt, wählt den Startwert und legt eine solche Karte, zum Beispiel einen Buben. Danach legt jeder eine Karte an eine andere ihrer Farbe an, nach oben oder unten, oder eröffnet eine neue Farbe mit dem Startwert. Geht nichts? Dann passt du. Es zählt nur, in welcher Reihenfolge ihr eure Karten loswerdet.",
+       "figure": "img/rules/29d6ec96855.webp",
+       "caption": "Die Reihe an beiden Enden verlängern oder eine neue eröffnen"
+      },
+      {
+       "title": "Die Kontras",
+       "body": "Vor der ersten Karte darf jeder einem oder mehreren Spielern Kontra geben: Er wettet, dass er besser abschneidet. Am Ende der Runde bekommt der Bessere den Unterschied der beiden Ergebnisse dazu, dem anderen wird er abgezogen. Antwortet der andere mit Rekontra, zählt der Unterschied doppelt.",
+       "points": [
+        "Bei Kontrakten, die Punkte bringen, darf man nur dem Ansager Kontra geben.",
+        "Beispiel: Léa hat Tom Kontra gegeben. Léa macht −6, Tom −20: Der Unterschied ist 14. Léa kommt auf +8, Tom auf −34."
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "scrabble": {
    "label": "Scrabble",
    "tagline": "Wort für Wort, übrige Buchstaben am Ende",
@@ -5265,6 +7120,367 @@
     }
    ]
   },
+  "harmonies": {
+   "label": "Harmonies",
+   "tagline": "Landschaften und Tiere, für dich gezählt",
+   "variants": [
+    {
+     "title": "Harmonies, Seite A",
+     "facts": {
+      "players": "1 bis 4 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Das Spiel Harmonies"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "Alle bauen ihre Landschaft aus gestapelten Holzscheiben und siedeln darin Tiere an. Wer am Ende die meisten Punkte hat, gewinnt."
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Nimm die drei Scheiben von einem der fünf Felder des zentralen Plans und lege sie alle auf deinen Plan.",
+       "points": [
+        "Du darfst auch eine Tierkarte nehmen: eine pro Zug, höchstens vier vor dir.",
+        "Sobald eine Landschaft dem Muster einer deiner Karten entspricht, lege einen Würfel der Karte darauf. Beliebig viele Würfel, jederzeit in deinem Zug.",
+        "Auf einen Würfel kommt nichts mehr, und eine gelegte Scheibe bleibt liegen."
+       ]
+      },
+      {
+       "title": "Scheiben stapeln",
+       "body": "Höchstens drei Scheiben hoch, und nicht in beliebiger Reihenfolge.",
+       "points": [
+        "Baum: grünes Laub, allein oder auf einem oder zwei braunen Stämmen.",
+        "Berg: eine bis drei graue Scheiben.",
+        "Gebäude: eine rote Scheibe auf einer grauen, braunen oder anderen roten.",
+        "Felder und Wasser: immer flach, nur eine Scheibe."
+       ],
+       "figure": "img/rules/8d57cb9f2ce.webp"
+      },
+      {
+       "title": "Bäume",
+       "body": "Je höher der Baum, desto mehr Punkte. Ein Stamm ohne Laub ist nichts wert.",
+       "figure": "img/rules/0a324125a90.webp"
+      },
+      {
+       "title": "Berge",
+       "body": "Ein Berg muss mindestens einen anderen Berg berühren. Allein ist er 0 wert.",
+       "figure": "img/rules/f466cad86bd.webp"
+      },
+      {
+       "title": "Felder",
+       "body": "Jede Gruppe aus mindestens zwei gelben Scheiben bringt 5 Punkte, egal wie groß sie ist. Zwei kleine Felder sind besser als ein großes.",
+       "figure": "img/rules/c1633dbafc.webp"
+      },
+      {
+       "title": "Gebäude",
+       "body": "5 Punkte pro Gebäude, das von mindestens drei verschiedenen Farben umgeben ist. Nur die oberste Scheibe zählt."
+      },
+      {
+       "title": "Wasser: der Fluss",
+       "body": "Nur dein längster Fluss zählt. Folge ihm auf dem kürzesten Weg von einem Ende zum anderen und zähle seine Scheiben.",
+       "figure": "img/rules/1b089c3987d.webp"
+      },
+      {
+       "title": "Tierkarten",
+       "body": "Jede Karte bringt die Punkte ihres untersten Platzes, auf dem kein Würfel mehr liegt. Ohne gelegten Würfel ist sie 0 wert.",
+       "tip": "Tippe in Scoroo auf den Wert jeder Karte: Die Summe kommt von allein."
+      },
+      {
+       "title": "Naturgeister",
+       "body": "Zu Beginn bekommen alle zwei Geisterkarten und behalten eine. Ihr Würfel wird wie der eines Tieres gelegt; ohne ihn bringt der Geist nichts. Seine Punkte kommen zu denen der Landschaften dazu."
+      },
+      {
+       "title": "Spielende",
+       "body": "Wenn der Beutel beim Auffüllen des zentralen Plans leer ist oder jemand am Ende des Zuges höchstens zwei freie Felder hat. Die Runde wird zu Ende gespielt.",
+       "tip": "Bei Gleichstand gewinnt, wer mehr Tierwürfel gelegt hat. Immer noch Gleichstand: Der Sieg wird geteilt."
+      },
+      {
+       "title": "Allein spielen",
+       "body": "Drei Scheibenfelder und drei Tierkarten. Deine Punkte werden zu Sonnen: die erste ab 40 Punkten, die achte ab 160. Seite A bringt eine dazu, Spielen ohne Geist zwei."
+      },
+      {
+       "title": "Mini-Erweiterung Pulse",
+       "body": "Sie bringt neue Tierkarten und ändert nichts an der Wertung: einfach mitspielen, ohne etwas einzustellen."
+      }
+     ]
+    },
+    {
+     "title": "Harmonies, Seite B",
+     "facts": {
+      "players": "1 bis 4 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Das Spiel Harmonies"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "Alle bauen ihre Landschaft aus gestapelten Holzscheiben und siedeln darin Tiere an. Wer am Ende die meisten Punkte hat, gewinnt."
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Nimm die drei Scheiben von einem der fünf Felder des zentralen Plans und lege sie alle auf deinen Plan.",
+       "points": [
+        "Du darfst auch eine Tierkarte nehmen: eine pro Zug, höchstens vier vor dir.",
+        "Sobald eine Landschaft dem Muster einer deiner Karten entspricht, lege einen Würfel der Karte darauf. Beliebig viele Würfel, jederzeit in deinem Zug.",
+        "Auf einen Würfel kommt nichts mehr, und eine gelegte Scheibe bleibt liegen."
+       ]
+      },
+      {
+       "title": "Scheiben stapeln",
+       "body": "Höchstens drei Scheiben hoch, und nicht in beliebiger Reihenfolge.",
+       "points": [
+        "Baum: grünes Laub, allein oder auf einem oder zwei braunen Stämmen.",
+        "Berg: eine bis drei graue Scheiben.",
+        "Gebäude: eine rote Scheibe auf einer grauen, braunen oder anderen roten.",
+        "Felder und Wasser: immer flach, nur eine Scheibe."
+       ],
+       "figure": "img/rules/8d57cb9f2ce.webp"
+      },
+      {
+       "title": "Bäume",
+       "body": "Je höher der Baum, desto mehr Punkte. Ein Stamm ohne Laub ist nichts wert.",
+       "figure": "img/rules/0a324125a90.webp"
+      },
+      {
+       "title": "Berge",
+       "body": "Ein Berg muss mindestens einen anderen Berg berühren. Allein ist er 0 wert.",
+       "figure": "img/rules/f466cad86bd.webp"
+      },
+      {
+       "title": "Felder",
+       "body": "Jede Gruppe aus mindestens zwei gelben Scheiben bringt 5 Punkte, egal wie groß sie ist. Zwei kleine Felder sind besser als ein großes.",
+       "figure": "img/rules/c1633dbafc.webp"
+      },
+      {
+       "title": "Gebäude",
+       "body": "5 Punkte pro Gebäude, das von mindestens drei verschiedenen Farben umgeben ist. Nur die oberste Scheibe zählt."
+      },
+      {
+       "title": "Wasser: die Inseln",
+       "body": "Das Wasser teilt deinen Plan in Inseln. Jeder Bereich, den Wasser von den anderen trennt, bringt 5 Punkte, und es gibt immer mindestens einen."
+      },
+      {
+       "title": "Tierkarten",
+       "body": "Jede Karte bringt die Punkte ihres untersten Platzes, auf dem kein Würfel mehr liegt. Ohne gelegten Würfel ist sie 0 wert.",
+       "tip": "Tippe in Scoroo auf den Wert jeder Karte: Die Summe kommt von allein."
+      },
+      {
+       "title": "Naturgeister",
+       "body": "Zu Beginn bekommen alle zwei Geisterkarten und behalten eine. Ihr Würfel wird wie der eines Tieres gelegt; ohne ihn bringt der Geist nichts. Seine Punkte kommen zu denen der Landschaften dazu."
+      },
+      {
+       "title": "Spielende",
+       "body": "Wenn der Beutel beim Auffüllen des zentralen Plans leer ist oder jemand am Ende des Zuges höchstens zwei freie Felder hat. Die Runde wird zu Ende gespielt.",
+       "tip": "Bei Gleichstand gewinnt, wer mehr Tierwürfel gelegt hat. Immer noch Gleichstand: Der Sieg wird geteilt."
+      },
+      {
+       "title": "Allein spielen",
+       "body": "Drei Scheibenfelder und drei Tierkarten. Deine Punkte werden zu Sonnen: die erste ab 40 Punkten, die achte ab 160. Seite A bringt eine dazu, Spielen ohne Geist zwei."
+      },
+      {
+       "title": "Mini-Erweiterung Pulse",
+       "body": "Sie bringt neue Tierkarten und ändert nichts an der Wertung: einfach mitspielen, ohne etwas einzustellen."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, Seite C",
+     "facts": {
+      "players": "1 bis 4 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Das Spiel Harmonies"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "Alle bauen ihre Landschaft aus gestapelten Holzscheiben und siedeln darin Tiere an. Wer am Ende die meisten Punkte hat, gewinnt."
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Nimm die drei Scheiben von einem der fünf Felder des zentralen Plans und lege sie alle auf deinen Plan.",
+       "points": [
+        "Du darfst auch eine Tierkarte nehmen: eine pro Zug, höchstens vier vor dir.",
+        "Sobald eine Landschaft dem Muster einer deiner Karten entspricht, lege einen Würfel der Karte darauf. Beliebig viele Würfel, jederzeit in deinem Zug.",
+        "Auf einen Würfel kommt nichts mehr, und eine gelegte Scheibe bleibt liegen."
+       ]
+      },
+      {
+       "title": "Scheiben stapeln",
+       "body": "Höchstens drei Scheiben hoch, und nicht in beliebiger Reihenfolge.",
+       "points": [
+        "Baum: grünes Laub, allein oder auf einem oder zwei braunen Stämmen.",
+        "Berg: eine bis drei graue Scheiben.",
+        "Gebäude: eine rote Scheibe auf einer grauen, braunen oder anderen roten.",
+        "Felder und Wasser: immer flach, nur eine Scheibe."
+       ],
+       "figure": "img/rules/8d57cb9f2ce.webp"
+      },
+      {
+       "title": "Bäume",
+       "body": "Je höher der Baum, desto mehr Punkte. Ein Stamm ohne Laub ist nichts wert.",
+       "figure": "img/rules/0a324125a90.webp"
+      },
+      {
+       "title": "Berge",
+       "body": "Ein Berg muss mindestens einen anderen Berg berühren. Allein ist er 0 wert.",
+       "figure": "img/rules/f466cad86bd.webp"
+      },
+      {
+       "title": "Felder",
+       "body": "Jede Gruppe aus mindestens zwei gelben Scheiben bringt 5 Punkte, egal wie groß sie ist. Zwei kleine Felder sind besser als ein großes.",
+       "figure": "img/rules/c1633dbafc.webp"
+      },
+      {
+       "title": "Gebäude",
+       "body": "8 Punkte pro Gebäude, das von mindestens vier verschiedenen Farben umgeben ist. Nur die oberste Scheibe zählt."
+      },
+      {
+       "title": "Wasser: der Fluss",
+       "body": "Nur dein längster Fluss zählt. Folge ihm auf dem kürzesten Weg von einem Ende zum anderen und zähle seine Scheiben.",
+       "figure": "img/rules/1b089c3987d.webp"
+      },
+      {
+       "title": "Seite C (Crescendo)",
+       "body": "Der Plan hat kein Feld in der Mitte, und Gebäude sind schwieriger, bringen aber mehr."
+      },
+      {
+       "title": "Tierkarten",
+       "body": "Jede Karte bringt die Punkte ihres untersten Platzes, auf dem kein Würfel mehr liegt. Ohne gelegten Würfel ist sie 0 wert.",
+       "tip": "Tippe in Scoroo auf den Wert jeder Karte: Die Summe kommt von allein."
+      },
+      {
+       "title": "Naturgeister",
+       "body": "Zu Beginn bekommen alle zwei Geisterkarten und behalten eine. Ihr Würfel wird wie der eines Tieres gelegt; ohne ihn bringt der Geist nichts. Seine Punkte kommen zu denen der Landschaften dazu."
+      },
+      {
+       "title": "Heiligtümer",
+       "body": "Zähle rund um jedes fertige Heiligtum 3 Punkte pro benachbarter Scheibe in einer seiner beiden Farben. Nur die oberste Scheibe zählt."
+      },
+      {
+       "title": "Flüstern",
+       "body": "Ein Flüsterwürfel bringt 5 Punkte, wenn er sich sein Feld mit dem Würfel eines Tieres oder Geistes teilt, und 2 Punkte, wenn er allein ist."
+      },
+      {
+       "title": "Spielende",
+       "body": "Wenn der Beutel beim Auffüllen des zentralen Plans leer ist oder jemand am Ende des Zuges höchstens zwei freie Felder hat. Die Runde wird zu Ende gespielt.",
+       "tip": "Bei Gleichstand gewinnt, wer mehr Tierwürfel gelegt hat. Immer noch Gleichstand: Der Sieg wird geteilt."
+      },
+      {
+       "title": "Allein spielen",
+       "body": "Drei Scheibenfelder und drei Tierkarten. Deine Punkte werden zu Sonnen: die erste ab 40 Punkten, die achte ab 160. Seite A bringt eine dazu, Spielen ohne Geist zwei."
+      },
+      {
+       "title": "Mini-Erweiterung Pulse",
+       "body": "Sie bringt neue Tierkarten und ändert nichts an der Wertung: einfach mitspielen, ohne etwas einzustellen."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, Seite D",
+     "facts": {
+      "players": "1 bis 4 Spieler",
+      "duration": "30 bis 45 Min.",
+      "level": 2,
+      "levelLabel": "Mittel",
+      "age": "Ab 10 Jahren",
+      "equipment": "Das Spiel Harmonies"
+     },
+     "sections": [
+      {
+       "title": "Das Wichtigste",
+       "body": "Alle bauen ihre Landschaft aus gestapelten Holzscheiben und siedeln darin Tiere an. Wer am Ende die meisten Punkte hat, gewinnt."
+      },
+      {
+       "title": "Du bist dran",
+       "body": "Nimm die drei Scheiben von einem der fünf Felder des zentralen Plans und lege sie alle auf deinen Plan.",
+       "points": [
+        "Du darfst auch eine Tierkarte nehmen: eine pro Zug, höchstens vier vor dir.",
+        "Sobald eine Landschaft dem Muster einer deiner Karten entspricht, lege einen Würfel der Karte darauf. Beliebig viele Würfel, jederzeit in deinem Zug.",
+        "Auf einen Würfel kommt nichts mehr, und eine gelegte Scheibe bleibt liegen."
+       ]
+      },
+      {
+       "title": "Scheiben stapeln",
+       "body": "Höchstens drei Scheiben hoch, und nicht in beliebiger Reihenfolge.",
+       "points": [
+        "Baum: grünes Laub, allein oder auf einem oder zwei braunen Stämmen.",
+        "Berg: eine bis drei graue Scheiben.",
+        "Gebäude: eine rote Scheibe auf einer grauen, braunen oder anderen roten.",
+        "Felder und Wasser: immer flach, nur eine Scheibe."
+       ],
+       "figure": "img/rules/8d57cb9f2ce.webp"
+      },
+      {
+       "title": "Bäume",
+       "body": "Ein Baum auf einem noch trockenen Feld bringt nichts. Ein Stamm ohne Laub auch nicht.",
+       "figure": "img/rules/261b9ff4943.webp"
+      },
+      {
+       "title": "Berge",
+       "body": "Ein Berg muss mindestens einen anderen Berg berühren. Allein ist er 0 wert.",
+       "figure": "img/rules/f466cad86bd.webp"
+      },
+      {
+       "title": "Felder",
+       "body": "Jede Gruppe aus mindestens zwei gelben Scheiben bringt 6 Punkte, wenn mindestens eine auf einem normalen Feld liegt. Zwei kleine Felder sind besser als ein großes.",
+       "figure": "img/rules/7c89ee2f114.webp"
+      },
+      {
+       "title": "Gebäude",
+       "body": "5 Punkte pro Gebäude, das von mindestens drei verschiedenen Farben umgeben ist. Nur die oberste Scheibe zählt."
+      },
+      {
+       "title": "Wasser: der Fluss",
+       "body": "Nur dein längster Fluss zählt. Folge ihm auf dem kürzesten Weg von einem Ende zum anderen und zähle seine Scheiben.",
+       "figure": "img/rules/1b089c3987d.webp"
+      },
+      {
+       "title": "Seite D (Crescendo)",
+       "body": "Ein trockenes Feld wird normal, sobald eine Wasserscheibe daneben liegt. Bäume und Felder sind mehr wert."
+      },
+      {
+       "title": "Tierkarten",
+       "body": "Jede Karte bringt die Punkte ihres untersten Platzes, auf dem kein Würfel mehr liegt. Ohne gelegten Würfel ist sie 0 wert.",
+       "tip": "Tippe in Scoroo auf den Wert jeder Karte: Die Summe kommt von allein."
+      },
+      {
+       "title": "Naturgeister",
+       "body": "Zu Beginn bekommen alle zwei Geisterkarten und behalten eine. Ihr Würfel wird wie der eines Tieres gelegt; ohne ihn bringt der Geist nichts. Seine Punkte kommen zu denen der Landschaften dazu."
+      },
+      {
+       "title": "Heiligtümer",
+       "body": "Zähle rund um jedes fertige Heiligtum 3 Punkte pro benachbarter Scheibe in einer seiner beiden Farben. Nur die oberste Scheibe zählt."
+      },
+      {
+       "title": "Flüstern",
+       "body": "Ein Flüsterwürfel bringt 5 Punkte, wenn er sich sein Feld mit dem Würfel eines Tieres oder Geistes teilt, und 2 Punkte, wenn er allein ist."
+      },
+      {
+       "title": "Spielende",
+       "body": "Wenn der Beutel beim Auffüllen des zentralen Plans leer ist oder jemand am Ende des Zuges höchstens zwei freie Felder hat. Die Runde wird zu Ende gespielt.",
+       "tip": "Bei Gleichstand gewinnt, wer mehr Tierwürfel gelegt hat. Immer noch Gleichstand: Der Sieg wird geteilt."
+      },
+      {
+       "title": "Allein spielen",
+       "body": "Drei Scheibenfelder und drei Tierkarten. Deine Punkte werden zu Sonnen: die erste ab 40 Punkten, die achte ab 160. Seite A bringt eine dazu, Spielen ohne Geist zwei."
+      },
+      {
+       "title": "Mini-Erweiterung Pulse",
+       "body": "Sie bringt neue Tierkarten und ändert nichts an der Wertung: einfach mitspielen, ohne etwas einzustellen."
+      }
+     ]
+    }
+   ]
+  },
   "qwixx": {
    "label": "Qwixx",
    "tagline": "Vier Farben, für jeden ein Blatt",
@@ -5338,17 +7554,17 @@
       {
        "title": "Scendere a 0",
        "body": "Tutti partono da 501. Ogni freccetta toglie i suoi punti; vince il primo che arriva esattamente a 0.",
-       "figure": "img/rules/400fa809592.webp"
+       "figure": "img/rules/b8094e40115.webp"
       },
       {
        "title": "Doppi e tripli",
        "body": "L'anello esterno vale doppio, quello centrale triplo. Al centro, il bull: 25, e 50 nel centro esatto.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       },
       {
        "title": "Chiudere la partita",
        "body": "L'ultima freccetta deve essere un doppio (o il bull). Ti restano 40? Punta al doppio 20. Se scendi sotto 0 o a 1, il turno è annullato: è il bust.",
-       "figure": "img/rules/50e1f0e390d.webp"
+       "figure": "img/rules/d16641918e1.webp"
       }
      ]
     },
@@ -5371,12 +7587,12 @@
       {
        "title": "Chiudere un numero",
        "body": "Servono 3 segni per chiudere un numero: un singolo ne dà 1, un doppio 2, un triplo 3.",
-       "figure": "img/rules/38b8fff36a.webp"
+       "figure": "img/rules/f5bbcb73ed9.webp"
       },
       {
        "title": "Fare punti",
        "body": "Una volta chiuso il tuo numero, ogni colpo vale il suo valore finché un avversario non l'ha chiuso. Per vincere: chiudi tutto con almeno tanti punti quanto gli altri.",
-       "figure": "img/rules/32590a948cf.webp"
+       "figure": "img/rules/2a2fce61256.webp"
       }
      ]
     },
@@ -5394,12 +7610,12 @@
       {
        "title": "Il totale più alto",
        "body": "In 10 turni da 3 freccette, ogni freccetta vale il suo valore. Vince il totale più alto.",
-       "figure": "img/rules/ee0633e9840.webp"
+       "figure": "img/rules/7875974f445.webp"
       },
       {
        "title": "Doppi e tripli",
        "body": "L'anello esterno vale doppio, quello centrale triplo. Al centro, il bull: 25, e 50 nel centro esatto.",
-       "figure": "img/rules/6b3e4fd780.webp"
+       "figure": "img/rules/3c02fe29cfc.webp"
       }
      ]
     },
@@ -5417,12 +7633,12 @@
       {
        "title": "Dall'1 al 20",
        "body": "Colpisci l'1, poi il 2, e così via fino al 20. Vince il primo che finisce.",
-       "figure": "img/rules/15452b4cf40.webp"
+       "figure": "img/rules/8f97f315e9b.webp"
       },
       {
        "title": "Il bull per finire",
        "body": "Dopo il 20, bisogna colpire il bull per finire.",
-       "figure": "img/rules/37d2d451e69.webp"
+       "figure": "img/rules/cbf06d18e07.webp"
       }
      ]
     },
@@ -5440,17 +7656,17 @@
       {
        "title": "Il tuo numero",
        "body": "Ogni giocatore riceve un numero estratto a sorte, mostrato sulla sua scheda.",
-       "figure": "img/rules/a396a7882f7.webp"
+       "figure": "img/rules/e521cbfc22f.webp"
       },
       {
        "title": "Caricarsi",
        "body": "Colpisci il tuo numero 3 volte per diventare killer: un singolo vale 1, un doppio 2, un triplo 3.",
-       "figure": "img/rules/470fcbd1a45.webp"
+       "figure": "img/rules/6da45efa724.webp"
       },
       {
        "title": "Attaccare",
        "body": "Da killer, ogni colpo sul numero di un avversario gli toglie una vita, e colpire il tuo te ne ridà una (senza superare le vite iniziali). L'ultimo in vita vince.",
-       "figure": "img/rules/3fef91c7e65.webp"
+       "figure": "img/rules/b8660273699.webp"
       }
      ]
     },
@@ -5468,12 +7684,12 @@
       {
        "title": "Un numero per mano",
        "body": "Alla mano 1 conta solo l'1; alla mano 2, il 2, ecc. Singolo, doppio o triplo: segni il suo valore.",
-       "figure": "img/rules/6d29eb236f6.webp"
+       "figure": "img/rules/83ff44382da.webp"
       },
       {
        "title": "Shanghai!",
        "body": "Singolo, doppio e triplo del numero della mano nello stesso turno: è uno Shanghai, vittoria immediata. Altrimenti vince il miglior totale alla fine.",
-       "figure": "img/rules/4ef6f1102cd.webp"
+       "figure": "img/rules/13fe96af151.webp"
       }
      ]
     },
@@ -5491,12 +7707,12 @@
       {
        "title": "Un bersaglio per mano",
        "body": "Ogni mano ha il suo bersaglio: 20, 16, un doppio, 17, un triplo, 18, 19 e poi il bull. Solo le freccette che lo colpiscono valgono il loro valore.",
-       "figure": "img/rules/14e2def68c8.webp"
+       "figure": "img/rules/e79eef12227.webp"
       },
       {
        "title": "Non mancare",
        "body": "Nessuna freccetta sul bersaglio nel tuo turno? Il tuo punteggio viene diviso per 2. Vince il totale più alto alla fine.",
-       "figure": "img/rules/6dbd6897344.webp"
+       "figure": "img/rules/80fe71aac30.webp"
       }
      ]
     },
@@ -5514,12 +7730,12 @@
       {
        "title": "Una buca per mano",
        "body": "Alla buca 1, punta all'1; alla buca 2, al 2, ecc. La tua migliore freccetta del turno dà il punteggio: triplo 1 colpo, doppio 2, singolo 3, fuori 5.",
-       "figure": "img/rules/6008d3b4413.webp"
+       "figure": "img/rules/0d8e867d1d6.webp"
       },
       {
        "title": "Meno colpi",
        "body": "Un triplo chiude subito la buca. Dopo 9 buche, vince il totale più basso.",
-       "figure": "img/rules/bde4505d99f.webp"
+       "figure": "img/rules/e646118896d.webp"
       }
      ]
     },
@@ -5537,27 +7753,27 @@
       {
        "title": "Il tuo territorio",
        "body": "Ognuno parte da un numero con 3 vite, del suo colore sul bersaglio. Se cade, sei eliminato.",
-       "figure": "img/rules/c994ab4891b.webp"
+       "figure": "img/rules/d0d1b5db5ca.webp"
       },
       {
        "title": "Allargarsi",
        "body": "Mira a un numero vicino ai tuoi territori, qui il 9 o il 5 accanto al 12: diventa tuo con 1 vita col singolo, 2 col doppio, 3 col triplo. Colpire un tuo territorio gli ridà altrettante vite (3 al massimo).",
-       "figure": "img/rules/061d040ba3f.webp"
+       "figure": "img/rules/d4c536e7d0d.webp"
       },
       {
        "title": "Attaccare",
        "body": "Un territorio avversario vicino ai tuoi perde 1 vita per colpo, 2 con un doppio, 3 con un triplo. Svuotato esattamente, torna libero; con colpi in più, diventa tuo con l’eccedenza (a 1 vita: il singolo lo libera, il doppio lo prende con 1 vita, il triplo con 2). Se era il suo numero di partenza, l’avversario è eliminato.",
-       "figure": "img/rules/cdd1aba35c7.webp"
+       "figure": "img/rules/81dae93f331.webp"
       },
       {
        "title": "Il bull",
        "body": "Il bull ha al massimo 2 vite: il 25 vale 1, il centro (50) vale 2. Si prende e si attacca come un territorio. Chi lo tiene può mirare a qualsiasi numero.",
-       "figure": "img/rules/0276628a26d.webp"
+       "figure": "img/rules/0547c31c4e.webp"
       },
       {
        "title": "La vittoria",
        "body": "Vince l'ultimo giocatore in gioco. Con un tempo limite vince il punteggio più alto: le vite di tutti i tuoi territori sommate (a parità, più territori).",
-       "figure": "img/rules/f541c6e45c7.webp"
+       "figure": "img/rules/d9f2f91be3a.webp"
       }
      ]
     }
@@ -6510,6 +8726,199 @@
     }
    ]
   },
+  "dwarfKing": {
+   "label": "Il Re dei Nani",
+   "tagline": "7 mani, una nuova missione ogni volta",
+   "variants": [
+    {
+     "title": "Il Re dei Nani",
+     "facts": {
+      "players": "Da 3 a 5 giocatori",
+      "duration": "30-40 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Il gioco Il Re dei Nani (carte e tessere Missione)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Da 3 a 5 giocatori, in 7 mani. Un gioco di prese in cui l’obiettivo cambia a ogni mano: una missione dice cosa fa guadagnare corone e cosa le fa perdere. Dopo la 7ª mano, chi ha più corone diventa il Re dei Nani."
+      },
+      {
+       "title": "Una missione per mano",
+       "body": "All’inizio di ogni mano si gira una tessera Missione. Dice come guadagnare corone in quella mano, per esempio:",
+       "points": [
+        "+2 corone per ciascuna delle ultime quattro prese;",
+        "+1 corona per ogni cavaliere preso, −1 per ogni nano;",
+        "+2 corone per presa nella tua serie più lunga di prese vinte di fila."
+       ]
+      },
+      {
+       "title": "Le prese",
+       "body": "Rispondi al seme se puoi; la carta più alta di quel seme vince la presa, a meno che una carta speciale non dica altro. Leggi bene le carte speciali: cambiano una presa o l’intera mano.",
+       "tip": "È il gioco stesso a dire chi distribuisce e chi inizia: Scoroo conta solo le corone."
+      },
+      {
+       "title": "Contare",
+       "body": "A fine mano, ognuno conta le sue corone secondo la missione, a volte in negativo, e le inserisce in Scoroo. I totali si sommano mano dopo mano."
+      }
+     ]
+    }
+   ]
+  },
+  "phase10": {
+   "label": "Phase 10",
+   "tagline": "Dieci fasi da superare, una dopo l’altra",
+   "variants": [
+    {
+     "title": "Phase 10",
+     "facts": {
+      "players": "Da 2 a 6 giocatori",
+      "duration": "45-60 min",
+      "level": 1,
+      "levelLabel": "Facile",
+      "age": "Dai 7 anni",
+      "equipment": "Il gioco Phase 10 (108 carte)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Da 2 a 6 giocatori, 10 carte a testa. Ci sono 10 fasi da superare, sempre in ordine: si passa alla successiva solo dopo aver calato la propria. Vince il primo a superare la fase 10; se sono più di uno nella stessa mano, vince il totale più basso."
+      },
+      {
+       "title": "Le fasi",
+       "body": "Una combinazione: carte dello stesso numero. Una scala: carte consecutive, di qualsiasi colore.",
+       "figure": "img/rules/94775632b74.webp"
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Pesca una carta, dal mazzo o dagli scarti, poi finisci scartandone una. Nel mezzo:",
+       "points": [
+        "cala la tua fase, tutta insieme e una sola volta per mano;",
+        "una volta calata la fase, completa le combinazioni sul tavolo, tue o degli altri."
+       ]
+      },
+      {
+       "title": "Jolly e carte Salta",
+       "body": "Il jolly sostituisce qualsiasi carta. La carta Salta si scarta alla fine del turno: scegli un giocatore, che salta il suo.",
+       "figure": "img/rules/e9e1092fe76.webp"
+      },
+      {
+       "title": "Fine della mano",
+       "body": "Appena un giocatore resta senza carte, la mano finisce e segna 0. Gli altri contano ciò che resta in mano:",
+       "tip": "Fase calata: nella mano seguente provi la successiva. Altrimenti ritenti la stessa. Scoroo ricorda a che punto è ognuno.",
+       "figure": "img/rules/ec067e084af.webp"
+      }
+     ]
+    }
+   ]
+  },
+  "barbu": {
+   "label": "Barbu",
+   "tagline": "Un contratto per mano, e occhio al re di cuori",
+   "variants": [
+    {
+     "title": "Barbu classico",
+     "facts": {
+      "players": "Da 3 a 8 giocatori",
+      "duration": "45-90 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Un mazzo da 32 carte (52 da 5 giocatori in su)"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Il Barbu, «il barbuto», è il re di cuori: la carta che nessuno vuole. Da 3 a 8 giocatori si gioca a prese, ma ogni mano ha il suo contratto, quasi sempre qualcosa da evitare. Alla fine vince il totale più alto.",
+       "figure": "img/rules/461cec501ca.webp"
+      },
+      {
+       "title": "Annunciare un contratto",
+       "body": "Un giocatore guarda le sue carte e sceglie il contratto della mano; la volta dopo tocca a chi sta alla sua sinistra. Ognuno deve annunciare tutti i contratti una volta: non tenere i più difficili per la fine.",
+       "tip": "In Scoroo, «Contratti» ricorda quanto vale ognuno e quali restano da annunciare."
+      },
+      {
+       "title": "Giocare le prese",
+       "body": "Inizia chi annuncia. Bisogna rispondere al seme; se non si può, si scarta quello che si vuole. La carta più alta del seme di uscita vince la presa, e chi l’ha giocata esce per la successiva. Niente atout, tranne nel contratto omonimo.",
+       "points": [
+        "Si danno le stesse carte a ognuno; le più basse in eccesso si scartano.",
+        "Nei contratti Cuori e Barbu spesso non si può uscire a cuori finché si ha altro in mano. Mettetevi d’accordo prima.",
+        "Non poter rispondere è una fortuna: è il momento di rifilare agli altri una donna o il Barbu."
+       ]
+      },
+      {
+       "title": "I contratti",
+       "body": "",
+       "tip": "Prendere tutto conviene: chi fa tutte le prese, tutti i cuori o tutte le donne del contratto guadagna 40 punti invece di perderne.",
+       "figure": "img/rules/6b5b3f609b0.webp"
+      },
+      {
+       "title": "Il Domino",
+       "body": "Qui niente prese: le carte si mettono sul tavolo, come nel domino. Chi annuncia sceglie il valore di partenza e ne mette una, per esempio il fante. Poi ognuno mette una carta accanto a un’altra dello stesso seme, verso l’alto o verso il basso, o apre un nuovo seme con il valore di partenza. Non puoi giocare? Passi. Conta solo l’ordine in cui si finiscono le carte.",
+       "figure": "img/rules/622dca43563.webp",
+       "caption": "Si continua la fila dai due lati, o se ne apre un’altra"
+      },
+      {
+       "title": "L’Insalata",
+       "body": "Tutte le penalità in una sola mano: la donna di cuori costa come donna e come cuore. Meglio annunciarla con carte molto basse."
+      }
+     ]
+    },
+    {
+     "title": "Barbu da club",
+     "facts": {
+      "players": "4 giocatori",
+      "duration": "60-120 min",
+      "level": 3,
+      "levelLabel": "Difficile",
+      "age": "Dai 12 anni",
+      "equipment": "Un mazzo da 52 carte"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Il Barbu, «il barbuto», è il re di cuori: la carta che nessuno vuole. In 4 e con 52 carte si gioca a prese come nel whist, ma ogni mano ha il suo contratto, quasi sempre qualcosa da evitare. Alla fine vince il totale più alto.",
+       "figure": "img/rules/461cec501ca.webp"
+      },
+      {
+       "title": "Annunciare un contratto",
+       "body": "Un giocatore guarda le sue carte e sceglie il contratto della mano; la volta dopo tocca a chi sta alla sua sinistra. Ognuno deve annunciare tutti i contratti una volta: non tenere i più difficili per la fine.",
+       "tip": "In Scoroo, «Contratti» ricorda quanto vale ognuno e quali restano da annunciare."
+      },
+      {
+       "title": "Giocare le prese",
+       "body": "Inizia chi annuncia. Bisogna rispondere al seme; se non si può, si scarta quello che si vuole. La carta più alta del seme di uscita vince la presa, e chi l’ha giocata esce per la successiva. Niente atout, tranne nel contratto omonimo.",
+       "points": [
+        "Si danno le stesse carte a ognuno; le più basse in eccesso si scartano.",
+        "Nei contratti Cuori e Barbu spesso non si può uscire a cuori finché si ha altro in mano. Mettetevi d’accordo prima.",
+        "Non poter rispondere è una fortuna: è il momento di rifilare agli altri una donna o il Barbu."
+       ]
+      },
+      {
+       "title": "I contratti",
+       "body": "",
+       "figure": "img/rules/c0a51cbf673.webp"
+      },
+      {
+       "title": "Il Domino",
+       "body": "Qui niente prese: le carte si mettono sul tavolo, come nel domino. Chi annuncia sceglie il valore di partenza e ne mette una, per esempio il fante. Poi ognuno mette una carta accanto a un’altra dello stesso seme, verso l’alto o verso il basso, o apre un nuovo seme con il valore di partenza. Non puoi giocare? Passi. Conta solo l’ordine in cui si finiscono le carte.",
+       "figure": "img/rules/622dca43563.webp",
+       "caption": "Si continua la fila dai due lati, o se ne apre un’altra"
+      },
+      {
+       "title": "I contro",
+       "body": "Prima della prima carta, ognuno può contrare uno o più giocatori: scommette che farà meglio di loro. A fine mano, la differenza tra i due punteggi si aggiunge al migliore e si toglie all’altro. Se chi è contrato risponde surcontrando, la differenza vale doppio.",
+       "points": [
+        "Nei contratti in cui si guadagnano punti si contra solo chi annuncia.",
+        "Esempio: Léa ha contrato Tom. Léa fa −6, Tom −20: la differenza è 14. Léa finisce a +8 e Tom a −34."
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "scrabble": {
    "label": "Scrabble",
    "tagline": "Parola per parola, lettere rimaste alla fine",
@@ -6590,6 +8999,367 @@
         "Giardini: sempre."
        ],
        "tip": "In caso di parità, vince chi ha più pietre."
+      }
+     ]
+    }
+   ]
+  },
+  "harmonies": {
+   "label": "Harmonies",
+   "tagline": "Paesaggi e animali, contati per te",
+   "variants": [
+    {
+     "title": "Harmonies, lato A",
+     "facts": {
+      "players": "Da 1 a 4 giocatori",
+      "duration": "30-45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Il gioco Harmonies"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Ognuno compone il proprio paesaggio impilando gettoni di legno e ci sistema gli animali. Vince chi ha più punti alla fine."
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Prendi i tre gettoni di uno dei cinque spazi della plancia centrale e mettili tutti sulla tua plancia.",
+       "points": [
+        "Puoi anche prendere una carta Animale: una per turno, al massimo quattro davanti a te.",
+        "Appena un paesaggio corrisponde al disegno di una tua carta, mettici sopra uno dei suoi cubi. Quanti cubi vuoi, in qualsiasi momento del tuo turno.",
+        "Niente va sopra un cubo, e un gettone piazzato non si sposta più."
+       ]
+      },
+      {
+       "title": "Impilare i gettoni",
+       "body": "Al massimo tre gettoni in altezza, e non in qualsiasi modo.",
+       "points": [
+        "Albero: una chioma verde, da sola o su uno o due tronchi marroni.",
+        "Montagna: da uno a tre gettoni grigi.",
+        "Edificio: un gettone rosso su uno grigio, uno marrone o un altro rosso.",
+        "Campi e acqua: sempre a terra, un solo gettone."
+       ],
+       "figure": "img/rules/46116ffd71d.webp"
+      },
+      {
+       "title": "Alberi",
+       "body": "Più un albero è alto, più vale. Un tronco senza chioma non vale nulla.",
+       "figure": "img/rules/3f85a5ca9b7.webp"
+      },
+      {
+       "title": "Montagne",
+       "body": "Una montagna deve toccarne almeno un’altra. Isolata, vale 0.",
+       "figure": "img/rules/b7c53cee5d3.webp"
+      },
+      {
+       "title": "Campi",
+       "body": "Ogni gruppo di almeno due gettoni gialli vale 5 punti, qualunque sia la sua grandezza. Due campi piccoli valgono più di uno grande.",
+       "figure": "img/rules/739986faf90.webp"
+      },
+      {
+       "title": "Edifici",
+       "body": "5 punti per ogni edificio circondato da almeno tre colori diversi. Conta solo il gettone in cima."
+      },
+      {
+       "title": "Acqua: il fiume",
+       "body": "Conta solo il tuo fiume più lungo. Seguilo da un capo all’altro per la via più breve e conta i suoi gettoni.",
+       "figure": "img/rules/0ef17e2d34c.webp"
+      },
+      {
+       "title": "Carte Animale",
+       "body": "Ogni carta vale i punti del suo spazio più basso rimasto senza cubo. Senza cubi piazzati vale 0.",
+       "tip": "In Scoroo tocca il valore di ogni carta: la somma si fa da sola."
+      },
+      {
+       "title": "Spiriti della natura",
+       "body": "All’inizio ognuno riceve due carte Spirito e ne tiene una. Il suo cubo si piazza come quello di un animale; senza, lo Spirito non vale nulla. I suoi punti si aggiungono a quelli dei paesaggi."
+      },
+      {
+       "title": "Fine della partita",
+       "body": "Quando il sacchetto è vuoto al momento di riempire la plancia centrale, o quando a un giocatore restano due caselle vuote o meno alla fine del turno. Si finisce il giro.",
+       "tip": "In caso di parità, vince chi ha piazzato più cubi Animale. Ancora parità: la vittoria è condivisa."
+      },
+      {
+       "title": "Giocare da soli",
+       "body": "Tre spazi di gettoni e tre carte Animale. Il punteggio si traduce in soli: il primo a 40 punti, l’ottavo a 160. Il lato A ne aggiunge uno, e giocare senza Spirito ne aggiunge due."
+      },
+      {
+       "title": "Mini-espansione Pulse",
+       "body": "Aggiunge carte Animale e non cambia nulla nel conteggio: giocala senza regolare niente."
+      }
+     ]
+    },
+    {
+     "title": "Harmonies, lato B",
+     "facts": {
+      "players": "Da 1 a 4 giocatori",
+      "duration": "30-45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Il gioco Harmonies"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Ognuno compone il proprio paesaggio impilando gettoni di legno e ci sistema gli animali. Vince chi ha più punti alla fine."
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Prendi i tre gettoni di uno dei cinque spazi della plancia centrale e mettili tutti sulla tua plancia.",
+       "points": [
+        "Puoi anche prendere una carta Animale: una per turno, al massimo quattro davanti a te.",
+        "Appena un paesaggio corrisponde al disegno di una tua carta, mettici sopra uno dei suoi cubi. Quanti cubi vuoi, in qualsiasi momento del tuo turno.",
+        "Niente va sopra un cubo, e un gettone piazzato non si sposta più."
+       ]
+      },
+      {
+       "title": "Impilare i gettoni",
+       "body": "Al massimo tre gettoni in altezza, e non in qualsiasi modo.",
+       "points": [
+        "Albero: una chioma verde, da sola o su uno o due tronchi marroni.",
+        "Montagna: da uno a tre gettoni grigi.",
+        "Edificio: un gettone rosso su uno grigio, uno marrone o un altro rosso.",
+        "Campi e acqua: sempre a terra, un solo gettone."
+       ],
+       "figure": "img/rules/46116ffd71d.webp"
+      },
+      {
+       "title": "Alberi",
+       "body": "Più un albero è alto, più vale. Un tronco senza chioma non vale nulla.",
+       "figure": "img/rules/3f85a5ca9b7.webp"
+      },
+      {
+       "title": "Montagne",
+       "body": "Una montagna deve toccarne almeno un’altra. Isolata, vale 0.",
+       "figure": "img/rules/b7c53cee5d3.webp"
+      },
+      {
+       "title": "Campi",
+       "body": "Ogni gruppo di almeno due gettoni gialli vale 5 punti, qualunque sia la sua grandezza. Due campi piccoli valgono più di uno grande.",
+       "figure": "img/rules/739986faf90.webp"
+      },
+      {
+       "title": "Edifici",
+       "body": "5 punti per ogni edificio circondato da almeno tre colori diversi. Conta solo il gettone in cima."
+      },
+      {
+       "title": "Acqua: le isole",
+       "body": "L’acqua divide la tua plancia in isole. Ogni zona separata dalle altre dall’acqua vale 5 punti, e ce n’è sempre almeno una."
+      },
+      {
+       "title": "Carte Animale",
+       "body": "Ogni carta vale i punti del suo spazio più basso rimasto senza cubo. Senza cubi piazzati vale 0.",
+       "tip": "In Scoroo tocca il valore di ogni carta: la somma si fa da sola."
+      },
+      {
+       "title": "Spiriti della natura",
+       "body": "All’inizio ognuno riceve due carte Spirito e ne tiene una. Il suo cubo si piazza come quello di un animale; senza, lo Spirito non vale nulla. I suoi punti si aggiungono a quelli dei paesaggi."
+      },
+      {
+       "title": "Fine della partita",
+       "body": "Quando il sacchetto è vuoto al momento di riempire la plancia centrale, o quando a un giocatore restano due caselle vuote o meno alla fine del turno. Si finisce il giro.",
+       "tip": "In caso di parità, vince chi ha piazzato più cubi Animale. Ancora parità: la vittoria è condivisa."
+      },
+      {
+       "title": "Giocare da soli",
+       "body": "Tre spazi di gettoni e tre carte Animale. Il punteggio si traduce in soli: il primo a 40 punti, l’ottavo a 160. Il lato A ne aggiunge uno, e giocare senza Spirito ne aggiunge due."
+      },
+      {
+       "title": "Mini-espansione Pulse",
+       "body": "Aggiunge carte Animale e non cambia nulla nel conteggio: giocala senza regolare niente."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, lato C",
+     "facts": {
+      "players": "Da 1 a 4 giocatori",
+      "duration": "30-45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Il gioco Harmonies"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Ognuno compone il proprio paesaggio impilando gettoni di legno e ci sistema gli animali. Vince chi ha più punti alla fine."
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Prendi i tre gettoni di uno dei cinque spazi della plancia centrale e mettili tutti sulla tua plancia.",
+       "points": [
+        "Puoi anche prendere una carta Animale: una per turno, al massimo quattro davanti a te.",
+        "Appena un paesaggio corrisponde al disegno di una tua carta, mettici sopra uno dei suoi cubi. Quanti cubi vuoi, in qualsiasi momento del tuo turno.",
+        "Niente va sopra un cubo, e un gettone piazzato non si sposta più."
+       ]
+      },
+      {
+       "title": "Impilare i gettoni",
+       "body": "Al massimo tre gettoni in altezza, e non in qualsiasi modo.",
+       "points": [
+        "Albero: una chioma verde, da sola o su uno o due tronchi marroni.",
+        "Montagna: da uno a tre gettoni grigi.",
+        "Edificio: un gettone rosso su uno grigio, uno marrone o un altro rosso.",
+        "Campi e acqua: sempre a terra, un solo gettone."
+       ],
+       "figure": "img/rules/46116ffd71d.webp"
+      },
+      {
+       "title": "Alberi",
+       "body": "Più un albero è alto, più vale. Un tronco senza chioma non vale nulla.",
+       "figure": "img/rules/3f85a5ca9b7.webp"
+      },
+      {
+       "title": "Montagne",
+       "body": "Una montagna deve toccarne almeno un’altra. Isolata, vale 0.",
+       "figure": "img/rules/b7c53cee5d3.webp"
+      },
+      {
+       "title": "Campi",
+       "body": "Ogni gruppo di almeno due gettoni gialli vale 5 punti, qualunque sia la sua grandezza. Due campi piccoli valgono più di uno grande.",
+       "figure": "img/rules/739986faf90.webp"
+      },
+      {
+       "title": "Edifici",
+       "body": "8 punti per ogni edificio circondato da almeno quattro colori diversi. Conta solo il gettone in cima."
+      },
+      {
+       "title": "Acqua: il fiume",
+       "body": "Conta solo il tuo fiume più lungo. Seguilo da un capo all’altro per la via più breve e conta i suoi gettoni.",
+       "figure": "img/rules/0ef17e2d34c.webp"
+      },
+      {
+       "title": "Lato C (Crescendo)",
+       "body": "La plancia non ha la casella centrale, e gli edifici sono più difficili ma valgono di più."
+      },
+      {
+       "title": "Carte Animale",
+       "body": "Ogni carta vale i punti del suo spazio più basso rimasto senza cubo. Senza cubi piazzati vale 0.",
+       "tip": "In Scoroo tocca il valore di ogni carta: la somma si fa da sola."
+      },
+      {
+       "title": "Spiriti della natura",
+       "body": "All’inizio ognuno riceve due carte Spirito e ne tiene una. Il suo cubo si piazza come quello di un animale; senza, lo Spirito non vale nulla. I suoi punti si aggiungono a quelli dei paesaggi."
+      },
+      {
+       "title": "Santuari",
+       "body": "Attorno a ogni santuario completato, conta 3 punti per ogni gettone vicino di uno dei suoi due colori. Conta solo il gettone in cima."
+      },
+      {
+       "title": "Sussurri",
+       "body": "Un cubo Sussurro vale 5 punti se condivide la casella con il cubo di un animale o di uno Spirito, e 2 punti se è da solo."
+      },
+      {
+       "title": "Fine della partita",
+       "body": "Quando il sacchetto è vuoto al momento di riempire la plancia centrale, o quando a un giocatore restano due caselle vuote o meno alla fine del turno. Si finisce il giro.",
+       "tip": "In caso di parità, vince chi ha piazzato più cubi Animale. Ancora parità: la vittoria è condivisa."
+      },
+      {
+       "title": "Giocare da soli",
+       "body": "Tre spazi di gettoni e tre carte Animale. Il punteggio si traduce in soli: il primo a 40 punti, l’ottavo a 160. Il lato A ne aggiunge uno, e giocare senza Spirito ne aggiunge due."
+      },
+      {
+       "title": "Mini-espansione Pulse",
+       "body": "Aggiunge carte Animale e non cambia nulla nel conteggio: giocala senza regolare niente."
+      }
+     ]
+    },
+    {
+     "title": "Crescendo, lato D",
+     "facts": {
+      "players": "Da 1 a 4 giocatori",
+      "duration": "30-45 min",
+      "level": 2,
+      "levelLabel": "Medio",
+      "age": "Dai 10 anni",
+      "equipment": "Il gioco Harmonies"
+     },
+     "sections": [
+      {
+       "title": "L’essenziale",
+       "body": "Ognuno compone il proprio paesaggio impilando gettoni di legno e ci sistema gli animali. Vince chi ha più punti alla fine."
+      },
+      {
+       "title": "Al tuo turno",
+       "body": "Prendi i tre gettoni di uno dei cinque spazi della plancia centrale e mettili tutti sulla tua plancia.",
+       "points": [
+        "Puoi anche prendere una carta Animale: una per turno, al massimo quattro davanti a te.",
+        "Appena un paesaggio corrisponde al disegno di una tua carta, mettici sopra uno dei suoi cubi. Quanti cubi vuoi, in qualsiasi momento del tuo turno.",
+        "Niente va sopra un cubo, e un gettone piazzato non si sposta più."
+       ]
+      },
+      {
+       "title": "Impilare i gettoni",
+       "body": "Al massimo tre gettoni in altezza, e non in qualsiasi modo.",
+       "points": [
+        "Albero: una chioma verde, da sola o su uno o due tronchi marroni.",
+        "Montagna: da uno a tre gettoni grigi.",
+        "Edificio: un gettone rosso su uno grigio, uno marrone o un altro rosso.",
+        "Campi e acqua: sempre a terra, un solo gettone."
+       ],
+       "figure": "img/rules/46116ffd71d.webp"
+      },
+      {
+       "title": "Alberi",
+       "body": "Un albero su una casella rimasta arida non vale nulla. Nemmeno un tronco senza chioma.",
+       "figure": "img/rules/7fcc43d17b0.webp"
+      },
+      {
+       "title": "Montagne",
+       "body": "Una montagna deve toccarne almeno un’altra. Isolata, vale 0.",
+       "figure": "img/rules/b7c53cee5d3.webp"
+      },
+      {
+       "title": "Campi",
+       "body": "Ogni gruppo di almeno due gettoni gialli vale 6 punti se almeno uno è su una casella normale. Due campi piccoli valgono più di uno grande.",
+       "figure": "img/rules/b003a1caf6f.webp"
+      },
+      {
+       "title": "Edifici",
+       "body": "5 punti per ogni edificio circondato da almeno tre colori diversi. Conta solo il gettone in cima."
+      },
+      {
+       "title": "Acqua: il fiume",
+       "body": "Conta solo il tuo fiume più lungo. Seguilo da un capo all’altro per la via più breve e conta i suoi gettoni.",
+       "figure": "img/rules/0ef17e2d34c.webp"
+      },
+      {
+       "title": "Lato D (Crescendo)",
+       "body": "Una casella arida diventa normale appena c’è un gettone acqua accanto. Alberi e campi valgono di più."
+      },
+      {
+       "title": "Carte Animale",
+       "body": "Ogni carta vale i punti del suo spazio più basso rimasto senza cubo. Senza cubi piazzati vale 0.",
+       "tip": "In Scoroo tocca il valore di ogni carta: la somma si fa da sola."
+      },
+      {
+       "title": "Spiriti della natura",
+       "body": "All’inizio ognuno riceve due carte Spirito e ne tiene una. Il suo cubo si piazza come quello di un animale; senza, lo Spirito non vale nulla. I suoi punti si aggiungono a quelli dei paesaggi."
+      },
+      {
+       "title": "Santuari",
+       "body": "Attorno a ogni santuario completato, conta 3 punti per ogni gettone vicino di uno dei suoi due colori. Conta solo il gettone in cima."
+      },
+      {
+       "title": "Sussurri",
+       "body": "Un cubo Sussurro vale 5 punti se condivide la casella con il cubo di un animale o di uno Spirito, e 2 punti se è da solo."
+      },
+      {
+       "title": "Fine della partita",
+       "body": "Quando il sacchetto è vuoto al momento di riempire la plancia centrale, o quando a un giocatore restano due caselle vuote o meno alla fine del turno. Si finisce il giro.",
+       "tip": "In caso di parità, vince chi ha piazzato più cubi Animale. Ancora parità: la vittoria è condivisa."
+      },
+      {
+       "title": "Giocare da soli",
+       "body": "Tre spazi di gettoni e tre carte Animale. Il punteggio si traduce in soli: il primo a 40 punti, l’ottavo a 160. Il lato A ne aggiunge uno, e giocare senza Spirito ne aggiunge due."
+      },
+      {
+       "title": "Mini-espansione Pulse",
+       "body": "Aggiunge carte Animale e non cambia nulla nel conteggio: giocala senza regolare niente."
       }
      ]
     }
