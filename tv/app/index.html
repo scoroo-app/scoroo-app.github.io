@@ -52,6 +52,7 @@
   /* Sur un vrai Chromecast (classe lite) : aucune animation continue. Fond qui dérive, vagues et halos
      qui pulsent gardaient de grands calques animés en permanence : sur les boîtiers peu puissants,
      l'écran se figeait (scores et paris plus mis à jour) alors que les messages arrivaient. */
+  .bgl.framed { inset: 0; animation: none; }
   .lite .bgl, .lite .waves div { animation: none; will-change: auto; }
   .lite .row.turn::before, .lite .row.lead::before { animation: none; opacity: .6; }
   /* Skull King : la manche annoncée sur un parchemin roulé, avec l'éventail des cartes. */
@@ -602,7 +603,11 @@
     if (/^\w+$/.test(data.icon || '')) badge.innerHTML = '<img src="icons/' + data.icon + '.png" alt="">';
     else badge.textContent = data.initial || '';
     badge.style.color = data.color || '#0b3a6e';
-    $('bgl').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + data.pattern + '.png)' : 'none';
+    // Fonds refaits depuis une version publiée : autre fichier, les pages figées gardent l'ancien.
+    const BACKDROPS = { flip7: 'flip7_deco' };
+    $('bgl').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + (BACKDROPS[data.pattern] || data.pattern) + '.png)' : 'none';
+    // Le cadre du Flip 7 suit le bord de l'écran : pas de marge ni de dérive, sinon il est coupé.
+    $('bgl').classList.toggle('framed', data.pattern === 'flip7');
     // Habillage du jeu : fond de nuit à sa couleur (sous l'image), lignes teintées de sa couleur claire.
     const night = data.skin && /^#[0-9a-f]{6}$/i.test(data.skin.night || '') ? data.skin.night : '';
     const glow = data.skin && /^#[0-9a-f]{6}$/i.test(data.skin.glow || '') ? data.skin.glow : '';
