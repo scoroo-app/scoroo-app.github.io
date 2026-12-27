@@ -399,7 +399,7 @@
   .finale .instant { align-self: center; display: flex; align-items: center; gap: calc(var(--u) * .3); margin-top: calc(var(--u) * .25);
     padding: calc(var(--u) * .2) calc(var(--u) * .6); border-radius: var(--u); background: rgba(255,181,52,.18);
     border: calc(var(--u) * .06) solid rgba(255,181,52,.7); font-size: calc(var(--u) * .75); font-weight: 900; }
-  .finale .moment { text-align: center; font-size: calc(var(--u) * .7); color: rgba(255,255,255,.7); font-weight: 600; margin-top: calc(var(--u) * .15);
+  .finale .moment { text-align: center; font-size: calc(var(--u) * .7); color: rgba(255,255,255,.9); font-weight: 600; margin-top: calc(var(--u) * .15);
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .finale .podium { flex: 1; padding: 0 calc(var(--u) * 2); margin-top: calc(var(--u) * .4); grid-template-rows: minmax(0, 1fr); overflow: hidden; }
   .finale .step { height: 100%; animation: rise .8s cubic-bezier(.34,1.56,.64,1) both; }
@@ -606,11 +606,11 @@
     // Fonds refaits depuis une version publiée : autre fichier, les pages figées gardent l'ancien.
     const BACKDROPS = {
       flip7: 'flip7_deco', molkky: 'molkky_lake', papayoo: 'papayoo_pop', uno: 'uno_pop', dnup: 'dnup_pop',
-      fiveCrowns: 'fiveCrowns_throne', sixNimmt: 'sixNimmt_meadow', skyjo: 'skyjo_sky',
+      fiveCrowns: 'fiveCrowns_castle', rami: 'rami_hand', scopa: 'scopa_olives', timesUp: 'timesUp_stage', sixNimmt: 'sixNimmt_meadow', skyjo: 'skyjo_sky',
     };
     $('bgl').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + (BACKDROPS[data.pattern] || data.pattern) + '.png)' : 'none';
-    // Le cadre du Flip 7 suit le bord de l'écran : pas de marge ni de dérive, sinon il est coupé.
-    $('bgl').classList.toggle('framed', data.pattern === 'flip7');
+    // Décors en pleine couleur, dessinés jusqu'au bord : ni marge ni dérive, sinon ils sont coupés.
+    $('bgl').classList.toggle('framed', data.pattern in BACKDROPS);
     // Habillage du jeu : fond de nuit à sa couleur (sous l'image), lignes teintées de sa couleur claire.
     const night = data.skin && /^#[0-9a-f]{6}$/i.test(data.skin.night || '') ? data.skin.night : '';
     const glow = data.skin && /^#[0-9a-f]{6}$/i.test(data.skin.glow || '') ? data.skin.glow : '';
@@ -1540,7 +1540,7 @@
       return '<div class="step" style="animation-delay:' + (2 - i) * 0.25 + 's">' + (first ? '<div style="height:' + u * 1.5 * k + 'px">' + cupImg(1, u * 1.5 * k) + '</div>' : '') +
         '<span class="ring" style="background:' + colors[level] + '">' + avatarHtml(p, u * (first ? 3.4 : 2.6) * k) + '</span>' +
         '<div class="who" style="font-size:' + u * (first ? 1.05 : 0.85) * t + 'px;margin-top:' + u * 0.25 + 'px">' + esc(p.name) + '</div>' +
-        '<div class="pts" style="font-size:' + u * (first ? 1.3 : 1.0) * t + 'px;color:' + colors[level] + ';margin-bottom:' + u * 0.2 + 'px">' + esc(p.score) + '</div>' +
+        '<div class="pts" style="font-size:' + u * (first ? 1.3 : 1.0) * t + 'px;color:' + (level ? mix(colors[level], '#ffffff', 0.65) : colors[level]) + ';margin-bottom:' + u * 0.2 + 'px">' + esc(p.score) + '</div>' +
         (p.note ? '<div style="font-size:' + u * 0.62 * t + 'px;font-weight:700;opacity:.7;margin-bottom:' + u * 0.2 + 'px">' + esc(p.note) + '</div>' : '') +
         '<div class="block" style="height:' + block + 'px;font-size:' + Math.min(u * 1.6, block * 0.7) + 'px;background:linear-gradient(' +
         colors[level] + ', ' + mix(colors[level], '#0e1726', 0.6) + ')">' + esc(p.rank || i + 1) + '</div></div>';
