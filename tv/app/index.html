@@ -604,7 +604,10 @@
     else badge.textContent = data.initial || '';
     badge.style.color = data.color || '#0b3a6e';
     // Fonds refaits depuis une version publiée : autre fichier, les pages figées gardent l'ancien.
-    const BACKDROPS = { flip7: 'flip7_deco' };
+    const BACKDROPS = {
+      flip7: 'flip7_deco', molkky: 'molkky_lake', papayoo: 'papayoo_pop', uno: 'uno_pop', dnup: 'dnup_pop',
+      fiveCrowns: 'fiveCrowns_throne', sixNimmt: 'sixNimmt_meadow', skyjo: 'skyjo_sky',
+    };
     $('bgl').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + (BACKDROPS[data.pattern] || data.pattern) + '.png)' : 'none';
     // Le cadre du Flip 7 suit le bord de l'écran : pas de marge ni de dérive, sinon il est coupé.
     $('bgl').classList.toggle('framed', data.pattern === 'flip7');
@@ -1134,7 +1137,7 @@
     const u = parseFloat(getComputedStyle(el).gap) || 16;
     const sw = (W - u * (columns - 1)) / columns - u * 0.8;
     const sh = (H - u * (lines - 1)) / lines - u * 0.8;
-    const cell = Math.max(8, Math.min(sh / (1.25 + 4 * 1.12 + 0.95), sw / (12 * 1.08 + 0.3)));
+    const cell = Math.max(8, Math.min(sh / (1.25 + rows.length * 1.12 + 0.95), sw / (12 * 1.08 + 0.3)));
     const cross = (s) => '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19" stroke="#1F2430" stroke-width="3.2" stroke-linecap="round"/></svg>';
     const lock = (s, closed, color) => '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24"><path d="' +
       (closed ? 'M7 10V7a5 5 0 0 1 10 0v3' : 'M7 10V7a5 5 0 0 1 9.6-1.9') + '" fill="none" stroke="' + color + '" stroke-width="2.4"/><rect x="5" y="10" width="14" height="10" rx="2" fill="' + color + '"/></svg>';
@@ -1147,7 +1150,7 @@
         '<span class="qt" style="font-size:' + cell * 0.85 + 'px">' + esc(sh.total) + '</span></div>';
       rows.forEach((r, ri) => {
         const mask = masks[ri] || 0;
-        const lockedHere = (mask & (1 << 10)) !== 0;
+        const lockedHere = !r.bonus && (mask & (1 << 10)) !== 0;
         const closedElsewhere = !!r.closed && !lockedHere;
         let last = -1;
         for (let k = 10; k >= 0; k--) if (mask & (1 << k)) { last = k; break; }
@@ -1155,11 +1158,13 @@
         (r.numbers || []).forEach((num, k) => {
           const on = (mask & (1 << k)) !== 0;
           const dim = !on && (k < last || closedElsewhere);
-          cells += '<span class="qc' + (dim ? ' dim' : '') + '" style="width:' + cell * 0.92 + 'px;height:' + cell * 0.9 + 'px;background:' + esc(r.light) +
-            ';color:' + esc(r.color) + ';font-size:' + cell * 0.46 + 'px">' + (on ? cross(cell * 0.8) : esc(num)) + '</span>';
+          cells += '<span class="qc' + (dim ? ' dim' : '') + '" style="width:' + cell * 0.92 + 'px;height:' + cell * 0.9 + 'px;background:' + esc((r.lights || [])[k] || r.light) + (r.bonus ? ';border-radius:50%' : '') +
+            ';color:' + esc((r.inks || [])[k] || r.color) + ';font-size:' + cell * 0.46 + 'px">' + (on ? cross(cell * 0.8) : esc(num)) + '</span>';
         });
         cells += '<span class="ql" style="width:' + cell * 0.86 + 'px;height:' + cell * 0.86 + 'px;background:' + (lockedHere ? '#fff' : esc(r.light)) + '">' +
-          lock(cell * 0.5, lockedHere || closedElsewhere, esc(r.color)) + '</span>';
+          (r.bonus
+            ? '<svg width="' + cell * 0.5 + '" height="' + cell * 0.5 + '" viewBox="0 0 24 24"><path d="M7 9l5-5 5 5M7 15l5 5 5-5" fill="none" stroke="' + esc(r.color) + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+            : lock(cell * 0.5, lockedHere || closedElsewhere, esc(r.color))) + '</span>';
         body += '<div class="qb" style="height:' + cell * 1.06 + 'px;margin-top:' + cell * 0.06 + 'px;background:' + esc(r.color) + ';font-size:' + cell + 'px">' + cells + '</div>';
       });
       let boxes = '';
