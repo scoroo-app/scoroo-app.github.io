@@ -681,7 +681,8 @@ for (const [lang, old, page] of MOVED) {
   const to = abs(gamePath(lang, page));
   write(`${homePath(lang)}${GAMES_DIR[lang]}/${old}/`, `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Scoroo</title><link rel="canonical" href="${to}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"></head><body><a href="${to}">${to}</a></body></html>\n`);
 }
-urls.push({ loc: 'download/', priority: '0.6' });
+// Pas de page download/ ici : elle renvoie les téléphones vers les stores, Google la signalerait
+// comme « Page avec redirection ».
 urls.push({ loc: 'exemple/', priority: '0.3' });
 urls.push({ loc: 'privacy.html', priority: '0.2' });
 
