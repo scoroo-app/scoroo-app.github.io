@@ -409,7 +409,7 @@
   .finale .step .block { display: grid; place-items: center; padding: 0; line-height: 1; }
   @keyframes rise { from { opacity: 0; transform: translateY(calc(var(--u) * 3)); } to { opacity: 1; transform: none; } }
   .rest { display: flex; flex-wrap: wrap; justify-content: center; gap: calc(var(--u) * .3) calc(var(--u) * .5); margin-top: calc(var(--u) * .5); }
-  .rest span { display: flex; align-items: center; gap: calc(var(--u) * .3); background: rgba(255,255,255,.08); border-radius: 999px;
+  .rest span { display: flex; align-items: center; gap: calc(var(--u) * .3); background: rgba(14,23,38,.82); border-radius: 999px;
     padding: calc(var(--u) * .2) calc(var(--u) * .5) calc(var(--u) * .2) calc(var(--u) * .2); font-size: calc(var(--u) * .62); font-weight: 700; }
   .rest span.more { padding: calc(var(--u) * .2) calc(var(--u) * .6); font-weight: 800; min-height: calc(var(--u) * 1.1); }
   #confetti { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
@@ -608,6 +608,7 @@
       flip7: 'flip7_deco', molkky: 'molkky_lake', papayoo: 'papayoo_pop', uno: 'uno_pop', dnup: 'dnup_pop',
       fiveCrowns: 'fiveCrowns_castle', rami: 'rami_hand', scopa: 'scopa_olives', timesUp: 'timesUp_stage', sixNimmt: 'sixNimmt_meadow', skyjo: 'skyjo_sky',
       skullKing: 'skullKing_night', belote: 'belote_table', yams: 'yams_picnic',
+      milleBornes: 'milleBornes', skipBo: 'skipBo', dekal: 'dekal',
     };
     $('bgl').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + (BACKDROPS[data.pattern] || data.pattern) + '.png)' : 'none';
     // Décors en pleine couleur, dessinés jusqu'au bord : ni marge ni dérive, sinon ils sont coupés.
