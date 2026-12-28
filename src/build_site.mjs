@@ -184,7 +184,7 @@ const DOWNLOAD = `${SITE_URL}/download/`;
 // Prix de la version complète (1.4.0) : au mois, à l'année (7 jours d'essai gratuit), à vie.
 const MONTH_PRICE = '0.99';
 const YEAR_PRICE = '7.99';
-const LIFE_PRICE = '19.99';
+const LIFE_PRICE = '14.99';
 
 /** Données structurées de la page d'accueil : l'éditeur, l'appli, le site et la FAQ. */
 function homeLd(lang) {
@@ -813,7 +813,7 @@ ${faqMd}
 
 ## Résumé en français
 
-${fr.description} ${fr.heroLead} Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque, cornhole). Gratuit ; version complète à 0,99 € par mois, 7,99 € par an avec 7 jours d’essai gratuit, ou 19,99 € une seule fois, à vie. Site : ${abs('')}, téléchargement : ${DOWNLOAD}.
+${fr.description} ${fr.heroLead} Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque, cornhole). Gratuit ; version complète à 0,99 € par mois, 7,99 € par an avec 7 jours d’essai gratuit, ou 14,99 € une seule fois, à vie. Site : ${abs('')}, téléchargement : ${DOWNLOAD}.
 
 Jeux : ${GAMES.map((g) => fr.g[g.id][0]).join(', ')}.
 `);

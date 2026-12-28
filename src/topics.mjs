@@ -35,7 +35,7 @@ export const TOPIC_TEXTS = {
         ['Quels formats de tournoi sont proposés ?', 'Élimination directe avec têtes de série, consolante et petite finale, poules puis tableau final, concours en plusieurs parties (système suisse), mêlée avec équipes retirées à chaque partie, et tables tournantes pour le tarot.'],
         ['Peut-on gérer un tournoi avec plusieurs tables ou terrains ?', 'Oui. Chaque match prêt reçoit une table libre, les autres attendent leur tour. Un minuteur par match est possible.'],
         ['Les joueurs peuvent-ils suivre le tournoi sur leur téléphone ?', 'Oui, gratuitement, en scannant le QR code du tournoi. L’organisateur garde les commandes.'],
-        ['Est-ce gratuit ?', 'Suivre un tournoi est gratuit. En créer un demande la version complète : 0,99 € par mois, 7,99 € par an ou 19,99 € à vie.'],
+        ['Est-ce gratuit ?', 'Suivre un tournoi est gratuit. En créer un demande la version complète : 0,99 € par mois, 7,99 € par an ou 14,99 € à vie.'],
       ],
     },
     tv: {
@@ -90,7 +90,7 @@ export const TOPIC_TEXTS = {
         ['Which tournament formats are available?', 'Knockout with seeds, consolation and third-place match, groups then bracket, Swiss rounds, mixed teams redrawn every game, and rotating tables for Tarot.'],
         ['Can it handle several tables or courts?', 'Yes. Each ready match gets a free table and the others wait their turn. You can add a timer per match.'],
         ['Can players follow the tournament on their phones?', 'Yes, for free, by scanning the tournament’s QR code. The organiser stays in control.'],
-        ['Is it free?', 'Following a tournament is free. Creating one needs the full version: €0.99 per month, €7.99 per year or €19.99 for life.'],
+        ['Is it free?', 'Following a tournament is free. Creating one needs the full version: €0.99 per month, €7.99 per year or €14.99 for life.'],
       ],
     },
     tv: {
@@ -145,7 +145,7 @@ export const TOPIC_TEXTS = {
         ['¿Qué formatos de torneo hay?', 'Eliminación directa con cabezas de serie, consolación y tercer puesto, grupos y cuadro final, sistema suizo, equipos mezclados en cada partida y mesas rotativas para el tarot.'],
         ['¿Se pueden usar varias mesas o pistas?', 'Sí. Cada partido listo recibe una mesa libre y los demás esperan su turno. También puedes poner un tiempo por partido.'],
         ['¿Los jugadores pueden seguir el torneo en su móvil?', 'Sí, gratis, escaneando el código QR del torneo. El organizador mantiene el control.'],
-        ['¿Es gratis?', 'Seguir un torneo es gratis. Crearlo requiere la versión completa: 0,99 € al mes, 7,99 € al año o 19,99 € para siempre.'],
+        ['¿Es gratis?', 'Seguir un torneo es gratis. Crearlo requiere la versión completa: 0,99 € al mes, 7,99 € al año o 14,99 € para siempre.'],
       ],
     },
     tv: {
@@ -200,7 +200,7 @@ export const TOPIC_TEXTS = {
         ['Welche Turniermodi gibt es?', 'K.-o. mit Setzliste, Trostrunde und Spiel um Platz 3, Gruppen mit Endrunde, Schweizer System, in jeder Partie neu gemischte Teams und wechselnde Tische für Tarot.'],
         ['Geht das auch mit mehreren Tischen oder Plätzen?', 'Ja. Jedes bereite Spiel bekommt einen freien Tisch, die anderen warten. Ein Timer pro Spiel ist möglich.'],
         ['Können die Spieler das Turnier auf dem Handy verfolgen?', 'Ja, kostenlos, indem sie den QR-Code des Turniers scannen. Der Organisator behält die Kontrolle.'],
-        ['Ist das kostenlos?', 'Ein Turnier verfolgen ist kostenlos. Um eines zu erstellen, brauchst du die Vollversion: 0,99 € pro Monat, 7,99 € pro Jahr oder 19,99 € für immer.'],
+        ['Ist das kostenlos?', 'Ein Turnier verfolgen ist kostenlos. Um eines zu erstellen, brauchst du die Vollversion: 0,99 € pro Monat, 7,99 € pro Jahr oder 14,99 € für immer.'],
       ],
     },
     tv: {
@@ -255,7 +255,7 @@ export const TOPIC_TEXTS = {
         ['Quali formati di torneo ci sono?', 'Eliminazione diretta con teste di serie, consolazione e finale per il terzo posto, gironi e tabellone finale, sistema svizzero, squadre miste rifatte a ogni partita e tavoli a rotazione per i tarocchi.'],
         ['Si possono gestire più tavoli o campi?', 'Sì. Ogni incontro pronto riceve un tavolo libero, gli altri aspettano il loro turno. È possibile un timer per incontro.'],
         ['I giocatori possono seguire il torneo sul telefono?', 'Sì, gratis, scansionando il codice QR del torneo. L’organizzatore mantiene il controllo.'],
-        ['È gratis?', 'Seguire un torneo è gratis. Per crearne uno serve la versione completa: 0,99 € al mese, 7,99 € all’anno o 19,99 € per sempre.'],
+        ['È gratis?', 'Seguire un torneo è gratis. Per crearne uno serve la versione completa: 0,99 € al mese, 7,99 € all’anno o 14,99 € per sempre.'],
       ],
     },
     tv: {

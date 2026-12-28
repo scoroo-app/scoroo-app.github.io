@@ -8,7 +8,7 @@
 - Platforms: Android phones and tablets (Google Play, package com.scoroo.app), iPhone and iPad (App Store, id6826124200), Wear OS 3 or later smartwatches, Apple Watch Series 4 or later (watchOS 10 or later).
 - Download: https://scoroo.app/download/ (redirects to the right store) · Google Play: https://play.google.com/store/apps/details?id=com.scoroo.app · App Store: https://apps.apple.com/app/id6826124200
 - Languages: English, French, Spanish, German, Italian.
-- Price: free to download and to keep score in every game, with ads (at most one interstitial ad every 20 minutes, between games). Full version, no ads: subscription at €0.99 per month or €7.99 per year (7-day free trial), or one-time lifetime purchase of €19.99. A rewarded video unlocks the full version for 30 minutes once a day.
+- Price: free to download and to keep score in every game, with ads (at most one interstitial ad every 20 minutes, between games). Full version, no ads: subscription at €0.99 per month or €7.99 per year (7-day free trial), or one-time lifetime purchase of €14.99. A rewarded video unlocks the full version for 30 minutes once a day.
 - Privacy: works offline and without an account; games are stored on the phone. An optional profile (first name, no password) is used for friends, live shared games and sync.
 - Developer: Scoroo, an independent developer based in Saint-Égrève, France. Contact: scoroo.app@gmail.com.
 - Social: https://www.instagram.com/scoroo_app/ · https://www.tiktok.com/@scoroo_app · https://www.youtube.com/@Scoroo-app
@@ -75,7 +75,7 @@ Each game has its real scoring rules and a dedicated way to enter points. Rules 
 
 Free: Every game and its scoring rules; Watch app: racket sports, pétanque and cornhole, one favourite match; Games created and shared by your friends; Friends, online play and invitations; Sync across your devices (Google or Apple account); Game series, 80+ achievements; Darts: 101 to 701 and High score; Score chart, timer, time limit; Coinche, Tarot misères, Rummy options, seasonal themes; Result sharing, backup and import; The last 3 games in the history.
 
-Full version (€0.99 per month, €7.99 per year with a 7-day free trial, or €19.99 one time, for life): Full history and detailed statistics; Create and edit your own games; Big tournaments: groups, knockout, Swiss, mixed teams; TV mode and voice announcements; Unlimited favourite matches on the watch; All darts modes; Notes, table photo and memories; Colour themes, share image templates; No ads.
+Full version (€0.99 per month, €7.99 per year with a 7-day free trial, or €14.99 one time, for life): Full history and detailed statistics; Create and edit your own games; Big tournaments: groups, knockout, Swiss, mixed teams; TV mode and voice announcements; Unlimited favourite matches on the watch; All darts modes; Notes, table photo and memories; Colour themes, share image templates; No ads.
 
 ## Pages
 

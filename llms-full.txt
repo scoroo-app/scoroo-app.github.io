@@ -8,7 +8,7 @@
 - Platforms: Android phones and tablets (Google Play, package com.scoroo.app), iPhone and iPad (App Store, id6826124200), Wear OS 3 or later smartwatches, Apple Watch Series 4 or later (watchOS 10 or later).
 - Download: https://scoroo.app/download/ (redirects to the right store) · Google Play: https://play.google.com/store/apps/details?id=com.scoroo.app · App Store: https://apps.apple.com/app/id6826124200
 - Languages: English, French, Spanish, German, Italian.
-- Price: free to download and to keep score in every game, with ads (at most one interstitial ad every 20 minutes, between games). Full version, no ads: subscription at €0.99 per month or €7.99 per year (7-day free trial), or one-time lifetime purchase of €19.99. A rewarded video unlocks the full version for 30 minutes once a day.
+- Price: free to download and to keep score in every game, with ads (at most one interstitial ad every 20 minutes, between games). Full version, no ads: subscription at €0.99 per month or €7.99 per year (7-day free trial), or one-time lifetime purchase of €14.99. A rewarded video unlocks the full version for 30 minutes once a day.
 - Privacy: works offline and without an account; games are stored on the phone. An optional profile (first name, no password) is used for friends, live shared games and sync.
 - Developer: Scoroo, an independent developer based in Saint-Égrève, France. Contact: scoroo.app@gmail.com.
 - Social: https://www.instagram.com/scoroo_app/ · https://www.tiktok.com/@scoroo_app · https://www.youtube.com/@Scoroo-app
@@ -75,7 +75,7 @@ Each game has its real scoring rules and a dedicated way to enter points. Rules 
 
 Free: Every game and its scoring rules; Watch app: racket sports, pétanque and cornhole, one favourite match; Games created and shared by your friends; Friends, online play and invitations; Sync across your devices (Google or Apple account); Game series, 80+ achievements; Darts: 101 to 701 and High score; Score chart, timer, time limit; Coinche, Tarot misères, Rummy options, seasonal themes; Result sharing, backup and import; The last 3 games in the history.
 
-Full version (€0.99 per month, €7.99 per year with a 7-day free trial, or €19.99 one time, for life): Full history and detailed statistics; Create and edit your own games; Big tournaments: groups, knockout, Swiss, mixed teams; TV mode and voice announcements; Unlimited favourite matches on the watch; All darts modes; Notes, table photo and memories; Colour themes, share image templates; No ads.
+Full version (€0.99 per month, €7.99 per year with a 7-day free trial, or €14.99 one time, for life): Full history and detailed statistics; Create and edit your own games; Big tournaments: groups, knockout, Swiss, mixed teams; TV mode and voice announcements; Unlimited favourite matches on the watch; All darts modes; Notes, table photo and memories; Colour themes, share image templates; No ads.
 
 ## Pages
 
@@ -496,7 +496,7 @@ Describe, one word, mime
 
 ### Is Scoroo free?
 
-Yes. Keeping score in every game is free, with at most one ad every 20 minutes, between games. The full version (€0.99 per month, €7.99 per year with a 7-day free trial, or €19.99 one time, for life) removes ads and unlocks the full history, detailed stats, game creation, big tournaments and TV mode.
+Yes. Keeping score in every game is free, with at most one ad every 20 minutes, between games. The full version (€0.99 per month, €7.99 per year with a 7-day free trial, or €14.99 one time, for life) removes ads and unlocks the full history, detailed stats, game creation, big tournaments and TV mode.
 
 ### Does the subscription renew automatically?
 
@@ -544,6 +544,6 @@ Yes. Write to us: we create your “official” game in Scoroo, with a QR code t
 
 ## Résumé en français
 
-Appli gratuite pour compter les points : tarot, belote, Uno, Scrabble, Skyjo, Papayoo, Yams, fléchettes (501, Cricket, Killer)… Tennis, padel, pétanque et cornhole sur votre montre. Le compteur de points de tous vos jeux de cartes, de dés et de société. Scoroo applique les règles, additionne, désigne le gagnant, et vous laisse jouer. Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque, cornhole). Gratuit ; version complète à 0,99 € par mois, 7,99 € par an avec 7 jours d’essai gratuit, ou 19,99 € une seule fois, à vie. Site : https://scoroo.app/, téléchargement : https://scoroo.app/download/.
+Appli gratuite pour compter les points : tarot, belote, Uno, Scrabble, Skyjo, Papayoo, Yams, fléchettes (501, Cricket, Killer)… Tennis, padel, pétanque et cornhole sur votre montre. Le compteur de points de tous vos jeux de cartes, de dés et de société. Scoroo applique les règles, additionne, désigne le gagnant, et vous laisse jouer. Disponible sur Android, iPhone et iPad, avec une appli pour montres Wear OS et Apple Watch (tennis, padel, badminton, ping-pong, pétanque, cornhole). Gratuit ; version complète à 0,99 € par mois, 7,99 € par an avec 7 jours d’essai gratuit, ou 14,99 € une seule fois, à vie. Site : https://scoroo.app/, téléchargement : https://scoroo.app/download/.
 
 Jeux : Belote et contrée, Tarot, Rami, Skyjo, Flip 7, Skull King, Papayoo, Uno, Les 5 Rois, 6 qui prend !, Trio, Dnup, Scopa, Le Roi des Nains, Phase 10, Le Barbu, Yams, Scrabble, 7 Wonders, 7 Wonders Duel, Akropolis, Harmonies, Qwixx, Fléchettes, Mölkky, Time's Up, Personnalisé.
