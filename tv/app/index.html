@@ -393,7 +393,8 @@
   .ended .main { margin: calc(var(--u) * .3) 0 0; }
   .ended footer, .ended .info { display: none; }
   /* Fin de partie : podium, confettis, meilleur moment et le reste du classement. */
-  .finale { flex: 1; display: flex; flex-direction: column; min-height: 0; min-width: 0; position: relative; }
+  .finale { flex: 1; display: flex; flex-direction: column; min-height: 0; min-width: 0; position: relative;
+    text-shadow: 0 0 calc(var(--u) * .1) rgba(0,0,0,.8), 0 0 calc(var(--u) * .35) rgba(0,0,0,.6); }
   .finale h2 { margin: 0; text-align: center; color: var(--gold); font-size: calc(var(--u) * 1.4); font-weight: 900;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .finale .instant { align-self: center; display: flex; align-items: center; gap: calc(var(--u) * .3); margin-top: calc(var(--u) * .25);
@@ -405,7 +406,7 @@
   .finale .step { height: 100%; animation: rise .8s cubic-bezier(.34,1.56,.64,1) both; }
   .finale.still .step { animation: none; }
   .finale .step .ring { border-radius: 50%; padding: calc(var(--u) * .12); }
-  .finale .step .pts { font-weight: 900; text-shadow: 0 0 calc(var(--u) * .25) rgba(0,0,0,.7); }
+  .finale .step .pts { font-weight: 900; }
   .finale .step .block { display: grid; place-items: center; padding: 0; line-height: 1; }
   @keyframes rise { from { opacity: 0; transform: translateY(calc(var(--u) * 3)); } to { opacity: 1; transform: none; } }
   .rest { display: flex; flex-wrap: wrap; justify-content: center; gap: calc(var(--u) * .3) calc(var(--u) * .5); margin-top: calc(var(--u) * .5); }
@@ -608,6 +609,7 @@
       flip7: 'flip7_deco', molkky: 'molkky_lake', papayoo: 'papayoo_pop', uno: 'uno_pop', dnup: 'dnup_pop',
       fiveCrowns: 'fiveCrowns_castle', rami: 'rami_hand', scopa: 'scopa_olives', timesUp: 'timesUp_stage', sixNimmt: 'sixNimmt_meadow', skyjo: 'skyjo_sky',
       skullKing: 'skullKing_night', belote: 'belote_table', yams: 'yams_picnic',
+      trio: 'trio_fiesta', scrabble: 'scrabble_words', akropolis: 'akropolis_noon', dwarfKing: 'dwarfKing_banquet',
       milleBornes: 'milleBornes', skipBo: 'skipBo', dekal: 'dekal',
     };
     $('bgl').style.backgroundImage = /^\w+$/.test(data.pattern || '') ? 'url(backdrops/' + (BACKDROPS[data.pattern] || data.pattern) + '.webp)' : 'none';
