@@ -707,7 +707,7 @@
     const anyTurn = players.some((p) => p.turn);
     // Colonnes communes à toutes les lignes : points de la manche et scores alignés à droite.
     const deltas = [];
-    const scoreChars = Math.max(1, ...players.filter((p) => !p.out && !Array.isArray(p.lives)).map((p) => String(Number(p.score) || 0).length));
+    const scoreChars = Math.max(1, ...players.filter((p) => !p.out && !Array.isArray(p.lives)).map((p) => String(p.mask || Number(p.score) || 0).length));
     players.forEach((p, pos) => {
       seen.add(p.i);
       let row = rows.get(p.i);
@@ -836,6 +836,11 @@
             : '<svg viewBox="0 0 24 24" style="width:1em;height:1em;vertical-align:-.12em"><path fill="none" stroke="rgba(255,255,255,.38)" stroke-width="2" stroke-linejoin="round" transform="translate(1 1) scale(.9167)" d="' + HEART + '"/></svg>';
         }
         score.innerHTML = '<span style="font-size:' + h * 0.3 + 'px;letter-spacing:' + h * 0.025 + 'px">' + hearts + '</span>';
+      } else if (p.mask) {
+        // Scores cachés jusqu'au podium.
+        row.score = undefined;
+        score.style.minWidth = scoreChars * 0.62 + 'em';
+        score.textContent = p.mask;
       } else {
         // Largeur du score final gardée dès le départ : le nom est ajusté à sa place, et le score
         // qui défile ne le pousse pas ensuite.
