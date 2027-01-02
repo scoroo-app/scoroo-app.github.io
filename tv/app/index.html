@@ -395,6 +395,8 @@
   /* Fin de partie : podium, confettis, meilleur moment et le reste du classement. */
   .finale { flex: 1; display: flex; flex-direction: column; min-height: 0; min-width: 0; position: relative;
     text-shadow: 0 0 calc(var(--u) * .1) rgba(0,0,0,.8), 0 0 calc(var(--u) * .35) rgba(0,0,0,.6); }
+  /* Décor trop clair pour les noms (Yams) : panneau de couleur derrière le podium. */
+  .finale.plate { border-radius: calc(var(--u) * .6); padding: calc(var(--u) * .4) calc(var(--u) * .6) 0; overflow: hidden; }
   .finale h2 { margin: 0; text-align: center; color: var(--gold); font-size: calc(var(--u) * 1.4); font-weight: 900;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .finale .instant { align-self: center; display: flex; align-items: center; gap: calc(var(--u) * .3); margin-top: calc(var(--u) * .25);
@@ -608,7 +610,7 @@
     const BACKDROPS = {
       flip7: 'flip7_cards', molkky: 'molkky_lake', papayoo: 'papayoo_pop', uno: 'uno_pop', dnup: 'dnup_pop',
       fiveCrowns: 'fiveCrowns_castle', rami: 'rami_lavender', scopa: 'scopa_olives', timesUp: 'timesUp_stage', sixNimmt: 'sixNimmt_ranch', skyjo: 'skyjo_sky',
-      skullKing: 'skullKing_night', belote: 'belote_bistro', yams: 'yams_harbor', tarot: 'tarot_venice', sevenWonders: 'wonders_lighthouse', wondersDuel: 'duel_empires',
+      skullKing: 'skullKing_night', belote: 'belote_bistro', yams: 'yams_tablecloth', tarot: 'tarot_venice', sevenWonders: 'wonders_lighthouse', wondersDuel: 'duel_empires',
       trio: 'trio_muertos', scrabble: 'scrabble_words', akropolis: 'akropolis_village', dwarfKing: 'dwarfKing_banquet', arnak: 'arnak_dragons', wonderfulWorld: 'wonderful_city',
       milleBornes: 'milleBornes', skipBo: 'skipBo', dekal: 'dekal',
     };
@@ -1528,6 +1530,8 @@
     if (key === finaleKey) return;
     finaleKey = key;
     el.classList.toggle('still', finaleFor === data.id);
+    el.classList.toggle('plate', !!f.plate);
+    el.style.background = f.plate || '';
     const places = f.places || [];
     const shown = new Set(places.map((p) => p.i));
     const others = (data.players || []).filter((p) => !shown.has(p.i));
